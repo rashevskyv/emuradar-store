@@ -2359,5 +2359,11 @@
   },
   {
     "repo": "azselim/localsend-nx"
+  },
+  {
+    "repo": "Small182/NXLoad",
+    "title": "NXLoad",
+    "section": "Manual",
+    "category": "tool"
   }
 ]
