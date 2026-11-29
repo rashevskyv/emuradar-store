@@ -3420,6 +3420,13 @@
       "category": "tool"
     },
     {
+      "name": "switchmx",
+      "title": "SwitchMX",
+      "repo": "Farzin-Abdi/SwitchMX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "switchnow",
       "title": "SwitchNOW",
       "repo": "Blade-Punisher/SwitchNOW",
@@ -3852,6 +3859,13 @@
       "name": "uprisingnx",
       "title": "UprisingNX",
       "repo": "Angle-Brackets/UprisingNX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "uprisingrecompiled",
+      "title": "UprisingRecompiled",
+      "repo": "Angle-Brackets/UprisingRecompiled",
       "section": "",
       "version_hint": ""
     },
