@@ -2163,5 +2163,11 @@
   },
   {
     "repo": "Shalasere/SwitchRomM"
+  },
+  {
+    "repo": "itsPLK/fastcars-recomp-nx2",
+    "title": "fastcars-recomp-nx2",
+    "section": "Digest",
+    "category": "port"
   }
 ]
