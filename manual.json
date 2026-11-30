@@ -2169,5 +2169,8 @@
     "title": "fastcars-recomp-nx2",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "saulotmalo/snapback"
   }
 ]
