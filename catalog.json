@@ -346,6 +346,14 @@
       "version_hint": ""
     },
     {
+      "name": "buttonbreakswitch",
+      "title": "ButtonBreakSwitch",
+      "repo": "StrongEnough295/ButtonBreakSwitch",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "carafe",
       "title": "Carafe",
       "repo": "carafe-nx/carafe",
@@ -1313,6 +1321,14 @@
       "repo": "Zumoly/Humbug-NX",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "ib3-switch",
+      "title": "IB3-Switch",
+      "repo": "fukinclanker/IB3-Switch",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
     },
     {
       "name": "iceage2-sw",
@@ -2625,6 +2641,14 @@
       "category": "port"
     },
     {
+      "name": "r-drg-switch-hero",
+      "title": "Switch Hero",
+      "repo": "R-drg/switch-hero",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "racewave46-switch",
       "title": "RaceWave46 Switch",
       "repo": "DomazinUS/RaceWave46-Switch",
@@ -2637,6 +2661,14 @@
       "repo": "Raibatsu/raikopon",
       "section": "Emulators",
       "version_hint": "1.6.1 rai"
+    },
+    {
+      "name": "rbonaldi-switch-hero",
+      "title": "Switch Hero (RafaelBonaldi)",
+      "repo": "RBonaldi/switch-hero",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
     },
     {
       "name": "reblue",
@@ -3304,14 +3336,6 @@
       "version_hint": ""
     },
     {
-      "name": "switch-hero",
-      "title": "Switch Hero",
-      "repo": "R-drg/switch-hero",
-      "section": "Digest",
-      "version_hint": "",
-      "category": "port"
-    },
-    {
       "name": "switch-l4t-kernel-4-9",
       "title": "L4T Kernel 4.9",
       "repo": "NaGaa95/switch-l4t-kernel-4.9",
@@ -3441,6 +3465,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "switchromm",
+      "title": "SwitchRomM",
+      "repo": "Shalasere/SwitchRomM",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "switchwaker",
