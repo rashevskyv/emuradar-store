@@ -2148,5 +2148,17 @@
     "title": "IB3-Switch",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "StrongEnough295/ButtonBreakSwitch",
+    "title": "ButtonBreakSwitch",
+    "section": "Digest",
+    "category": "port"
+  },
+  {
+    "repo": "RBonaldi/switch-hero",
+    "title": "Switch Hero (RafaelBonaldi)",
+    "section": "Digest",
+    "category": "port"
   }
 ]
