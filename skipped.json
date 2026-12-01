@@ -52,7 +52,7 @@
  {
   "name": "chiaki-ng",
   "repo": "chiaki-ng/chiaki-ng",
-  "reason": "no .nro inside the archive assets"
+  "reason": "error: HTTPError: HTTP Error 500: Internal Server Error"
  },
  {
   "name": "cruisn-blast-recomp",
@@ -103,6 +103,11 @@
   "name": "eos-pro",
   "repo": "NaGaa95/EOS-Pro",
   "reason": "no published release"
+ },
+ {
+  "name": "fastcars-recomp-nx2",
+  "repo": "itsPLK/fastcars-recomp-nx2",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "fpslocker",

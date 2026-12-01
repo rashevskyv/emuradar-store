@@ -902,6 +902,14 @@
       "version_hint": "1.1.1"
     },
     {
+      "name": "fastcars-recomp-nx2",
+      "title": "fastcars-recomp-nx2",
+      "repo": "itsPLK/fastcars-recomp-nx2",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "fear-nx",
       "title": "fear nx",
       "repo": "infriker/fear-nx",
@@ -1416,6 +1424,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "jetsetradiofuture-unleashed-nx",
+      "title": "JetSetRadioFuture Unleashed NX",
+      "repo": "Eladerino/JetSetRadioFuture-Unleashed-NX",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "jorsall1-lostodysseyrecomp",
@@ -3009,6 +3024,13 @@
       "name": "sms-switch",
       "title": "sms switch",
       "repo": "chasem-dev/sms-switch",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "snapback",
+      "title": "snapback",
+      "repo": "saulotmalo/snapback",
       "section": "",
       "version_hint": ""
     },
