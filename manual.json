@@ -2200,5 +2200,8 @@
     "category": "tool",
     "description": "The Chromium browser as a homebrew. Experimental.",
     "details": "Chromium NX is the Chromium browser as a homebrew.\n\nIt is experimental: it can be slow or not start at all. Start it in Title Mode (hold R while you launch a game): it needs the full memory. On the first start it downloads its Chromium image (about 430 MB) by itself."
+  },
+  {
+    "repo": "antoniotorres02/isaac-switch-native"
   }
 ]
