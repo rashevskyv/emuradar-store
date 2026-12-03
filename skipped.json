@@ -52,7 +52,7 @@
  {
   "name": "chiaki-ng",
   "repo": "chiaki-ng/chiaki-ng",
-  "reason": "error: HTTPError: HTTP Error 500: Internal Server Error"
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "cruisn-blast-recomp",

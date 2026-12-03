@@ -1144,6 +1144,13 @@
       "category": "port"
     },
     {
+      "name": "gradius-rebirth-recomp",
+      "title": "gradius rebirth recomp",
+      "repo": "sodasoba1/gradius-rebirth-recomp",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "grand-theft-auto-iv-native-port-nintendo-switch",
       "title": "Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
       "repo": "kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
@@ -3494,6 +3501,14 @@
       "repo": "Shalasere/SwitchRomM",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "switchtr-manager",
+      "title": "SwitchTR Manager",
+      "repo": "miyqwx-dev/SwitchTR-Manager",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "tool"
     },
     {
       "name": "switchwaker",
