@@ -460,6 +460,16 @@
       "version_hint": "1.02"
     },
     {
+      "name": "chromium-nx",
+      "title": "Chromium NX",
+      "repo": "shodowlo/chromium-nx",
+      "section": "Manual",
+      "version_hint": "",
+      "category": "tool",
+      "description": "The Chromium browser as a homebrew. Experimental.",
+      "details": "Chromium NX is the Chromium browser as a homebrew.\n\nIt is experimental: it can be slow or not start at all. Start it in Title Mode (hold R while you launch a game): it needs the full memory. On the first start it downloads its Chromium image (about 430 MB) by itself."
+    },
+    {
       "name": "clayjamclassic_nx",
       "title": "Clay Jam Classic",
       "repo": "ChanseyIsTheBest/clayjamclassic_nx",
@@ -3463,6 +3473,16 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "switchfox",
+      "title": "SwitchFox",
+      "repo": "ipungsx/SwitchFox",
+      "section": "Manual",
+      "version_hint": "",
+      "category": "tool",
+      "description": "The Firefox browser as a homebrew. Experimental.",
+      "details": "SwitchFox is the Firefox (Gecko) browser as a homebrew.\n\nIt is experimental: it can be slow or not start at all. Start it in Title Mode (hold R while you launch a game): it needs the full memory. On the first start it downloads its image switchfox.ext4 (about 490 MB) by itself."
     },
     {
       "name": "switchinfonx",
