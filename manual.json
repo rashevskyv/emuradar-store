@@ -2184,5 +2184,21 @@
     "title": "SwitchTR Manager",
     "section": "Digest",
     "category": "tool"
+  },
+  {
+    "repo": "ipungsx/SwitchFox",
+    "title": "SwitchFox",
+    "section": "Manual",
+    "category": "tool",
+    "description": "The Firefox browser as a homebrew. Experimental.",
+    "details": "SwitchFox is the Firefox (Gecko) browser as a homebrew.\n\nIt is experimental: it can be slow or not start at all. Start it in Title Mode (hold R while you launch a game): it needs the full memory. On the first start it downloads its image switchfox.ext4 (about 490 MB) by itself."
+  },
+  {
+    "repo": "shodowlo/chromium-nx",
+    "title": "Chromium NX",
+    "section": "Manual",
+    "category": "tool",
+    "description": "The Chromium browser as a homebrew. Experimental.",
+    "details": "Chromium NX is the Chromium browser as a homebrew.\n\nIt is experimental: it can be slow or not start at all. Start it in Title Mode (hold R while you launch a game): it needs the full memory. On the first start it downloads its Chromium image (about 430 MB) by itself."
   }
 ]
