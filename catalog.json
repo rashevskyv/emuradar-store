@@ -362,6 +362,13 @@
       "category": "port"
     },
     {
+      "name": "cardwars_nx",
+      "title": "CardWars nx",
+      "repo": "simplePsyduck/CardWars_nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "castlevania-revamped-open-source-edition-switch",
       "title": "Castlevania: ReVamped - Open Source Edition",
       "repo": "delsonazevedo/Castlevania-ReVamped-Open-Source-Edition-Switch",
@@ -527,6 +534,13 @@
       "version_hint": "",
       "category": "port",
       "details": "Conker: Live & Reloaded (Xbox), statically recompiled. You need your own unpacked retail NTSC (North America) disc in sdmc:/switch/clx/game/ (default.xbe inside). Start with title takeover: hold R while you open a game, then pick this app in hbmenu. The first start compiles shaders and can stutter; let it finish."
+    },
+    {
+      "name": "contra-rebirth-recomp-switch",
+      "title": "contra rebirth recomp switch",
+      "repo": "sodasoba1/contra-rebirth-recomp-switch",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "cosmologyofkyoto-recompiled",
@@ -1386,6 +1400,13 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "isaac-switch-native",
+      "title": "isaac switch native",
+      "repo": "antoniotorres02/isaac-switch-native",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "iwbtg-remastered-tribute-edition-switch",

@@ -180,6 +180,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "isaac-switch-native",
+  "repo": "antoniotorres02/isaac-switch-native",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "jak-project-nx",
   "repo": "fildicio/jak-project-nx",
   "reason": "no .nro inside the archive assets"
