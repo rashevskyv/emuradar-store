@@ -2218,5 +2218,8 @@
     "title": "cvhd-recomp",
     "section": "Digest",
     "category": "tool"
+  },
+  {
+    "repo": "Insektaure/LegendsZADebugMenu"
   }
 ]
