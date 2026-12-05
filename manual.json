@@ -2251,5 +2251,8 @@
     "title": "sys-ftpd Next",
     "section": "Digest",
     "category": "tool"
+  },
+  {
+    "repo": "harrysof/VectorNX"
   }
 ]
