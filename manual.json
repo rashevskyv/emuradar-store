@@ -2233,5 +2233,11 @@
   },
   {
     "repo": "ArakiW/rr3-switch"
+  },
+  {
+    "repo": "xsaja/tekken6-nx",
+    "title": "tekken6-nx",
+    "section": "Digest",
+    "category": "port"
   }
 ]
