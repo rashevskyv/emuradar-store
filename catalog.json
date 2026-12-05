@@ -601,6 +601,14 @@
       "category": "port"
     },
     {
+      "name": "cvhd-recomp",
+      "title": "cvhd-recomp",
+      "repo": "rashevskyv/cvhd-recomp",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "tool"
+    },
+    {
       "name": "cvrevamped_nx",
       "title": "cvrevamped nx",
       "repo": "bshurikan/cvrevamped_nx",
@@ -1029,6 +1037,20 @@
       "category": "port"
     },
     {
+      "name": "fnv-nx",
+      "title": "FNV NX",
+      "repo": "CypherNoodle/FNV-NX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "forbidden-memories-recompiled-switch-enhanced",
+      "title": "Forbidden Memories Recompiled Switch Enhanced",
+      "repo": "Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "fpslocker",
       "title": "Fpslocker",
       "repo": "ChanseyIsTheBest/FPSLocker",
@@ -1417,6 +1439,13 @@
       "category": "port"
     },
     {
+      "name": "iz2s-cheese",
+      "title": "iz2s cheese",
+      "repo": "byizmysh/iz2s-cheese",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "iz2s-platform",
       "title": "IZ2S Platform",
       "repo": "byizmysh/IZ2S-Platform",
@@ -1687,6 +1716,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "legendszadebugmenu",
+      "title": "LegendsZADebugMenu",
+      "repo": "Insektaure/LegendsZADebugMenu",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "legobatman-recomp",
@@ -2023,6 +2059,13 @@
       "repo": "delsonazevedo/nbajam_nx",
       "section": "Android",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "nbastreet3",
+      "title": "nbastreet3",
+      "repo": "sBananz/nbastreet3",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "nearchuckle_nx",
@@ -2814,6 +2857,13 @@
       "category": "emu"
     },
     {
+      "name": "rr3-switch",
+      "title": "rr3 switch",
+      "repo": "ArakiW/rr3-switch",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "rr6-nx",
       "title": "rr6-nx",
       "repo": "ChanseyIsTheBest/rr6-nx",
@@ -3575,6 +3625,22 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "sys-clk",
+      "title": "sys-clk",
+      "repo": "retronx-team/sys-clk",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "tool"
+    },
+    {
+      "name": "sys-ftpd",
+      "title": "sys-ftpd Next",
+      "repo": "nyanpasu64/sys-ftpd",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "tool"
+    },
+    {
       "name": "sys-ticon",
       "title": "sys-ticon",
       "repo": "masagrator/sys-ticon",
@@ -3620,6 +3686,14 @@
       "repo": "markaurel13/tekken3-nx",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "tekken6-nx",
+      "title": "tekken6-nx",
+      "repo": "xsaja/tekken6-nx",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
     },
     {
       "name": "tf2_nx",

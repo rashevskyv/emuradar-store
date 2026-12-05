@@ -240,6 +240,11 @@
   "reason": "no published release"
  },
  {
+  "name": "legendszadebugmenu",
+  "repo": "Insektaure/LegendsZADebugMenu",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "libultraship-switch",
   "repo": "PalindromicBreadLoaf/libultraship-switch",
   "reason": "no published release"
@@ -572,6 +577,11 @@
  {
   "name": "switchwakerhd",
   "repo": "centollOS/SwitchWakerHD",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "sys-ftpd",
+  "repo": "nyanpasu64/sys-ftpd",
   "reason": "no .nro inside the archive assets"
  },
  {
