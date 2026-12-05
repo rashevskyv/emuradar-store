@@ -2239,5 +2239,17 @@
     "title": "tekken6-nx",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "retronx-team/sys-clk",
+    "title": "sys-clk",
+    "section": "Digest",
+    "category": "tool"
+  },
+  {
+    "repo": "nyanpasu64/sys-ftpd",
+    "title": "sys-ftpd Next",
+    "section": "Digest",
+    "category": "tool"
   }
 ]
