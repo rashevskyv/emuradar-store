@@ -11,6 +11,13 @@
       "version_hint": "R28-NX1"
     },
     {
+      "name": "2on1-installer",
+      "title": "2on1 installer",
+      "repo": "natsumecy/2on1-installer",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "a8retry_nx",
       "title": "Asphalt 8: Retry",
       "repo": "aks796/a8retry_nx",
@@ -85,6 +92,13 @@
       "section": "Digest",
       "version_hint": "",
       "category": "emu"
+    },
+    {
+      "name": "amiipad",
+      "title": "amiipad",
+      "repo": "toadharvard/amiipad",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "angrybirds2_nx",
@@ -2299,6 +2313,13 @@
       "category": "tool"
     },
     {
+      "name": "nx-remote-play",
+      "title": "NX Remote Play",
+      "repo": "electrotamp/NX-Remote-Play",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "nx-torrent-player",
       "title": "NX-torrent-player",
       "repo": "shodowlo/NX-torrent-player",
@@ -2470,6 +2491,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "ounce2nx",
+      "title": "Ounce2NX",
+      "repo": "traumzip/Ounce2NX",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "outrun2-decomp",
@@ -3493,6 +3521,13 @@
       "version_hint": ""
     },
     {
+      "name": "switch-playtime-tracker",
+      "title": "switch playtime tracker",
+      "repo": "gowithme-club/switch-playtime-tracker",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "switch-retro-offline",
       "title": "ra-offline",
       "repo": "cheasan/switch-retro-offline",
@@ -4073,6 +4108,13 @@
       "repo": "NaGaa95/vcmi_nx",
       "section": "PC",
       "version_hint": "1.8.0 R2"
+    },
+    {
+      "name": "vectornx",
+      "title": "VectorNX",
+      "repo": "harrysof/VectorNX",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "vita3k-nx",

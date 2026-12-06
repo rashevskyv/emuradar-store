@@ -515,11 +515,6 @@
   "reason": "no published release"
  },
  {
-  "name": "strikers",
-  "repo": "new-coke/strikers",
-  "reason": "no .nro inside the archive assets"
- },
- {
   "name": "super-odyssey-pc-recomp",
   "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
   "reason": "no .nro inside the archive assets"
