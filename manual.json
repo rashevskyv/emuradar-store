@@ -2272,5 +2272,8 @@
   },
   {
     "repo": "timschneeb/nsmbw-nx"
+  },
+  {
+    "repo": "ida64/cardloader"
   }
 ]
