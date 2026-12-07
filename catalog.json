@@ -57,6 +57,14 @@
       "category": "emu"
     },
     {
+      "name": "acnh-manager",
+      "title": "ACNH-Manager",
+      "repo": "acnh-game/acnh-manager",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "tool"
+    },
+    {
       "name": "acnh-power-pockets",
       "title": "ACNH Power Pockets",
       "repo": "chatelp/ACNH-Power-Pockets",
@@ -376,9 +384,23 @@
       "category": "port"
     },
     {
+      "name": "cardloader",
+      "title": "cardloader",
+      "repo": "ida64/cardloader",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "cardwars_nx",
       "title": "CardWars nx",
       "repo": "simplePsyduck/CardWars_nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "castlevania-rebirth-recomp-switch",
+      "title": "castlevania rebirth recomp switch",
+      "repo": "sodasoba1/castlevania-rebirth-recomp-switch",
       "section": "",
       "version_hint": ""
     },
@@ -2234,6 +2256,13 @@
       "version_hint": ""
     },
     {
+      "name": "nsmbw-nx",
+      "title": "nsmbw nx",
+      "repo": "timschneeb/nsmbw-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "nsp-auto-installer-maker",
       "title": "NSP Auto Installer Maker",
       "repo": "CNX17/NSP-Auto-Installer-Maker",
@@ -2464,6 +2493,13 @@
       "category": "port"
     },
     {
+      "name": "opensyobonnx",
+      "title": "OpenSyobonNX",
+      "repo": "doggywatty/OpenSyobonNX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "openxcom-switch",
       "title": "XCOM (OpenXcom)",
       "repo": "alexart878/OpenXcom-switch",
@@ -2496,6 +2532,13 @@
       "name": "ounce2nx",
       "title": "Ounce2NX",
       "repo": "traumzip/Ounce2NX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "ouncemtp",
+      "title": "ouncemtp",
+      "repo": "venustrikes/ouncemtp",
       "section": "",
       "version_hint": ""
     },
@@ -2722,6 +2765,14 @@
       "name": "prototype2-nx",
       "title": "prototype2-nx",
       "repo": "penettrator/prototype2-nx",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
+      "name": "pure-nx",
+      "title": "Pure (czn999)",
+      "repo": "cznn999/pure-nx",
       "section": "Digest",
       "version_hint": "",
       "category": "port"
