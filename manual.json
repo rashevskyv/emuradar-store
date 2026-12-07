@@ -2296,5 +2296,11 @@
     "title": "Pure (czn999)",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "Vasin228/timeshift-nx",
+    "title": "timeshift-nx",
+    "section": "Digest",
+    "category": "port"
   }
 ]
