@@ -2284,5 +2284,17 @@
   },
   {
     "repo": "venustrikes/ouncemtp"
+  },
+  {
+    "repo": "acnh-game/acnh-manager",
+    "title": "ACNH-Manager",
+    "section": "Digest",
+    "category": "tool"
+  },
+  {
+    "repo": "cznn999/pure-nx",
+    "title": "Pure (czn999)",
+    "section": "Digest",
+    "category": "port"
   }
 ]
