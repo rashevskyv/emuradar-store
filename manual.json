@@ -2302,5 +2302,8 @@
     "title": "timeshift-nx",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "Bizzerowasnotavailable/beatbanger-nx"
   }
 ]
