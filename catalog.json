@@ -228,6 +228,13 @@
       "category": "port"
     },
     {
+      "name": "beatbanger-nx",
+      "title": "beatbanger nx",
+      "repo": "Bizzerowasnotavailable/beatbanger-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "bejeweled3-nx",
       "title": "bejeweled3 nx",
       "repo": "ChanseyIsTheBest/bejeweled3-nx",
@@ -2031,6 +2038,13 @@
       "category": "tool"
     },
     {
+      "name": "mw3nx",
+      "title": "mw3nx",
+      "repo": "dxmxlxtxxn/mw3nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "n64modernruntime-nx",
       "title": "N64ModernRuntime",
       "repo": "PalindromicBreadLoaf/N64ModernRuntime-nx",
@@ -2355,6 +2369,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "nx2-brerun",
+      "title": "nx2 brerun",
+      "repo": "byizmysh/nx2-brerun",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "nx_firmware",
@@ -4009,6 +4030,14 @@
       "category": "emu"
     },
     {
+      "name": "timeshift-nx",
+      "title": "timeshift-nx",
+      "repo": "Vasin228/timeshift-nx",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "titansouls-nx",
       "title": "TitanSouls-nx",
       "repo": "siiiimooooon/TitanSouls-nx",
@@ -4116,6 +4145,13 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "undisputed3-nx",
+      "title": "Undisputed3 NX",
+      "repo": "Biancato-Diego/Undisputed3-NX",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "unleashedrecomp-nx2",

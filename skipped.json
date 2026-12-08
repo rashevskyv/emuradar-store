@@ -285,6 +285,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "mw3nx",
+  "repo": "dxmxlxtxxn/mw3nx",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "n64modernruntime-nx",
   "repo": "PalindromicBreadLoaf/N64ModernRuntime-nx",
   "reason": "no published release"
