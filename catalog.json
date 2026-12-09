@@ -1579,6 +1579,13 @@
       "category": "port"
     },
     {
+      "name": "kanelynch-nx",
+      "title": "kanelynch nx",
+      "repo": "iqbalriz/kanelynch-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "kart-recomp",
       "title": "kart recomp",
       "repo": "MIXIDtheSilly/kart-recomp",
@@ -2791,6 +2798,13 @@
       "category": "port"
     },
     {
+      "name": "psi-ops-switch",
+      "title": "Psi Ops Switch",
+      "repo": "ModSeS/Psi-Ops-Switch",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "pure-nx",
       "title": "Pure (czn999)",
       "repo": "cznn999/pure-nx",
@@ -3191,6 +3205,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "sm3dl-nx",
+      "title": "sm3dl nx",
+      "repo": "Thorhax/sm3dl-nx",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "sm63redux_nx",
@@ -4272,6 +4293,13 @@
       "name": "yamu-nx",
       "title": "yamu nx",
       "repo": "powermoonoff/yamu-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "yatmb",
+      "title": "YATMB",
+      "repo": "STS78721/YATMB",
       "section": "",
       "version_hint": ""
     },

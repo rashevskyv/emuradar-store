@@ -145,6 +145,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "grand-theft-auto-iv-native-port-nintendo-switch",
+  "repo": "kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
+  "reason": "only .rar/.zst archives: not supported"
+ },
+ {
   "name": "gvasviewer",
   "repo": "turtle-insect/GvasViewer",
   "reason": "no .nro inside the archive assets"
@@ -470,6 +475,11 @@
   "reason": "no published release"
  },
  {
+  "name": "sm3dl-nx",
+  "repo": "Thorhax/sm3dl-nx",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "sms-switch",
   "repo": "chasem-dev/sms-switch",
   "reason": "no published release"
@@ -622,6 +632,11 @@
  {
   "name": "wireguard-nx",
   "repo": "UnderwaterOverground/wireguard-nx",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "yatmb",
+  "repo": "STS78721/YATMB",
   "reason": "no .nro inside the archive assets"
  },
  {
