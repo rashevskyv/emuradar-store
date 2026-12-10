@@ -191,10 +191,11 @@
     "category": "port"
   },
   {
-    "repo": "centollOS/SwitchWaker",
-    "title": "The Legend of Zelda: The Wind Waker — SwitchWaker",
+    "repo": "rashevskyv/SwitchWaker",
+    "title": "The Legend of Zelda: The Wind Waker — SwitchWaker UA",
     "section": "Manual",
-    "category": "port"
+    "category": "port",
+    "description": "The Wind Waker (GameCube) port, our fork: file mods, Ukrainian translation support, analog camera. Bring your own game files."
   },
   {
     "repo": "centollOS/SwitchWakerHD",
@@ -2365,5 +2366,12 @@
     "title": "NXLoad",
     "section": "Manual",
     "category": "tool"
+  },
+  {
+    "repo": "luketanti/CyberFoil",
+    "title": "CyberFoil",
+    "section": "Manual",
+    "category": "tool",
+    "description": "Installs NSP, NSZ, XCI and XCZ files."
   }
 ]
