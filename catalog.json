@@ -181,6 +181,14 @@
       "version_hint": ""
     },
     {
+      "name": "augustus",
+      "title": "Caesar III (Augustus)",
+      "repo": "Keriew/augustus",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Enhanced Caesar III engine re-implementation with quality-of-life improvements."
+    },
+    {
       "name": "autorunhq-autorun",
       "title": "Wine-NX",
       "repo": "autorunhq/autorun",
@@ -287,10 +295,11 @@
     },
     {
       "name": "bm64switch",
-      "title": "BM64Switch",
+      "title": "Bomberman 64",
       "repo": "paulodiasred/BM64Switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Switch homebrew adaptation of BM64Recomp using N64Recomp and libultraship/OpenGL. Accepts your USA ROM and offers NRO/NSP packages, saves and a PT-BR translation; applet mode and executable code mods are not supported."
     },
     {
       "name": "bo2-360-nx",
@@ -301,10 +310,11 @@
     },
     {
       "name": "bo2-requiem-nx",
-      "title": "BO2 Requiem NX",
+      "title": "Call of Duty: Black Ops II",
       "repo": "HDErick/BO2-Requiem-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Beta port of the PC Black Ops II decompilation to Nintendo Switch, using libnx and DXVK. Requires your Steam game files. Zombies and Multiplayer modes only; online is planned for Beta 2 and split screen is experimental."
     },
     {
       "name": "borealis",
@@ -360,6 +370,14 @@
       "version_hint": ""
     },
     {
+      "name": "bully-nx",
+      "title": "Bully: Anniversary Edition",
+      "repo": "givethesourceplox/bully-NX",
+      "section": "Android",
+      "version_hint": "",
+      "description": "A Switch compatibility wrapper for the Android 64-bit Anniversary Edition of Bully. Loads the original native library and assets from your own APK v1.4.311. The maintainer identifies it as unfinished work with temporary runtime workarounds."
+    },
+    {
       "name": "bully_nx",
       "title": "Bully NX",
       "repo": "NaGaa95/bully_nx",
@@ -386,7 +404,8 @@
       "title": "Burnout 3: Takedown",
       "repo": "antoxa2584x/burnout3-sw",
       "section": "Xbox",
-      "version_hint": ""
+      "version_hint": "",
+      "description": "Xbox executable lifted into C, with native Switch/Linux renderers and per-mode graphics settings."
     },
     {
       "name": "buttonbreakswitch",
@@ -435,17 +454,19 @@
     },
     {
       "name": "cbfd-switch",
-      "title": "CBFD Switch",
+      "title": "Conker's Bad Fur Day",
       "repo": "DomazinUS/CBFD-Switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Nintendo Switch recompilation port of Conker's Bad Fur Day. Requires the user's own ROM and a compatible homebrew environment."
     },
     {
       "name": "cddaforswitch",
-      "title": "CDDAforSwitch",
+      "title": "Cataclysm: Dark Days Ahead",
       "repo": "H-Wenfeng/CDDAforSwitch",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native Nintendo Switch homebrew port of Cataclysm: Dark Days Ahead. The freely available game adds Switch controls, touch shortcuts and a virtual keyboard in its published package."
     },
     {
       "name": "celeste64-switch",
@@ -475,7 +496,8 @@
       "repo": "ChanseyIsTheBest/MarathonRecomp-NX",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Switch-specific fork of Marathon Recompiled, adapting Sonic 2006 Xbox 360 code."
     },
     {
       "name": "chanseyisthebest-mesa-switch",
@@ -647,7 +669,8 @@
       "repo": "NaGaa95/ctr2_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Original ARM64 Android library running through a minimal Android compatibility host on Switch."
     },
     {
       "name": "ctr_nx",
@@ -655,7 +678,8 @@
       "repo": "NaGaa95/ctr_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Original ARM64 Android library running through a minimal Android compatibility host on Switch."
     },
     {
       "name": "cvhd-recomp",
@@ -745,10 +769,11 @@
     },
     {
       "name": "daytona-nx-modern",
-      "title": "Daytona NX Modern",
+      "title": "Daytona USA",
       "repo": "Thorhax/Daytona-NX-Modern",
-      "section": "",
-      "version_hint": ""
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Native Switch adaptation of the arcade Model 2 recompilation."
     },
     {
       "name": "dbipatcher",
@@ -788,7 +813,8 @@
       "repo": "R-drg/defjam-sw",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Xbox code statically rebuilt with an NV2A/audio runtime for Switch and Linux."
     },
     {
       "name": "dekopon",
@@ -835,6 +861,14 @@
       "version_hint": "0.95b"
     },
     {
+      "name": "devilutionx",
+      "title": "Diablo",
+      "repo": "diasurgical/devilutionX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Open-source engine reimplementation of Diablo 1 & Hellfire for Nintendo Switch."
+    },
+    {
       "name": "dishonored-nx",
       "title": "dishonored-nx",
       "repo": "cznn999/dishonored-nx",
@@ -844,10 +878,11 @@
     },
     {
       "name": "dk64recomp-nx",
-      "title": "DK64Recomp NX",
+      "title": "Donkey Kong 64",
       "repo": "Trinalord777/DK64Recomp-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Donkey Kong 64 recompilation port for Nintendo Switch homebrew. The release archive is prepared for SD-card installation with the user's own compatible N64 ROM."
     },
     {
       "name": "dkc1recomp-nx",
@@ -1016,10 +1051,11 @@
     },
     {
       "name": "fear-nx",
-      "title": "fear nx",
+      "title": "F.E.A.R. NX",
       "repo": "infriker/fear-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Native Nintendo Switch port of the Xbox 360 game, statically recompiled to AArch64 with ReXGlue and a Vulkan/Mesa renderer. Requires your own compatible Xbox 360 data."
     },
     {
       "name": "feedingfrenzy-nx",
@@ -1107,7 +1143,8 @@
       "repo": "antoxa2584x/flatout2-sw",
       "section": "Xbox",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Xbox executable lifted into C, with native Switch/Linux renderers and per-mode graphics settings."
     },
     {
       "name": "fnv-nx",
@@ -1145,6 +1182,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "ftl_switch",
+      "title": "FTL: Faster Than Light",
+      "repo": "eortas/FTL_switch",
+      "section": "iOS",
+      "version_hint": "",
+      "description": "Switch host for the iPad ARM64 executable, replacing iOS APIs through libnx/EGL/SDL2."
     },
     {
       "name": "fulldex",
@@ -1215,7 +1260,8 @@
       "repo": "VasilkovND/gears2-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "ReXGlue PowerPC-to-C++ translation with a native deko3d renderer; the user builds game code and shaders locally."
     },
     {
       "name": "gen1recomp",
@@ -1252,7 +1298,8 @@
       "repo": "boraeskicioglu/goldenballoon_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Golden Balloon source-port adaptation of Diddy Kong Racing for Nintendo Switch. Provides a native libnx build and a published NRO using compatible original game data."
     },
     {
       "name": "gow-collection-nx",
@@ -1315,6 +1362,14 @@
       "category": "port"
     },
     {
+      "name": "gw3nx",
+      "title": "Geometry Wars 3: Dimensions Evolved",
+      "repo": "Theonesabove/gw3nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android ARMv7 code runs through dynarmic JIT with a Switch Android/JNI compatibility runtime."
+    },
+    {
       "name": "gzdoom-nx-modern",
       "title": "GZDoom NX Modern",
       "repo": "Thorhax/GZDoom-NX-Modern",
@@ -1335,7 +1390,8 @@
       "repo": "thelinkin3000/halo-ce-universal",
       "section": "Xbox",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "OpenCE-based Halo: Combat Evolved port for Switch, built from the Xbox decompilation with deko3d rendering. Includes a dedicated Switch package, controller support and documented multiplayer features; requires your own Xbox game data."
     },
     {
       "name": "happywheels_nx",
@@ -1511,6 +1567,14 @@
       "version_hint": ""
     },
     {
+      "name": "isaacrecomp",
+      "title": "The Binding of Isaac (Flash)",
+      "repo": "whylurking/IsaacRecomp",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Targets the original Flash Isaac rather than Rebirth. Every platform requires Isaac.exe from the player’s Steam copy; PC archives, Android APK and Switch homebrew have separate installation guides."
+    },
+    {
       "name": "iwbtg-remastered-tribute-edition-switch",
       "title": "IWBTGR Tribute Edition",
       "repo": "kaizerfcm/iwbtg-remastered-tribute-edition-switch",
@@ -1554,7 +1618,8 @@
       "repo": "fildicio/jak-project-switch",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Unofficial Switch adaptation of the OpenGOAL Jak and Daxter trilogy work. Beta releases provide individual NROs and extraction tools for the user's own game copies."
     },
     {
       "name": "jazz2",
@@ -1563,6 +1628,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "jet-set-radio-nx",
+      "title": "Jet Set Radio",
+      "repo": "lemasterxar5/jet-set-radio-nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Jet Set Radio homebrew wrapper for the Android ARMv7 edition on Nintendo Switch. Runs the game's ARM code with the android32 compatibility layer, using the supported Android files."
     },
     {
       "name": "jetpackjoyride_nx",
@@ -1592,6 +1665,14 @@
       "repo": "sthetix/JoyOff",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "julius",
+      "title": "Caesar III (Julius)",
+      "repo": "bvschaik/julius",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Open-source re-implementation of Caesar III for Nintendo Switch."
     },
     {
       "name": "kaidrop",
@@ -1944,7 +2025,8 @@
       "repo": "nebadasSwifty/masseffect-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "ReXGlue translates the Xbox 360 PowerPC executable to Switch ARM64. The browser installer assembles an SD package locally; the Russian two-disc edition needs both discs. The README records slow startup, frame-rate dips and a black title-screen planet."
     },
     {
       "name": "max_nx_v2-1-131",
@@ -1963,10 +2045,11 @@
     },
     {
       "name": "mcdub3-nx",
-      "title": "mcdub3 nx",
+      "title": "Midnight Club 3: DUB Edition / Remix",
       "repo": "laureladastra/mcdub3-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Xbox DUB Edition and Remix statically recompiled to native desktop and Switch programs."
     },
     {
       "name": "medabots-nx",
@@ -1983,11 +2066,27 @@
       "version_hint": ""
     },
     {
+      "name": "megaman64recomp-nx",
+      "title": "Mega Man 64",
+      "repo": "adumah/MegaMan64Recomp-NX",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Native Nintendo Switch static recompilation of Mega Man 64."
+    },
+    {
       "name": "megamanx-nx",
       "title": "MegaManX NX",
       "repo": "Thorhax/MegaManX-NX",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "melee-nx",
+      "title": "Super Smash Bros. Melee",
+      "repo": "KawaiiBunga/Melee-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Native AArch64 adaptation of melee-pc using Aurora GX, Dawn and Mesa NVK."
     },
     {
       "name": "mercenaries2-nx",
@@ -2029,10 +2128,11 @@
     },
     {
       "name": "mkdd-nx",
-      "title": "mkdd nx",
+      "title": "Mario Kart: Double Dash!!",
       "repo": "digdat0/mkdd-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "GameCube static recompilation with configurable camera/display options and native Switch input."
     },
     {
       "name": "mkwii-switch-builder",
@@ -2261,10 +2361,11 @@
     },
     {
       "name": "nfsmostwanted2012-android-switch",
-      "title": "NFSMostWanted2012 Android Switch",
+      "title": "Need for Speed: Most Wanted (2012 Android)",
       "repo": "SantiBros/NFSMostWanted2012-Android-Switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Android",
+      "version_hint": "",
+      "description": "The Android edition of Most Wanted 2012 adapted for Switch with a compatibility loader and Dynarmic CPU recompilation. Supports controllers and offline play, using your own version 1.3.128 APK/OBB; remains experimental."
     },
     {
       "name": "nfsmw-nx",
@@ -2272,7 +2373,8 @@
       "repo": "StevensND/nfsmw-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "tool"
+      "category": "tool",
+      "description": "Most Wanted 2005 from Xbox 360 statically recompiled with ReXGlue for Switch. A browser-based installer selects regional builds and prepares shaders from your own disc; demanding areas and first-run shader compilation can reduce smoothness."
     },
     {
       "name": "nfsu1-sw",
@@ -2280,7 +2382,8 @@
       "repo": "antoxa2584x/nfsu1-sw",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation of the original Xbox Need for Speed: Underground for Switch and Linux. Documents NRO variants for OpenGL and Vulkan with the game's own Xbox files."
     },
     {
       "name": "nfsu2-sw",
@@ -2288,7 +2391,16 @@
       "repo": "antoxa2584x/nfsu2-sw",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "The original Xbox version of Underground 2 translated to C for Switch, with Vulkan/OpenGL renderers, widescreen, saves and two-player split screen. Requires extracted Xbox data; some lighting and texture modes remain unfinished."
+    },
+    {
+      "name": "nfsuc-sw",
+      "title": "Need for Speed: Carbon",
+      "repo": "antoxa2584x/nfsuc-sw",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation of the original Xbox Need for Speed: Carbon for Nintendo Switch. The documented nfscx package includes target-specific launch and graphics choices."
     },
     {
       "name": "nier-recomp",
@@ -2335,6 +2447,14 @@
       "version_hint": ""
     },
     {
+      "name": "nsmbw-switch",
+      "title": "New Super Mario Bros. Wii",
+      "repo": "schuler-ph/nsmbw-switch",
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Source-build static recompilation of New Super Mario Bros. Wii for Switch 1 homebrew, with local co-op. No prebuilt NRO is distributed; use your own USA SMNE01 revision 1 disc data."
+    },
+    {
       "name": "nsp-auto-installer-maker",
       "title": "NSP Auto Installer Maker",
       "repo": "CNX17/NSP-Auto-Installer-Maker",
@@ -2372,7 +2492,8 @@
       "repo": "PalindromicBreadLoaf/NX-Diffuser",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Nintendo Switch adaptation of G-Diffuser for F-Zero X. Documents an NRO-based setup and optional 64DD Expansion Kit support."
     },
     {
       "name": "nx-ips-romfs-compilation",
@@ -2550,6 +2671,14 @@
       "version_hint": "1.2.1"
     },
     {
+      "name": "openlara",
+      "title": "Tomb Raider",
+      "repo": "XProger/OpenLara",
+      "section": "PS1/PC",
+      "version_hint": "",
+      "description": "Classic Tomb Raider engine recreation running natively on Nintendo Switch."
+    },
+    {
       "name": "openmohaa_nx",
       "title": "Medal of Honor: Allied Assault",
       "repo": "NaGaa95/openmohaa_nx",
@@ -2585,6 +2714,14 @@
       "repo": "doggywatty/OpenSyobonNX",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "opentyrian-nx",
+      "title": "Tyrian",
+      "repo": "theflippedbit/opentyrian-nx",
+      "section": "PC (DOS)",
+      "version_hint": "",
+      "description": "Switch-specific OpenTyrian fork using devkitPro switch-dev. Original Tyrian data/setup and homebrew deployment remain separate from installing the compiler toolchain."
     },
     {
       "name": "openxcom-switch",
@@ -2657,6 +2794,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "paperboat-nx-modern",
+      "title": "Paper Mario",
+      "repo": "Thorhax/PaperBoat-NX-Modern",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "PaperBoat adaptation of Paper Mario for Nintendo Switch homebrew. Releases provide an NRO and the port's own resource archive; original game data still comes from the user's copy."
     },
     {
       "name": "papersplease_nx",
@@ -2764,6 +2909,14 @@
       "version_hint": ""
     },
     {
+      "name": "pokemon-ds-widescreen-switch",
+      "title": "Pokemon Fulldex",
+      "repo": "mamesj/pokemon-ds-widescreen-switch",
+      "section": "Nintendo DS",
+      "version_hint": "",
+      "description": "Renamed Pokémon DS Widescreen project, now with Android and GBA games. Uses emulator cores and a game-aware widescreen layout: not a native recompilation. Your own ROMs are required."
+    },
+    {
       "name": "pokemon-fulldex",
       "title": "pokemon ds widescreen (Port)",
       "repo": "mamesj/pokemon-fulldex",
@@ -2808,7 +2961,8 @@
       "repo": "jacquesdupontd/port0r",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Port0r provides a Sega Rally Championship port for Nintendo Switch. The Switch guide and switch-v0.5.3 release identify the matching game and target."
     },
     {
       "name": "ppsspp-nx",
@@ -2932,6 +3086,14 @@
       "version_hint": "1.6.1 rai"
     },
     {
+      "name": "rampagere",
+      "title": "Rampage: Total Destruction",
+      "repo": "jjmhalew/RampageRE",
+      "section": "PlayStation 2",
+      "version_hint": "",
+      "description": "Rewritten native game engine; the slower reference recompilation is a separate execution path."
+    },
+    {
       "name": "rbonaldi-switch-hero",
       "title": "Switch Hero (RafaelBonaldi)",
       "repo": "RBonaldi/switch-hero",
@@ -2966,6 +3128,14 @@
       "repo": "reflex909/2ship2harkinian-Switch",
       "section": "Nintendo 64",
       "version_hint": "4.0.2"
+    },
+    {
+      "name": "rekhcom",
+      "title": "Kingdom Hearts: Chain of Memories",
+      "repo": "MatyMeatBoy/ReKHCoM",
+      "section": "Gameboy Advance",
+      "version_hint": "",
+      "description": "Native reconstruction-based port of the GBA Kingdom Hearts: Chain of Memories for Android and Switch. Target packages are beta builds and require a compatible cartridge dump from your own copy."
     },
     {
       "name": "renpy-switch",
@@ -3086,7 +3256,8 @@
       "repo": "ChanseyIsTheBest/sa2-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "sa2-nx adapts the Xbox 360 XBLA Sonic Adventure 2 to Switch through ReXGlue. Its current graphics path uses deko3d/reNut rather than the older NVK implementation."
     },
     {
       "name": "sa2-nx-installer",
@@ -3146,7 +3317,8 @@
       "repo": "cutarev/sh2-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Silent Hill 2’s PC executable statically recompiled for Switch ARM64, with compatibility for documented Enhanced Edition packs. Requires the exact supported executable and your game installation; shaders and high-frame-rate video decoding have limitations."
     },
     {
       "name": "sh3-nx",
@@ -3154,7 +3326,16 @@
       "repo": "cutarev/sh3-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "emu"
+      "category": "emu",
+      "description": "sh3-nx recompiles the Windows PC Silent Hill 3 executable from x86 to C and then Switch ARM64. Windows interfaces are reimplemented over SDL2/OpenGL; a separate Linux x64 debugging build is also documented."
+    },
+    {
+      "name": "sh4-nx",
+      "title": "Silent Hill 4: The Room",
+      "repo": "72ak/sh4-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Nintendo Switch static recompilation port of Silent Hill 4: The Room using its PC GOG edition. The project documents execution on Switch, widescreen and source-specific runtime changes."
     },
     {
       "name": "shank1-nx",
@@ -3196,6 +3377,14 @@
       "category": "port"
     },
     {
+      "name": "shipwright",
+      "title": "Zelda: Ocarina of Time",
+      "repo": "HarbourMasters/Shipwright",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Ship of Harkinian native Switch port of Ocarina of Time (v8.0.6 Switch release)."
+    },
+    {
       "name": "shipwright-switch",
       "title": "The Legened of Zelda: Ocarina of Time",
       "repo": "timschneeb/Shipwright-Switch",
@@ -3232,6 +3421,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "simpsons-port",
+      "title": "The Simpsons",
+      "repo": "cheviman/simpsons-port",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Native adaptation built from the Simpsons arcade decompilation, with Arcade and home-oriented variants. Every platform needs assets from your own exact MAME simpsons World four-player set 1 ROM set."
     },
     {
       "name": "sims3-nx",
@@ -3553,10 +3750,11 @@
     },
     {
       "name": "strikers",
-      "title": "strikers",
+      "title": "Super Mario Strikers",
       "repo": "new-coke/strikers",
-      "section": "",
-      "version_hint": ""
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Native port built from the community decompilation. Version 2.0.0 adds rollback LAN/online multiplayer; Switch-to-PC matches currently desynchronize. Requires your own supported disc data."
     },
     {
       "name": "sts2_nx",
@@ -3824,7 +4022,8 @@
       "repo": "centollOS/SwitchWakerHD",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Wind Waker HD from Wii U, statically recompiled for Switch with deko3d graphics, touchscreen menus, gyro aiming and save states. Prepare the build from your own supported Wii U dump using the project installer or toolchain."
     },
     {
       "name": "swordigo_nx",
@@ -3871,7 +4070,8 @@
       "repo": "boraeskicioglu/tasm2_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android ARMv7 game adapted to Switch, with controller input, touch, local saves and an offline costume shop."
     },
     {
       "name": "tdkr_nx",
@@ -3963,7 +4163,8 @@
       "repo": "R-drg/the-simpsons-game-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Switch port of the Xbox 360 executable using a browser installer that processes your ISO/folder locally. Heavy particles can dip below 30 FPS and new effects can hitch during pipeline compilation."
     },
     {
       "name": "the-simpsons-hit-and-run",
@@ -4167,7 +4368,8 @@
       "repo": "liartes/torchlight-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Nintendo Switch static recompilation of the Xbox Live Arcade version of Torchlight. Needs the user's own full Xbox 360 game package and a full-memory launch."
     },
     {
       "name": "torchlight-rekindled",
@@ -4368,6 +4570,14 @@
       "repo": "ChanseyIsTheBest/wmw_nx",
       "section": "Android",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "woodyre",
+      "title": "Woody Woodpecker: Escape from Buzz Buzzard Park",
+      "repo": "jjmhalew/WoodyRE",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Engine reimplementation using the original PC CD’s data, with texture replacement and controller support."
     },
     {
       "name": "xash3d-fwgs",

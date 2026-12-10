@@ -25,6 +25,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "bully-nx",
+  "repo": "givethesourceplox/bully-NX",
+  "reason": "no published release"
+ },
+ {
   "name": "bully_nx",
   "repo": "NaGaa95/bully_nx",
   "reason": "no published release"
@@ -112,6 +117,11 @@
  {
   "name": "fpslocker",
   "repo": "ChanseyIsTheBest/FPSLocker",
+  "reason": "no published release"
+ },
+ {
+  "name": "ftl_switch",
+  "repo": "eortas/FTL_switch",
   "reason": "no published release"
  },
  {
@@ -325,11 +335,6 @@
   "reason": "no published release"
  },
  {
-  "name": "nextendo-status",
-  "repo": "jean-louis1776/nextendo-status",
-  "reason": "no published release"
- },
- {
   "name": "nier-recomp",
   "repo": "IamWilmar/nier-recomp",
   "reason": "no .nro or .zip asset"
@@ -342,6 +347,11 @@
  {
   "name": "ns2jb-modloader",
   "repo": "SebaaMG/ns2jb-modloader",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "nsmbw-switch",
+  "repo": "schuler-ph/nsmbw-switch",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -425,6 +435,11 @@
   "reason": "no published release"
  },
  {
+  "name": "rekhcom",
+  "repo": "MatyMeatBoy/ReKHCoM",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "renut_nx_ultimate_base",
   "repo": "ChanseyIsTheBest/renut_nx_ultimate_base",
   "reason": "no published release"
@@ -473,6 +488,11 @@
   "name": "shield-l4t-kernel-4-9",
   "repo": "NaGaa95/shield-l4t-kernel-4.9",
   "reason": "no published release"
+ },
+ {
+  "name": "shipwright",
+  "repo": "HarbourMasters/Shipwright",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "simple-trainer-bl2-switch",
