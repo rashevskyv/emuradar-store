@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build catalog.json: one entry per GitHub repo listed in the SwitchPorts README.
+"""Build catalog.json: one entry per GitHub repo listed in the SwitchPorts README or the RecompNX list.
 
     python catalog.py                  fetch the README, merge manual.json
     python catalog.py --readme FILE    use a saved copy (offline)
@@ -16,6 +16,8 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 README_URL = "https://raw.githubusercontent.com/ChanseyIsTheBest/SwitchPorts/main/README.md"
+# RecompNX (Switch launcher for recomps, gbatemp.net/threads/recompnx-v1-0-0.687413): its built-in game list.
+RECOMPNX_URL = "https://raw.githubusercontent.com/CodyG0228/RecompNX/main/romfs/catalog.json"
 USER_AGENT = "emuradar-store-catalog"
 
 COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
@@ -132,7 +134,20 @@ def load_manual(path):
     return items
 
 
-def build_catalog(readme_text, manual=()):
+RECOMPNX_SYSTEMS = {"N64": "Nintendo 64", "GC": "GameCube", "X360": "Xbox 360", "PLAYSTATION-2": "PlayStation 2",
+                    "PC-DOS": "PC (DOS)", "GAME-BOY-ADVANCE": "Gameboy Advance", "NINTENDO-DS": "Nintendo DS",
+                    "IOS": "iOS"}
+
+
+def recompnx_rows(data):
+    """RecompNX catalog.json -> rows like the README's; section = the game's original platform."""
+    return [{"title": g.get("title") or "", "repo": g["repo"], "version_hint": "",
+             "section": RECOMPNX_SYSTEMS.get(g.get("system"), g.get("system") or ""),
+             **({"description": g["description"]} if g.get("description") else {})}
+            for g in data.get("games", []) if isinstance(g.get("repo"), str) and g["repo"].count("/") == 1]
+
+
+def build_catalog(readme_text, manual=(), extra=()):
     rows, no_link = parse_readme(readme_text)
     by_repo = {}
     duplicates = 0
@@ -142,8 +157,15 @@ def build_catalog(readme_text, manual=()):
             duplicates += 1
             continue
         by_repo[key] = row
+    from_extra = set()
+    for row in extra:  # other lists (RecompNX) only add repos the README does not have
+        key = row["repo"].lower()
+        if key not in by_repo:
+            by_repo[key] = row
+            from_extra.add(key)
     for item in manual:  # manual entries win over parsed ones, field by field
         key = item["repo"].lower()
+        from_extra.discard(key)  # a repo named in manual.json is kept as listed there
         if item.get("disabled") is True:  # drop the row, parsed or not; nothing is added
             by_repo.pop(key, None)
             continue
@@ -152,6 +174,13 @@ def build_catalog(readme_text, manual=()):
             by_repo[key].update(extra)
         else:
             by_repo[key] = {"title": "", "repo": item["repo"], "section": "", "version_hint": "", **extra}
+
+    # A RecompNX repo whose slug another entry already has is a fork of a listed game:
+    # adding it would rename the listed package and break its updates on consoles.
+    taken = Counter(slugify(e["repo"].split("/")[1]) for k, e in by_repo.items() if k not in from_extra)
+    for key in from_extra:
+        if taken[slugify(by_repo[key]["repo"].split("/")[1])]:
+            del by_repo[key]
 
     items = sorted(by_repo.values(), key=lambda e: e["repo"].lower())
     for item, name in zip(items, assign_names([e["repo"] for e in items])):
@@ -184,12 +213,18 @@ def fetch_readme(source):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--readme", default=README_URL, help="URL or local file of the README")
-    ap.add_argument("--manual", default=os.path.join(ROOT, "manual.json"))
+    ap.add_argument("--recompnx", default=RECOMPNX_URL, help="URL or local file of the RecompNX catalog.json")
+    ap.add_argument("--manual",default=os.path.join(ROOT, "manual.json"))
     ap.add_argument("--out", default=os.path.join(ROOT, "catalog.json"))
     args = ap.parse_args(argv)
     sys.stdout.reconfigure(encoding="utf-8")
 
-    catalog = build_catalog(fetch_readme(args.readme), load_manual(args.manual))
+    try:
+        extra = recompnx_rows(json.loads(fetch_readme(args.recompnx)))
+    except Exception as e:  # noqa: BLE001  a dead side list must not stop the store
+        print(f"warning: RecompNX list skipped: {e}")
+        extra = []
+    catalog = build_catalog(fetch_readme(args.readme), load_manual(args.manual), extra)
     with open(args.out, "w", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
     print(f"{len(catalog['entries'])} entries, {catalog['rows_without_github_link']} rows without a GitHub link, "

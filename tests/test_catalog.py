@@ -154,6 +154,24 @@ class Manual(unittest.TestCase):
         self.assertEqual(json.dumps(a), json.dumps(b))
         self.assertEqual([e["name"] for e in a["entries"]], sorted(e["name"] for e in a["entries"]))
 
+    def test_recompnx_adds_new_repos_and_skips_forks_of_listed_games(self):
+        extra = catalog.recompnx_rows({"games": [
+            {"title": "Thing again", "repo": "O/thing"},             # README has it: README row stays
+            {"title": "Fork", "repo": "fork/Thing"},                 # same slug as o/thing: skipped
+            {"title": "New", "repo": "n/new-port", "description": "D", "system": "N64"},
+            {"title": "Mine", "repo": "x/mine"},                     # manual overrides it: kept
+            {"title": "Gone", "repo": "y/gone"},                     # manual disables it
+            {"title": "Bad", "repo": "no-owner"},
+        ]})
+        cat = catalog.build_catalog(self.text, [{"repo": "x/mine", "section": "Manual"},
+                                                {"repo": "y/gone", "disabled": True}], extra)
+        got = {e["repo"]: e for e in cat["entries"]}
+        self.assertEqual(sorted(got), ["n/new-port", "o/thing", "x/mine"])
+        self.assertEqual(got["o/thing"]["section"], "PC")
+        self.assertEqual((got["n/new-port"]["section"], got["n/new-port"]["description"]), ("Nintendo 64", "D"))
+        self.assertEqual(got["x/mine"]["section"], "Manual")
+        self.assertEqual(got["o/thing"]["name"], "thing")  # the listed package keeps its name
+
 
 if __name__ == "__main__":
     unittest.main()
