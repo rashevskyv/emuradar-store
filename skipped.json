@@ -325,6 +325,11 @@
   "reason": "no published release"
  },
  {
+  "name": "nextendo-status",
+  "repo": "jean-louis1776/nextendo-status",
+  "reason": "no published release"
+ },
+ {
   "name": "nier-recomp",
   "repo": "IamWilmar/nier-recomp",
   "reason": "no .nro or .zip asset"
