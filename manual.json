@@ -2373,5 +2373,8 @@
     "section": "Manual",
     "category": "tool",
     "description": "Installs NSP, NSZ, XCI and XCZ files."
+  },
+  {
+    "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort"
   }
 ]
