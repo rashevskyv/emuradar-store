@@ -155,6 +155,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "harrypotter3nx",
+  "repo": "Ananasiy/HarryPotter3NX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "hayatog-switchu",
   "repo": "HayatoG/SwitchU",
   "reason": "no .nro inside the archive assets"
@@ -213,6 +218,11 @@
   "name": "keyx",
   "repo": "TOM-BadEN/KeyX",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "kh358-nx",
+  "repo": "fildicio/kh358-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "kinestop",
@@ -482,7 +492,7 @@
  {
   "name": "sms-switch",
   "repo": "chasem-dev/sms-switch",
-  "reason": "no published release"
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "sonic-cd-11-decompilation",
@@ -618,6 +628,11 @@
   "name": "tico-tresdeesse",
   "repo": "ticohq/tico-tresdeesse",
   "reason": "no published release"
+ },
+ {
+  "name": "ttydrecomp",
+  "repo": "gminustwo/ttydrecomp",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "twilightprincess-hblauncher",

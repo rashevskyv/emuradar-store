@@ -41,6 +41,13 @@
       "category": "port"
     },
     {
+      "name": "abseasons_nx",
+      "title": "abseasons nx",
+      "repo": "aks796/abseasons_nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "abspace_nx",
       "title": "Angry Birds Space HD",
       "repo": "aks796/abspace_nx",
@@ -208,6 +215,13 @@
       "name": "bangaio-nx",
       "title": "bangaio nx",
       "repo": "ChanseyIsTheBest/bangaio-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "barnyard-nx",
+      "title": "Barnyard NX",
+      "repo": "JohnJames29/Barnyard-NX",
       "section": "",
       "version_hint": ""
     },
@@ -659,6 +673,15 @@
       "version_hint": ""
     },
     {
+      "name": "cyberfoil",
+      "title": "CyberFoil",
+      "repo": "luketanti/CyberFoil",
+      "section": "Manual",
+      "version_hint": "",
+      "category": "tool",
+      "description": "Installs NSP, NSZ, XCI and XCZ files."
+    },
+    {
       "name": "d-smile_nx",
       "title": "D.Smile",
       "repo": "1timewire1/D.Smile_nx",
@@ -961,6 +984,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "f-cry3-nx",
+      "title": "F Cry3 NX",
+      "repo": "plv890/F-Cry3-NX",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "fallout-ce-switch",
@@ -1330,6 +1360,13 @@
       "version_hint": ""
     },
     {
+      "name": "harrypotter3nx",
+      "title": "HarryPotter3NX",
+      "repo": "Ananasiy/HarryPotter3NX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "hayatog-armsx2-nx",
       "title": "Armsx2 NX",
       "repo": "HayatoG/ARMSX2-NX",
@@ -1615,6 +1652,13 @@
       "category": "tool"
     },
     {
+      "name": "kh358-nx",
+      "title": "kh358 nx",
+      "repo": "fildicio/kh358-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "khux_nx",
       "title": "Kingdom Hearts Union χ Dark Road",
       "repo": "NaGaa95/KHUx_nx",
@@ -1818,6 +1862,13 @@
       "repo": "NaGaa95/lnsor_nx",
       "section": "Android",
       "version_hint": "1.0.1"
+    },
+    {
+      "name": "localsend-nx",
+      "title": "localsend nx",
+      "repo": "azselim/localsend-nx",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "lsfg-nx",
@@ -2407,6 +2458,14 @@
       "version_hint": ""
     },
     {
+      "name": "nxload",
+      "title": "NXLoad",
+      "repo": "Small182/NXLoad",
+      "section": "Manual",
+      "version_hint": "",
+      "category": "tool"
+    },
+    {
       "name": "nxnandmanager",
       "title": "NxNandManager",
       "repo": "THZoria/NxNandManager",
@@ -2888,6 +2947,13 @@
       "version_hint": ""
     },
     {
+      "name": "recompnx",
+      "title": "RecompNX",
+      "repo": "CodyG0228/RecompNX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "redriver2-switch",
       "title": "Driver 2 (REDRIVER2)",
       "repo": "jamyaro/REDRIVER2-switch",
@@ -2920,6 +2986,13 @@
       "name": "renut_nx_ultimate_base",
       "title": "renut nx ultimate base",
       "repo": "ChanseyIsTheBest/renut_nx_ultimate_base",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "repop-switch",
+      "title": "rePOP Switch",
+      "repo": "barelyagamer/rePOP-Switch",
       "section": "",
       "version_hint": ""
     },
@@ -3530,6 +3603,13 @@
       "version_hint": ""
     },
     {
+      "name": "supermk-nx",
+      "title": "supermk nx",
+      "repo": "Niecks90/supermk-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "supermodel-nx",
       "title": "Supermodel",
       "repo": "toniisound/supermodel-nx",
@@ -3731,11 +3811,12 @@
     },
     {
       "name": "switchwaker",
-      "title": "The Legend of Zelda: The Wind Waker — SwitchWaker",
-      "repo": "centollOS/SwitchWaker",
+      "title": "The Legend of Zelda: The Wind Waker — SwitchWaker UA",
+      "repo": "rashevskyv/SwitchWaker",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "The Wind Waker (GameCube) port, our fork: file mods, Ukrainian translation support, analog camera. Bring your own game files."
     },
     {
       "name": "switchwakerhd",
@@ -4119,6 +4200,13 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "ttydrecomp",
+      "title": "ttydrecomp",
+      "repo": "gminustwo/ttydrecomp",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "tw2de_nx",
       "title": "tw2de_nx",
       "repo": "recomp-nx/tw2de_nx",
@@ -4216,6 +4304,13 @@
       "repo": "NaGaa95/vcmi_nx",
       "section": "PC",
       "version_hint": "1.8.0 R2"
+    },
+    {
+      "name": "vcs_nx",
+      "title": "vcs nx",
+      "repo": "unlimited6204/vcs_nx",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "vectornx",
