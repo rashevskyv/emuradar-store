@@ -2385,5 +2385,23 @@
   },
   {
     "repo": "sBananz/nflstreet2"
+  },
+  {
+    "repo": "absrdm/Pokeswitch",
+    "title": "Pokeswitch",
+    "section": "Digest",
+    "category": "port"
+  },
+  {
+    "repo": "LoLrD/gtav-nx",
+    "title": "gtav-nx",
+    "section": "Digest",
+    "category": "port"
+  },
+  {
+    "repo": "centollOS/SwitchWaker",
+    "title": "The Legend of Zelda: The Wind Waker — SwitchWaker",
+    "section": "Digest",
+    "category": "port"
   }
 ]
