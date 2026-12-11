@@ -160,6 +160,11 @@
   "reason": "only .rar/.zst archives: not supported"
  },
  {
+  "name": "gtav-nx",
+  "repo": "LoLrD/gtav-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "gvasviewer",
   "repo": "turtle-insect/GvasViewer",
   "reason": "no .nro inside the archive assets"

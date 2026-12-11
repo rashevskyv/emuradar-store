@@ -484,6 +484,15 @@
       "version_hint": "1.1.0"
     },
     {
+      "name": "centollos-switchwaker",
+      "title": "The Legend of Zelda: The Wind Waker — SwitchWaker",
+      "repo": "centollOS/SwitchWaker",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port",
+      "description": "GameCube Wind Waker rebuilt from decompiled code for Switch, with native rendering, saves and an options menu. USA and European revision-0 discs require matching builds; performance and shader limitations remain documented."
+    },
+    {
       "name": "ch7218-flash",
       "title": "ch7218 flash",
       "repo": "adamrb/ch7218-flash",
@@ -1347,6 +1356,14 @@
       "version_hint": "1.0.2"
     },
     {
+      "name": "gtav-nx",
+      "title": "gtav-nx",
+      "repo": "LoLrD/gtav-nx",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "guardian-heroes-recomp-public",
       "title": "guardian heroes recomp public",
       "repo": "rashevskyv/guardian-heroes-recomp-public",
@@ -1787,6 +1804,13 @@
       "name": "krkr-ns",
       "title": "krkr ns",
       "repo": "DrFlyingPig/krkr-ns",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "kung-fu-chaos-switchport",
+      "title": "Kung Fu Chaos SwitchPort",
+      "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
       "section": "",
       "version_hint": ""
     },
@@ -2336,6 +2360,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "emu"
+    },
+    {
+      "name": "nflstreet2",
+      "title": "nflstreet2",
+      "repo": "sBananz/nflstreet2",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "nfm-switch-port",
@@ -2932,6 +2963,14 @@
       "version_hint": ""
     },
     {
+      "name": "pokeswitch",
+      "title": "Pokeswitch",
+      "repo": "absrdm/Pokeswitch",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "polonx-switchu",
       "title": "SwitchU",
       "repo": "PoloNX/SwitchU",
@@ -3094,6 +3133,15 @@
       "description": "Rewritten native game engine; the slower reference recompilation is a separate execution path."
     },
     {
+      "name": "rashevskyv-switchwaker",
+      "title": "The Legend of Zelda: The Wind Waker — SwitchWaker UA",
+      "repo": "rashevskyv/SwitchWaker",
+      "section": "Manual",
+      "version_hint": "",
+      "category": "port",
+      "description": "The Wind Waker (GameCube) port, our fork: file mods, Ukrainian translation support, analog camera. Bring your own game files."
+    },
+    {
       "name": "rbonaldi-switch-hero",
       "title": "Switch Hero (RafaelBonaldi)",
       "repo": "RBonaldi/switch-hero",
@@ -3128,6 +3176,13 @@
       "repo": "reflex909/2ship2harkinian-Switch",
       "section": "Nintendo 64",
       "version_hint": "4.0.2"
+    },
+    {
+      "name": "rehomm4",
+      "title": "ReHoMM4",
+      "repo": "evilHazzarD/ReHoMM4",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "rekhcom",
@@ -3772,6 +3827,13 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "sunset-port",
+      "title": "sunset port",
+      "repo": "cheviman/sunset-port",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "super-mario-bros--remastered-switch",
       "title": "Super Mario Bros. Remastered",
       "repo": "delsonazevedo/Super-Mario-Bros.-Remastered-Switch",
@@ -4006,15 +4068,6 @@
       "section": "Digest",
       "version_hint": "",
       "category": "tool"
-    },
-    {
-      "name": "switchwaker",
-      "title": "The Legend of Zelda: The Wind Waker — SwitchWaker UA",
-      "repo": "rashevskyv/SwitchWaker",
-      "section": "Manual",
-      "version_hint": "",
-      "category": "port",
-      "description": "The Wind Waker (GameCube) port, our fork: file mods, Ukrainian translation support, analog camera. Bring your own game files."
     },
     {
       "name": "switchwakerhd",
