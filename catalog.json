@@ -2535,6 +2535,14 @@
       "category": "port"
     },
     {
+      "name": "nx-js",
+      "title": "nx.js",
+      "repo": "TooTallNate/nx.js",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "nx-mcp",
       "title": "NX MCP",
       "repo": "CompSciOrBust/NX-MCP",
@@ -3555,6 +3563,13 @@
       "category": "port"
     },
     {
+      "name": "smm2recomp",
+      "title": "smm2recomp",
+      "repo": "smm2recomp/smm2recomp",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "sms-switch",
       "title": "sms switch",
       "repo": "chasem-dev/sms-switch",
@@ -4446,6 +4461,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "triaevum-switch",
+      "title": "TriAevum Switch",
+      "repo": "JohnUzoka/TriAevum-Switch",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "tte_nx",

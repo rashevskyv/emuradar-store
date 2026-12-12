@@ -10,6 +10,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "barnyard-nx",
+  "repo": "JohnJames29/Barnyard-NX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "ben10-nx",
   "repo": "LaLemniscata/ben10-nx",
   "reason": "no .nro inside the archive assets"
@@ -517,6 +522,11 @@
  {
   "name": "sm3dl-nx",
   "repo": "Thorhax/sm3dl-nx",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "smm2recomp",
+  "repo": "smm2recomp/smm2recomp",
   "reason": "no .nro inside the archive assets"
  },
  {
