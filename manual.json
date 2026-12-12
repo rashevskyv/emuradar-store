@@ -2406,5 +2406,11 @@
   },
   {
     "repo": "smm2recomp/smm2recomp"
+  },
+  {
+    "repo": "TooTallNate/nx.js",
+    "title": "nx.js",
+    "section": "Digest",
+    "category": "port"
   }
 ]
