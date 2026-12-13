@@ -18,6 +18,30 @@
       "version_hint": ""
     },
     {
+      "name": "a5_nx",
+      "title": "Asphalt 5 HD",
+      "repo": "7UNC46/a5_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (AArch32, libnx32) (Android (32-bit)). v0.3.0, 21 Nov 2026, release ships a5_nx.nro; targets Asphalt 5 HD 3.4.1, own APK required."
+    },
+    {
+      "name": "a6_nx",
+      "title": "Asphalt 6: Adrenaline",
+      "repo": "7UNC46/a6_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (AArch32, libnx32) (Android (32-bit)). v0.8.0, 18 Nov 2026, release ships a6_nx.nro; targets Asphalt 6: Adrenaline HD 1.3.3, own APK required."
+    },
+    {
+      "name": "a7_nx",
+      "title": "Asphalt 7: Heat",
+      "repo": "7UNC46/a7_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (AArch32, libnx32) (Android (32-bit)). v0.2.0, 21 Nov 2026, release ships a7_nx.nro; menus, races and sound work on hardware, a race can be played to the results screen; own APK/OBB required."
+    },
+    {
       "name": "a8retry_nx",
       "title": "Asphalt 8: Retry",
       "repo": "aks796/a8retry_nx",
@@ -38,14 +62,24 @@
       "repo": "aks796/abforever_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2023). v1.0.0, 6 Oct 2026; own Android game required."
+    },
+    {
+      "name": "abrio_nx",
+      "title": "Angry Birds Rio",
+      "repo": "aks796/abrio_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android, 2011). v1.0.0, 7 Dec 2026, release ships abrio_nx.zip; runs the game's own libAngryBirdsRio.so (Rovio Rio 2.6.8); own APK required."
     },
     {
       "name": "abseasons_nx",
-      "title": "abseasons nx",
+      "title": "Angry Birds Seasons",
       "repo": "aks796/abseasons_nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android, 2010). v1.0.0, 7 Dec 2026, release ships abseasons_nx.zip; runs the game's own libAngryBirdsSeasonsFull.so (Rovio 6.6.2); own APK required."
     },
     {
       "name": "abspace_nx",
@@ -54,6 +88,22 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "abstarwars_nx",
+      "title": "Angry Birds Star Wars",
+      "repo": "aks796/abstarwars_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android, 2012). v1.0.0, 7 Dec 2026, release ships abstarwars_nx.zip; runs the game's own libAngryBirdsStarWars.so (Star Wars 1.5.11); own APK required."
+    },
+    {
+      "name": "abyssal_nx",
+      "title": "ABYSSAL: Deep 3D Submarine Odyssey",
+      "repo": "artslay/abyssal_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (Godot) (Android, 2016). v1.0.3, 3 Oct 2026; own game files required."
     },
     {
       "name": "acgc-switch-port",
@@ -93,12 +143,60 @@
       "version_hint": ""
     },
     {
+      "name": "afro-nx",
+      "title": "Afro Samurai",
+      "repo": "BWDB07/afro-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2009). v0.1.2, 27 Nov 2026, browser installer builds the package from your own European Xbox 360 disc ISO; native 720p, 30 FPS cap at stock clocks; early"
+    },
+    {
+      "name": "airbornenx",
+      "title": "Asphalt 8: Airborne",
+      "repo": "Kevin-J2006/AirborneNX",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (recompilation) (Android, 2013). v1.1.0, 5 Oct 2026, full release ships AirborneNX.nro; own game files required."
+    },
+    {
+      "name": "albw-nx",
+      "title": "The Legend of Zelda: A Link Between Worlds",
+      "repo": "FurryLilManChild/ALBW-nx",
+      "section": "DS",
+      "version_hint": "",
+      "description": "Switch port (3DS, 2013). 0.5.0 (prerelease), 30 Nov 2026, Early, ships a Switch zip."
+    },
+    {
       "name": "alice-nx",
       "title": "alice-nx",
       "repo": "adumah/alice-nx",
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "alien-vs--predator-gold-switch",
+      "title": "Alien vs Predator Gold",
+      "repo": "retronx-team/Alien-vs.-Predator-Gold-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "AvP Gold Switch Edition, m4xw; Thorhax Modern Sep 2026 [SP] (PC, 2000). v0.0.3, 3 Mar 2019"
+    },
+    {
+      "name": "amateursurgeon3_nx",
+      "title": "Amateur Surgeon 3",
+      "repo": "simplePsyduck/AmateurSurgeon3_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android). v1.0, 19 Nov 2026, release ships amateursurgeon3_nx.nro; fully playable in the author's tests per its release notes; own APK + OBB (v1.43) required. Note: the repo README still carries a stale \"first build, not yet run\" status line from before the release."
+    },
+    {
+      "name": "amateursurgeon4_nx",
+      "title": "Amateur Surgeon 4",
+      "repo": "simplePsyduck/AmateurSurgeon4_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android). v1.0, 19 Nov 2026, release ships amateursurgeon4_nx.nro; own APK (v2.7.10) required (was source-build only on 18 Nov 2026)"
     },
     {
       "name": "amiigo",
@@ -114,6 +212,14 @@
       "repo": "toadharvard/amiipad",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "amsterdoom-nintendo-switch-port",
+      "title": "Amsterdoom",
+      "repo": "DavidStolk/amsterdoom-nintendo-switch-port",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (PC, 2000). Direct NRO in repo."
     },
     {
       "name": "angrybirds2_nx",
@@ -145,11 +251,27 @@
       "version_hint": ""
     },
     {
+      "name": "aodx-recomp",
+      "title": "Arcus Odyssey",
+      "repo": "sixtyeightk/AODX-Recomp",
+      "section": "Sega",
+      "version_hint": "",
+      "description": "Static recompilation (segagenesisrecomp), AODX Recompiled (Sega Genesis / Mega Drive, 1991). v1.0.0, 16 Nov 2026, buildable source, no prebuilt release; builder produces the Switch .nro from your own USA ROM"
+    },
+    {
       "name": "aom_nx",
       "title": "Adventures of Mana",
       "repo": "NaGaa95/aom_nx",
       "section": "Android",
       "version_hint": "1.0.3"
+    },
+    {
+      "name": "aota_nx",
+      "title": "Tyrion Cuthbert: Attorney of the Arcane",
+      "repo": "sukalibur9/aota_nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Unity wrapper (PC, 2023). WIP, not yet playable per its README, no releases"
     },
     {
       "name": "atmosphere",
@@ -168,10 +290,11 @@
     },
     {
       "name": "atomic-bomberman",
-      "title": "atomic bomberman",
+      "title": "Atomic Bomberman",
       "repo": "rashevskyv/atomic-bomberman",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 1997). v1.0.8, 31 Oct 2026; own game files required."
     },
     {
       "name": "audiorelaynx",
@@ -197,6 +320,30 @@
       "category": "port"
     },
     {
+      "name": "avatar_nx",
+      "title": "James Cameron's Avatar",
+      "repo": "iqbalriz/avatar_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader / native AArch32 wrapper (Android (Gameloft), 2009). v0.1.0, 27 Nov 2026, release ships avatar_nx.nro + zip; runs the 32-bit Android build (1.0.2) natively; own APK + data required; early."
+    },
+    {
+      "name": "aw-nx",
+      "title": "Call of Duty: Advanced Warfare",
+      "repo": "yassinsolim/aw-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (XenonRecomp) (Xbox 360, 2014). v0.3.4, 12 Dec 2026, campaign + multiplayer (TU17 + map packs) + Exo Zombies; own game discs required."
+    },
+    {
+      "name": "backstab-nx",
+      "title": "Backstab HD",
+      "repo": "LeventeHogger/backstab-nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android-.so loader (AArch32) (Android, 2011). WIP, source-build only, Nov 2026, no releases yet; experimental per its README; unverified"
+    },
+    {
       "name": "badpiggies_nx",
       "title": "Bad Piggies",
       "repo": "ChanseyIsTheBest/badpiggies_nx",
@@ -209,7 +356,8 @@
       "repo": "ChanseyIsTheBest/baldi_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.0, 15 Aug 2026, own Android game files required."
     },
     {
       "name": "bananakong_nx",
@@ -217,14 +365,16 @@
       "repo": "ChanseyIsTheBest/bananakong_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2013). v1.0.0, 18 Sep 2026, own Android game files required."
     },
     {
       "name": "bangaio-nx",
-      "title": "bangaio nx",
+      "title": "Bangai-O HD: Missile Fury",
       "repo": "ChanseyIsTheBest/bangaio-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2011). v1.0.1, 5 Nov 2026, own Xbox 360 game files required."
     },
     {
       "name": "barnyard-nx",
@@ -239,7 +389,24 @@
       "repo": "ChanseyIsTheBest/battd_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2018). v1.0.3, 23 Sep 2026, own Android game files required."
+    },
+    {
+      "name": "battleblockrecomp-nx",
+      "title": "BattleBlock Theater",
+      "repo": "andresarevalo1/BattleBlockRecomp-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2013). v0.2.0, 22 Oct 2026, Early; own Xbox 360 game required."
+    },
+    {
+      "name": "battleship-remix",
+      "title": "Super Smash Bros., Smash Remix",
+      "repo": "lucasliet/BattleShip-remix",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Decompilation port (BattleShip-Remix, built on BattleShip) (N64, fan expansion (Smash Remix 2.0.1)). v2.0.1-port.16, 7 Dec 2026, 16 Nov 2026"
     },
     {
       "name": "battleship-switch",
@@ -251,10 +418,27 @@
     },
     {
       "name": "beatbanger-nx",
-      "title": "beatbanger nx",
+      "title": "Beat Banger",
       "repo": "Bizzerowasnotavailable/beatbanger-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Fan-made reimplementation (from scratch, C99) (PC). v5.8, 7 Dec 2026, release ships beatbanger-nx.nro; pre-alpha: engine, song playback, title/level/difficulty/options screens, lives, pause and results work; story cutscenes and remaining screens still to come; 720p on stock clocks; own game files required; additional port: Emil283498 (beat-banger-switch) v1.0, 9 Nov 2026, Godot 4.7.2 Switch port, [additional port](https://github.com/Emil283498/beat-banger-switch)."
+    },
+    {
+      "name": "beatsaber-nsw",
+      "title": "Beat Saber",
+      "repo": "RobinVRL/Beatsaber-NSW",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Quest engine loader (Android/Unity compatibility layer) (Meta Quest). v0.2.0, 18 Nov 2026, release ships Beatsaber.nro; **WIP: gameplay verified in an emulator only, real Switch hardware untested per its README**; own..."
+    },
+    {
+      "name": "bejeweled-deluxe-nx",
+      "title": "Bejeweled Deluxe",
+      "repo": "Puyodead1/bejeweled-deluxe-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (devkitPro/libnx + SDL2, from the Bejeweled Deluxe decompilation) (PC (PopCap), 2004). v1.0.0, 18 Nov 2026, release ships bejeweled.nro."
     },
     {
       "name": "bejeweled3-nx",
@@ -265,10 +449,11 @@
     },
     {
       "name": "ben10-nx",
-      "title": "ben10 nx",
+      "title": "Ben 10: Protector of Earth",
       "repo": "LaLemniscata/ben10-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Recompilation (PS2, 2007). v1.1.4, 6 Nov 2026."
     },
     {
       "name": "betterbedrock-nx",
@@ -279,19 +464,54 @@
       "category": "port"
     },
     {
+      "name": "bia2_nx",
+      "title": "Brothers in Arms 2: Global Front HD",
+      "repo": "mzy1996/bia2_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit .so loader) (Android, 2011). v1.0.0, 6 Dec 2026, release ships bia2_nx_v1.0.0.zip; reaches the tutorial on a real Switch per its README (intro, touch, movement, cover/fire/reload, right-stick look); own 1.0.4 APK + cache required; early."
+    },
+    {
+      "name": "biko3-switch-runtime",
+      "title": "Biko 3",
+      "repo": "ruje0504-2/biko3-switch-runtime",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Native port (PS2, 2001). NRO v1.0.79"
+    },
+    {
+      "name": "blacklight_reswitch",
+      "title": "blacklight_reswitch",
+      "repo": "lemasterxar5/blacklight_reswitch",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port",
+      "description": "Static recompilation (Xbox 360). 1.2.1, 11 Dec 2026, full release ships renut.nro + deko3d shaders; own Xbox 360 copy required."
+    },
+    {
       "name": "bloons_pop_nx",
       "title": "Bloons Pop!",
       "repo": "ChanseyIsTheBest/bloons_pop_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2021). v1.0.0, 11 Sep 2026, own Android game files required."
+    },
+    {
+      "name": "blume",
+      "title": "Watch Dogs",
+      "repo": "VibePorter/Blume",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2014). WIP, source-build only, 30 Nov 2026, no binary release; boot, menus, audio, cutscenes and interactive mission triggers verified crash-free on physical Swi..."
     },
     {
       "name": "blur-nx",
-      "title": "blur nx",
+      "title": "Blur",
       "repo": "ChanseyIsTheBest/blur-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2010). v1.0.2, 26 Nov 2026, release ships blur-nx.nro; plays on console per its README (boot, menus, career, races, ~30 FPS at stock clocks); own Xbox 360 disc + title update 2 required."
     },
     {
       "name": "bm64switch",
@@ -300,6 +520,22 @@
       "section": "Nintendo 64",
       "version_hint": "",
       "description": "Switch homebrew adaptation of BM64Recomp using N64Recomp and libultraship/OpenGL. Accepts your USA ROM and offers NRO/NSP packages, saves and a PT-BR translation; applet mode and executable code mods are not supported."
+    },
+    {
+      "name": "bmherorecomp-nx",
+      "title": "Bomberman Hero",
+      "repo": "simplePsyduck/BMHeroRecomp-NX",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Static recompilation (BMHeroRecomp) (N64, 1998). beta-v1 (prerelease), 20 Nov 2026, Early, ships BMHero_nx.nro; second project is source-build only."
+    },
+    {
+      "name": "bo1-zombies-enhanced-edition",
+      "title": "Call of Duty: Black Ops",
+      "repo": "Thaolia/bo1-zombies-enhanced-edition",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source reconstruction (PC, 2010). v1.1.1, 30 Nov 2026; additional port (Zombies only): Thaolia (bo1-zombies-enhanced-edition), release 2026-11-26_v2, decompiled-engine port, playable solo/multiplayer per the author; n..."
     },
     {
       "name": "bo2-360-nx",
@@ -317,6 +553,14 @@
       "description": "Beta port of the PC Black Ops II decompilation to Nintendo Switch, using libnx and DXVK. Requires your Steam game files. Zombies and Multiplayer modes only; online is planned for Beta 2 and split screen is experimental."
     },
     {
+      "name": "bombsquad_nx",
+      "title": "BombSquad",
+      "repo": "aks796/bombsquad_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2014). v1.0.0, 7 Sep 2026; own Android game required; additional port: BombSquad: Rebombed (aks796)."
+    },
+    {
       "name": "borealis",
       "title": "Borealis",
       "repo": "PalindromicBreadLoaf/borealis",
@@ -330,7 +574,16 @@
       "repo": "ChanseyIsTheBest/bouncemasters_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2018). v1.0.0, 3 Sep 2026, own Android game files required."
+    },
+    {
+      "name": "bourne-nx",
+      "title": "Robert Ludlum's The Bourne Conspiracy",
+      "repo": "zhtipu/Bourne-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2008). v0.1.0, 28 Nov 2026, beta: boots and plays, every mission map loads, ~30 FPS at 1428 MHz per README; NSP built from your own copy."
     },
     {
       "name": "brextreme-nx",
@@ -348,6 +601,14 @@
       "version_hint": ""
     },
     {
+      "name": "brutal-recomp",
+      "title": "Brütal Legend",
+      "repo": "dtnprt/brutal-recomp",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (PC, 2013). WIP, source-build only, 6 Dec 2026, runs into the first mission with sound at 25–30 FPS handheld per its README; little beyond the first mission tried; videos play without sound, no on..."
+    },
+    {
       "name": "bs_joyride_nx",
       "title": "BombSquad: Joyride Modpack",
       "repo": "aks796/bs_joyride_nx",
@@ -363,11 +624,28 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "buckshot-roulette-nx",
+      "title": "Buckshot Roulette",
+      "repo": "HolyJoey/buckshot-roulette-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (Godot, deko3d) (PC). v1.0.0, 4 Dec 2026, full release; own Steam copy required."
+    },
+    {
       "name": "budokai3-nx",
-      "title": "Budokai3 nx",
+      "title": "Dragon Ball Z: Budokai 3 HD",
       "repo": "ramonDias07/Budokai3-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue), source-build only (Xbox 360 (HD Collection), 2012). v0.1.62, 26 Nov 2026, release tools generate B3.nro from your own USA/Japan Xbox 360 dump; battles and campaign tested on a physical Switch per its README (~46 FPS average in heavy scenes on mildly overclocked test clocks); second port: Budokai-NX by alexyt2021es, displayed version 0.4, deko3d, based on NovaPowers' PC upstream."
+    },
+    {
+      "name": "buffy-nx",
+      "title": "Buffy the Vampire Slayer",
+      "repo": "FOTLabs/buffy-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2002). v1.0.1, 21 Oct 2026."
     },
     {
       "name": "bully-nx",
@@ -408,6 +686,14 @@
       "description": "Xbox executable lifted into C, with native Switch/Linux renderers and per-mode graphics settings."
     },
     {
+      "name": "bustershiddentreasure-nx",
+      "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
+      "repo": "simplePsyduck/BustersHiddenTreasure-NX",
+      "section": "Sega",
+      "version_hint": "",
+      "description": "Native port (Genesis / Mega Drive, 1993). v1.0, 17 Nov 2026, release ships BustersHiddenTreasure_nx.nro; widescreen, music player, level select, cheats and achievements per its release notes; own US ROM required"
+    },
+    {
       "name": "buttonbreakswitch",
       "title": "ButtonBreakSwitch",
       "repo": "StrongEnough295/ButtonBreakSwitch",
@@ -432,17 +718,35 @@
     },
     {
       "name": "cardwars_nx",
-      "title": "CardWars nx",
+      "title": "Adventure Time: Card Wars",
       "repo": "simplePsyduck/CardWars_nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit) (Android). v1.2, 3 Dec 2026, release ships cardwars_nx.nro; own game files required."
+    },
+    {
+      "name": "carlnx",
+      "title": "Grand Theft Auto: San Andreas",
+      "repo": "Holymagi/CarlNX",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Android-.so loader / compatibility wrapper (PS2, 2004, Android v2.11.311 used). Aug 2026; v1.0.3 15 Aug 2026, v1.0.5 3 Nov 2026; additional port: Holymagi (CarlNX), WIP, source-build only, Dec 2026, native PC port (sa..."
+    },
+    {
+      "name": "castleminerz-nx",
+      "title": "CastleMiner Z",
+      "repo": "Bizzerowasnotavailable/castleminerz-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static-AOT port (Xbox 360 (Xbox Live Indie Games), 2011). v0.5.2 source release, 22 Nov 2026, tagged source release, no binaries (the NRO embeds code from your own copy, built with the included script); this version i..."
     },
     {
       "name": "castlevania-rebirth-recomp-switch",
-      "title": "castlevania rebirth recomp switch",
+      "title": "Castlevania: The Adventure ReBirth",
       "repo": "sodasoba1/castlevania-rebirth-recomp-switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Static recompilation (WiiWare (Wii), 2009). v0.2.0, 6 Dec 2026, release ships CastlevaniaNX-0.2.0.zip; opening stage at 60 FPS on real hardware, later stages untested; own US WAD required"
     },
     {
       "name": "castlevania-revamped-open-source-edition-switch",
@@ -475,6 +779,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "celosia-nx",
+      "title": "Shadow of the Colossus",
+      "repo": "lemasterxar5/celosia-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Native recompilation port (celosia-nx) (PS2, 2005). Released 21 Nov 2026 via its web installer, the installer ZIP always includes celosia_nx.nro; own NTSC-U disc (SCUS-97472) required"
     },
     {
       "name": "cemu-nx",
@@ -525,6 +837,14 @@
       "category": "port"
     },
     {
+      "name": "chaotixrecompiled",
+      "title": "Knuckles' Chaotix",
+      "repo": "Thorhax/ChaotixRecompiled",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Static recompilation (Sega 32X, 1995). v1.0.4, 8 Dec 2026, release ships ChaotixRecompiled.nro; boots to title screen, menus, character select and stage-select hall work, levels playable with sound, true widescreen in levels; own legally obtained ROM (Japan/USA) required."
+    },
+    {
       "name": "chatnx",
       "title": "ChatNX",
       "repo": "souldbminerr/ChatNX",
@@ -548,6 +868,14 @@
       "category": "port"
     },
     {
+      "name": "cho-ren-cha-nx",
+      "title": "Cho Ren Sha 68K",
+      "repo": "sodasoba1/Cho-Ren-Cha-NX",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Switch port (X68000, 1995). v0.0.2, 8 Dec 2026, Early, ships chorensha.nro."
+    },
+    {
       "name": "chocolate-doom-nx",
       "title": "Doom",
       "repo": "lantus/chocolate-doom-nx",
@@ -563,6 +891,22 @@
       "category": "tool",
       "description": "The Chromium browser as a homebrew. Experimental.",
       "details": "Chromium NX is the Chromium browser as a homebrew.\n\nIt is experimental: it can be slow or not start at all. Start it in Title Mode (hold R while you launch a game): it needs the full memory. On the first start it downloads its Chromium image (about 430 MB) by itself."
+    },
+    {
+      "name": "clanbomber2-nintendo-switch-port",
+      "title": "ClanBomber 2",
+      "repo": "Mayo0x0/Clanbomber2-Nintendo-Switch-Port",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (SDL2) (PC). v1.1, 14 May 2026, release ships clanbomber.nro."
+    },
+    {
+      "name": "class-of-09-nsw",
+      "title": "Class of '09",
+      "repo": "Arceler0/Class-of-09-NSW",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2021). v1, 28 Mar 2025, release zip is the Switch download, tested on HOS 19.0.1; Early; own copy required."
     },
     {
       "name": "clayjamclassic_nx",
@@ -584,14 +928,16 @@
       "repo": "cznn999/cod-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (PC, 2003). v0.40/0.30, 2 Nov 2026, Early; includes United Offensive; own Steam copies required."
     },
     {
       "name": "cod6-nx",
-      "title": "COD6 NX",
+      "title": "COD6-NX",
       "repo": "GreenieSparkles/COD6-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Port",
+      "version_hint": "",
+      "description": "Port / Recomp (Switch Port)."
     },
     {
       "name": "coi_nx",
@@ -625,17 +971,19 @@
     },
     {
       "name": "contra-rebirth-recomp-switch",
-      "title": "contra rebirth recomp switch",
+      "title": "Contra ReBirth",
       "repo": "sodasoba1/contra-rebirth-recomp-switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Static recompilation (WiiWare (Wii), 2009). v0.2.0, 6 Dec 2026, release ships ContraRBnx-0.2.0.zip; own US WAD required"
     },
     {
       "name": "cosmologyofkyoto-recompiled",
-      "title": "CosmologyOfKyoto Recompiled",
+      "title": "Cosmology of Kyoto",
       "repo": "seamusduncmcgrath/CosmologyOfKyoto-Recompiled",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (PC, 1993). v1.0.0, 30 Oct 2026, release ships cok.nro; own game files required."
     },
     {
       "name": "cr3_nx",
@@ -652,6 +1000,14 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "crimson-skies-hrr-nx",
+      "title": "Crimson Skies: High Road to Revenge",
+      "repo": "falk/crimson-skies-hrr-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2003). WIP, source only, no releases; own disc required"
+    },
+    {
       "name": "cruisn-blast-recomp",
       "title": "cruisn blast recomp",
       "repo": "darkuni/cruisn-blast-recomp",
@@ -664,6 +1020,14 @@
       "repo": "NaGaa95/css_nx",
       "section": "Android",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "ct3-nx",
+      "title": "Crazy Taxi 3: High Roller",
+      "repo": "FurryLilManChild/CT3-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2003). v0.5.0, 16 Nov 2026."
     },
     {
       "name": "ct_nx",
@@ -691,19 +1055,45 @@
       "description": "Original ARM64 Android library running through a minimal Android compatibility host on Switch."
     },
     {
+      "name": "cttr-nx",
+      "title": "Crash Tag Team Racing",
+      "repo": "Eladerino/cttr-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Static recompilation (ps2-native-recomp, via NyxBorn's PC port) (PS2, 2005). v0.1.2 prerelease, 10 Dec 2026, latest build ships cttr-nx-0.1.2.zip (first full release was v0.1.0, 29 Nov 2026); boots and plays on hardware per its README (legal screen, intro, menus, park hub at ~10 FPS at stock clocks); full race not yet verified; own US disc (SLUS-21191) required."
+    },
+    {
+      "name": "culdcept-nx",
+      "title": "Culdcept Saga",
+      "repo": "ChanseyIsTheBest/culdcept-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2008). v1.0.1, 21 Nov 2026, release ships culdcept-nx.nro; web installer builds the package from your own Xbox 360 disc; title, menus and board hold 60 FPS on average at stock clocks per its README, with short drops when loading."
+    },
+    {
       "name": "cvhd-recomp",
       "title": "cvhd-recomp",
       "repo": "rashevskyv/cvhd-recomp",
       "section": "Digest",
       "version_hint": "",
-      "category": "tool"
+      "category": "tool",
+      "description": "Port / Recomp (Switch Port)."
     },
     {
       "name": "cvrevamped_nx",
-      "title": "cvrevamped nx",
+      "title": "Castlevania ReVamped (fan game)",
       "repo": "bshurikan/cvrevamped_nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (GameMaker loader) (PC (fan game), 2024). v1.1.3, 15 Oct 2026, Playable; release zip contains cvrevamped_nx.nro plus the patched game APK; a port of the free fan remake of Castlevania (NES), not of Kon..."
+    },
+    {
+      "name": "cwkingdom_nx",
+      "title": "Adventure Time: Card Wars Kingdom",
+      "repo": "simplePsyduck/cwkingdom_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (64-bit) (Android). v1.0, 3 Dec 2026, release ships cwkingdom_nx.nro; own game files required."
     },
     {
       "name": "cyberfoil",
@@ -745,6 +1135,14 @@
       "category": "port"
     },
     {
+      "name": "damnationx-nx",
+      "title": "Diablo",
+      "repo": "dxmxlxtxxn/damnationx-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "DevilutionX (diasurgical), from Devilution reverse-engineering (PC, 1996). DevilutionX v1.5.5, 31 Oct 2025 (Switch build in HB App Store v1.5.4 Mar 2025); additional port: DamnationX NX by dxmxlxtxxn, v0.1.0, 8 Dec 20..."
+    },
+    {
       "name": "danfromtico-autorun",
       "title": "Autorun",
       "repo": "danfromtico/autorun",
@@ -774,7 +1172,8 @@
       "repo": "ChanseyIsTheBest/datadefense_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2016). v1.0.0, 3 Sep 2026; own Android game required."
     },
     {
       "name": "daytona-nx-modern",
@@ -798,7 +1197,8 @@
       "repo": "aks796/dcr_sea_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2016). v1.0.2, 1 Oct 2026; own Android game required."
     },
     {
       "name": "deadpool-nx",
@@ -806,7 +1206,8 @@
       "repo": "BanhMi93P/deadpool-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2013). v1.0.3, 2 Dec 2026, release ships deadpool-nx-v1.0.2.zip (deadpool.nro); targets 30 FPS at stock clocks per its README (720p handheld / 1080p docked); own Xbox 360 disc files required."
     },
     {
       "name": "deadspace_nx",
@@ -849,6 +1250,14 @@
       "category": "port"
     },
     {
+      "name": "destinia-nx",
+      "title": "Destinia",
+      "repo": "malinkin-s/destinia-nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Clean-room port (Android, 2011). v1.0.0, 25 Oct 2026, own DESTINIA_v1_06.apk required."
+    },
+    {
       "name": "dethrace-switch",
       "title": "Dethrace (Carmageddon)",
       "repo": "alexart878/dethrace-switch",
@@ -883,7 +1292,8 @@
       "repo": "cznn999/dishonored-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Port / Recomp (Switch Port)."
     },
     {
       "name": "dk64recomp-nx",
@@ -902,6 +1312,22 @@
       "category": "port"
     },
     {
+      "name": "dmc4-refrain-switch",
+      "title": "Devil May Cry 4 Refrain",
+      "repo": "JoaoDavi-201000/DMC4-Refrain-Switch",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Customised touchHLE runtime port (iOS, 2011). 1.0.0, 2 Dec 2026, release ships a ZIP with Devil_May_Cry_4_Refrain.nro + optional NSP forwarder; own iOS game.ipa v1.05.01 required; hours old, no independent hardware reports yet."
+    },
+    {
+      "name": "dmc_devil-nx",
+      "title": "DmC: Devil May Cry",
+      "repo": "BanhMi93P/dmc_devil-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360, 2013). v1.0.1, 2 Dec 2026, release ships the Switch zip; Xbox 360 default.xex + NTJobCode.xex recompiled, Title Update 1 required; own Xbox 360 disc files required."
+    },
+    {
       "name": "docklight",
       "title": "Banjo Kazooie",
       "repo": "PalindromicBreadLoaf/Docklight",
@@ -914,6 +1340,30 @@
       "repo": "NaGaa95/dolphin-nx",
       "section": "Emulators",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "downhill-revived",
+      "title": "Downhill Domination",
+      "repo": "marmota94/downhill-revived",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Decompilation-based native port (Downhill Revived fork) (PS2, 2003). v0.8.10-switch.2, 24 Nov 2026, release ships downhill-revived.nro; title, menus, whole races and memory-card saves work, races about 46–54 fps docked; own USA disc dump (SCUS-97177) required; second port: alexyt2021es (Downhill-NX) v1.0, 15 Nov 2026."
+    },
+    {
+      "name": "dragons-crown-pro-nx",
+      "title": "Dragon's Crown Pro",
+      "repo": "DevCrashDay/dragons-crown-pro-nx",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Port (Box64 dynarec, shadPS4-derived renderer) (PS4, 2018). v1.0.0, 24 Nov 2026, release ships dragons_crown_pro.nro; own decrypted PS4 package required."
+    },
+    {
+      "name": "drally_s",
+      "title": "Death Rally",
+      "repo": "VLPLAY-Games/dRally_S",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (dRally engine) (PC, 1996). v1.2.0, 17 Nov 2026."
     },
     {
       "name": "drasticds_nx",
@@ -951,7 +1401,8 @@
       "repo": "XDASCATX/DS2_switch",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Recompilation (Xbox 360, 2015). v121, 6 Nov 2026; additional port: liartes (ds2-nx) 0.0.7, 11 Dec 2026, ReXGlue + reNut/deko3d, release ZIP installs sdmc:/switch/ds2-nx/ds2.nro, own two-disc Xbox 360 SotFS copy requir..."
     },
     {
       "name": "ds3-nx",
@@ -960,6 +1411,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "dsouls-nx",
+      "title": "Demon's Souls",
+      "repo": "plv890/dsouls-nx",
+      "section": "PS3",
+      "version_hint": "",
+      "description": "Static recompilation (ps3recomp) (PS3, 2009). v0.2 pre-release, 7 Dec 2026, release ships DSouls-NX-0.2.nro + .zip; title screen, menus, character creation and real-time gameplay on hardware, ~30 FPS target, full game..."
     },
     {
       "name": "duckstation",
@@ -982,7 +1441,8 @@
       "repo": "ChanseyIsTheBest/dukedashington_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.0, 20 Sep 2026, own Android game files required."
     },
     {
       "name": "dunelegacy",
@@ -990,6 +1450,30 @@
       "repo": "carstene1ns/dunelegacy",
       "section": "PC",
       "version_hint": "0.98.4"
+    },
+    {
+      "name": "dungeon-defenders-nx",
+      "title": "Dungeon Defenders",
+      "repo": "Zumoly/dungeon-defenders-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360). v0.1.0, 3 Dec 2026, Early; own Xbox 360 copy required."
+    },
+    {
+      "name": "dungeonhunter2_nx",
+      "title": "Dungeon Hunter 2",
+      "repo": "iqbalriz/dungeonhunter2_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit) (Android). v0.1.0, 28 Nov 2026, release ships dungeonhunter2_nx.nro; own game files required."
+    },
+    {
+      "name": "dungeonhunter_nx",
+      "title": "Dungeon Hunter",
+      "repo": "iqbalriz/dungeonhunter_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit) (Android, 2010). v0.1.0, 28 Nov 2026, release ships dungeonhunter_nx.nro; own game files required."
     },
     {
       "name": "dusklight",
@@ -1008,10 +1492,35 @@
     },
     {
       "name": "earntodie2_nx",
-      "title": "earntodie2 nx",
+      "title": "Earn to Die 2",
       "repo": "xflipperkast/earntodie2_nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android port (Android). v1.0.0, 15 Oct 2026, release ships earntodie2_nx.nro; own Earn to Die 2 (1.5.6) XAPK required (backlog find via GameBrew, added 26 Nov 2026)."
+    },
+    {
+      "name": "earntodie_nx",
+      "title": "Earn to Die",
+      "repo": "xflipperkast/earntodie_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Switch port (Android/Flash, 2012). Unversioned release, 11 Nov 2026, Early, ships earntodie_nx.nro. First game; Earn to Die 2 was already listed."
+    },
+    {
+      "name": "eidos",
+      "title": "Pokémon Black and White",
+      "repo": "Project-Holon/eidos",
+      "section": "NDS",
+      "version_hint": "",
+      "description": "Decompilation port (Nintendo DS). v0.2.9, 6 Dec 2026, WIP, UNVERIFIED: Switch build tested in emulators only per its own README; own ROM required"
+    },
+    {
+      "name": "emerald-nx",
+      "title": "Pokémon Emerald",
+      "repo": "eonlynx/emerald-nx",
+      "section": "GBA",
+      "version_hint": "",
+      "description": "Native port (Emerald 3DS/Android base, 3D voxel world) (GBA, 2004). v0.5.0, 26 Nov 2026, release ships emerald-nx.zip; own game files required."
     },
     {
       "name": "emulanders",
@@ -1031,10 +1540,27 @@
     },
     {
       "name": "f-cry3-nx",
-      "title": "F Cry3 NX",
+      "title": "Far Cry 3",
       "repo": "plv890/F-Cry3-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360, 2012). v1.5, 8 Dec 2026, release ships F-Cry3-NX-v1.5.zip containing fc3.nro; screenshots captured on a real Switch; own Xbox 360 disc + title update required."
+    },
+    {
+      "name": "f3nx",
+      "title": "Fallout 3",
+      "repo": "YottaImoto/F3NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, Renut deko3d) (Xbox 360, 2008). v1.0.3, 8 Dec 2026, release ships F3NX-1.0.3.zip; playable per its README status table (Capital Wasteland, Megaton, VATS, saves/loads, all five DLC load; ~30 FPS at about stock clocks, some interiors ~20 FPS); own Xbox 360 copy required; additional port: robzilla10001 (Project_G.E.C.K.), v0.7.0, 12 Dec 2026, release ships fo3.nro, Early."
+    },
+    {
+      "name": "fable-2-recomp",
+      "title": "Fable II",
+      "repo": "Ad0ky/Fable-2-Recomp",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2008). v0.0.3 pre-alpha, 27 Nov 2026, Early; own Xbox 360 game required."
     },
     {
       "name": "fallout-ce-switch",
@@ -1057,6 +1583,22 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "fasterthanlight-nx",
+      "title": "FTL: Faster Than Light",
+      "repo": "Thaolia/FasterThanLight-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "iPad ARM64 host port [AR]; additional port: engine port (Project Wormhole open-source engine, Kotlin-to-C++ via Clearwing VM), Thaolia (FasterThanLight-nx) (PC, 2012). [catalogue](https://allrecomps.com/switch-ports/)..."
+    },
+    {
+      "name": "fc4-nx",
+      "title": "Far Cry 4",
+      "repo": "Steammaker212/FC4-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2014). Pre-release, 12 Nov 2026, source-build only, no GitHub release yet; in-game on console at ~15–20 FPS per its README"
     },
     {
       "name": "fear-nx",
@@ -1116,6 +1658,14 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "ffxiii-2-nx",
+      "title": "Final Fantasy XIII-2",
+      "repo": "BlackDes1/FFXIII-2-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2011). v1.1, 17 Nov 2026 (releases are source zip only, no Switch build); fnxf_xiii-2 v1.0.1, 5 Dec 2026 is the latest Switch release, source-build only; the builder produces the NRO from your own Europe disc + title update 6; additional port: recomp-nx v1.0.1, 5 Dec 2026, release ships fnxf_xiii-2.zip; prologue near-locked 30 FPS at stock handheld clocks per its README, overclocking recommended by the author; own Xbox 360 copy + title update required."
+    },
+    {
       "name": "fh-nx",
       "title": "fh-nx",
       "repo": "r4lix/fh-nx",
@@ -1131,12 +1681,29 @@
       "version_hint": "1.1.17"
     },
     {
+      "name": "fightingnx",
+      "title": "Fight Night Champion",
+      "repo": "berio23/FightingNX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (FightingNX) (Xbox 360, 2011). Source-build, 29 Nov 2026, one-click Windows installer builds the NRO from your own Xbox 360 dump; README reports boots, menus and full fights at 30 FPS on hardware."
+    },
+    {
+      "name": "flappy_bird_nx",
+      "title": "Flappy Bird",
+      "repo": "aks796/flappy_bird_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2013). v1.0.0, 29 Aug 2026; own Android game required."
+    },
+    {
       "name": "flappybirdsfamily_nx",
       "title": "Flappy Birds Family",
       "repo": "aks796/flappybirdsfamily_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2014). v1.0.2, 1 Oct 2026; own Android game required."
     },
     {
       "name": "flashnx",
@@ -1156,18 +1723,52 @@
       "description": "Xbox executable lifted into C, with native Switch/Linux renderers and per-mode graphics settings."
     },
     {
+      "name": "fnia-nx",
+      "title": "Five Nights in Anime v5",
+      "repo": "Bizzerowasnotavailable/fnia-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (Rust, deko3d) (PC (fan game)). WIP, source only, no releases yet; no game files included"
+    },
+    {
       "name": "fnv-nx",
-      "title": "FNV NX",
+      "title": "Fallout: New Vegas",
       "repo": "CypherNoodle/FNV-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Installer-runtime port (FNV-NX), CypherNoodle; engine recreation (nv-rs-nx, Rust), DerilDX (PC, 2010). [source](https://github.com/CypherNoodle/FNV-NX)"
+    },
+    {
+      "name": "fnxf_xiii",
+      "title": "Final Fantasy XIII",
+      "repo": "recomp-nx/fnxf_xiii",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2009). v1.0.1, 20 Nov 2026."
+    },
+    {
+      "name": "fnxf_xiii-2",
+      "title": "Final Fantasy XIII-2",
+      "repo": "recomp-nx/fnxf_xiii-2",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2011). v1.1, 17 Nov 2026 (releases are source zip only, no Switch build); fnxf_xiii-2 v1.0.1, 5 Dec 2026 is the latest Switch release, source-build only; the builder produces ..."
     },
     {
       "name": "forbidden-memories-recompiled-switch-enhanced",
-      "title": "Forbidden Memories Recompiled Switch Enhanced",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
       "repo": "Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced",
-      "section": "",
-      "version_hint": ""
+      "section": "PS1",
+      "version_hint": "",
+      "description": "Decompilation recompilation (PlayStation, 1999). v0.3.1.1, 8 Dec 2026, Early; own PlayStation game required"
+    },
+    {
+      "name": "forsaken-nx",
+      "title": "Forsaken",
+      "repo": "lantus/forsaken-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (ForsakenX), lantus (forsaken-nx) (PC, 1998). Backfill (2019-01)"
     },
     {
       "name": "fpslocker",
@@ -1230,7 +1831,8 @@
       "repo": "ChanseyIsTheBest/futari-nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2009). v1.0.4, 28 Oct 2026, own Xbox 360 game files required."
     },
     {
       "name": "futari-nx-installer",
@@ -1241,12 +1843,43 @@
       "category": "tool"
     },
     {
+      "name": "futurama_nx",
+      "title": "Futurama",
+      "repo": "marmota94/futurama_nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Native port (decompilation, deko3d) (Xbox, 2003). v1.1.0, 1 Dec 2026, release ships futurama_nx.nro; every level plays at 60 fps handheld at stock clocks, 16:9 Hor+ or 4:3, full sound; web installer builds the SD package from your own Xbox copy."
+    },
+    {
+      "name": "fuzionfrenzy-nx",
+      "title": "Fuzion Frenzy",
+      "repo": "brendongl/fuzionfrenzy-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (x86 to C++, deko3d) (Xbox, 2001). v0.1.4, 11 Dec 2026, WIP, source-build only; the one-click builder for Windows and Linux builds the NRO from your own USA disc dump; v0.1.4 fixes the Sumo arena ..."
+    },
+    {
       "name": "fzerox",
       "title": "fzerox",
       "repo": "PalindromicBreadLoaf/fzerox",
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "galaxian_nx",
+      "title": "Galaxy on Fire 3D",
+      "repo": "artslay/galaxian_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (Godot) (Mobile, 2006). v1.0.4, 3 Oct 2026; own game files required."
+    },
+    {
+      "name": "gambonanza-nx",
+      "title": "Gambonanza NX",
+      "repo": "lucarchives/Gambonanza-NX",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -1257,11 +1890,27 @@
       "category": "port"
     },
     {
+      "name": "gangstarmiami_nx",
+      "title": "Gangstar: Miami Vindication",
+      "repo": "iqbalriz/gangstarmiami_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit) (Android). v0.1.0, 27 Nov 2026, release ships gangstarmiami_nx.nro; own game files required."
+    },
+    {
       "name": "gdash_nx",
       "title": "Geometry Dash",
       "repo": "NaGaa95/gdash_nx",
       "section": "Android",
       "version_hint": "1.0.1"
+    },
+    {
+      "name": "gears-nx",
+      "title": "Gears of War",
+      "repo": "StevensND/Gears-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2006). v1.0.1, 2 Dec 2026, release ships gears-nx.nro; targets 30 FPS at stock clocks, 720p; own Xbox 360 copy (TU5) required."
     },
     {
       "name": "gears2-nx",
@@ -1288,6 +1937,14 @@
       "category": "port"
     },
     {
+      "name": "gh3-nx",
+      "title": "Guitar Hero III: Legends of Rock",
+      "repo": "guillermedev75/gh3-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2007). No tag yet; hardware runs Oct 2026"
+    },
+    {
       "name": "ghostship",
       "title": "Super Mario 64",
       "repo": "HarbourMasters/Ghostship",
@@ -1295,11 +1952,51 @@
       "version_hint": "2.0.0"
     },
     {
+      "name": "ghostship-deko3d",
+      "title": "Super Mario 64 (Ghostship)",
+      "repo": "Parm-1/ghostship-deko3d",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Decompilation port (libultraship) (N64, 1996). v3.0.0, 7 Sep 2026"
+    },
+    {
+      "name": "gizmoduck-nx-modern",
+      "title": "Gizmoduck",
+      "repo": "Thorhax/Gizmoduck-NX-Modern",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2024). v1.1.8, 16 Sep 2026; own Android game required."
+    },
+    {
+      "name": "gmod-nx",
+      "title": "Garry's Mod",
+      "repo": "qq541885/gmod-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Loader (GDroid + hl2_nx) (PC, 2004). WIP, source only, no releases"
+    },
+    {
+      "name": "god-of-war-switch",
+      "title": "God of War",
+      "repo": "zqzhuhai-commits/God-Of-War-Switch",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Static recompilation (vitaRT) (PS Vita, 2014 (orig. PS2, 2005)). 1.4, 23 Nov 2026; additional port: zqzhuhai-commits (God-Of-War-Switch) v1.2, 16 Nov 2026, PS2 static recompilation (deko3d), gow.nro, [additional port]..."
+    },
+    {
       "name": "godfather-nx",
       "title": "godfather nx",
       "repo": "CYBERPUNK20/godfather-nx",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "goemon64recomp-nx",
+      "title": "Mystical Ninja Starring Goemon",
+      "repo": "guiwege/goemon64recomp-nx",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Static recompilation (N64Recomp / N64ModernRuntime, GLideN64/Mesa OpenGL) (N64, 1997). v1.3.1-alpha.1, 5 Dec 2026, release ships goemon64recomp-nx.nro; own USA NTSC-U ROM (.z64) required"
     },
     {
       "name": "goldenballoon_nx",
@@ -1311,19 +2008,37 @@
       "description": "Golden Balloon source-port adaptation of Diddy Kong Racing for Nintendo Switch. Provides a native libnx build and a published NRO using compatible original game data."
     },
     {
+      "name": "gow-betrayal-nx",
+      "title": "God of War: Betrayal",
+      "repo": "harrysof/gow-betrayal-nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (Mobile (J2ME), 2007). v0.1, 14 Nov 2026, Early, ships gow_switch.nro; own .jar required."
+    },
+    {
       "name": "gow-collection-nx",
       "title": "gow-collection-nx",
       "repo": "gerisson1996/gow-collection-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (vitaRT) (PS Vita, 2014 (orig. PS2, 2005)). 1.4, 23 Nov 2026; additional port: zqzhuhai-commits (God-Of-War-Switch) v1.2, 16 Nov 2026, PS2 static recompilation (deko3d), gow.nro, [additional port](https://github.com/zqzhuhai-commits/God-Of-War-Switch)."
     },
     {
       "name": "gradius-rebirth-recomp",
-      "title": "gradius rebirth recomp",
+      "title": "Gradius ReBirth",
       "repo": "sodasoba1/gradius-rebirth-recomp",
-      "section": "",
-      "version_hint": ""
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Static recompilation (ReBirthNX) (WiiWare (Wii), 2008). v0.6.1, 6 Dec 2026, release ships ReBirthNX-0.6.1.zip; own WAD required"
+    },
+    {
+      "name": "grand-theft-auto-iv-episodes-from-liberty-city-native-port-nintendo-switch",
+      "title": "Grand Theft Auto: Episodes From Liberty City",
+      "repo": "kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Native port (Xbox 360, 2009). WIP, source only, repo created 12 Dec 2026; no releases yet"
     },
     {
       "name": "grand-theft-auto-iv-native-port-nintendo-switch",
@@ -1331,7 +2046,32 @@
       "repo": "kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (LibertyRecomp / ReXGlue, Xbox 360) (PS3/X360, 2008). GTA4NX v158-best-build-stable, 8 Dec 2026, Early: public NRO builds, 20-25 FPS stock per its release notes (README claims higher, contradicted by them); BigTheftNX-4 beta 2, in-repo betas, benchmarked 27.6 FPS mean stock (5 Dec 2026); Theft4-NX archived, ~0.4 FPS, not playable."
+    },
+    {
+      "name": "granny2_nx",
+      "title": "Granny: Chapter Two",
+      "repo": "xflipperkast/granny2_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android port (own compatibility runtime) (Android). v1.0.0, 12 Nov 2026."
+    },
+    {
+      "name": "granny3_nx",
+      "title": "Granny 3",
+      "repo": "xflipperkast/granny3_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android port (own compatibility runtime) (Android). v1.0, 16 Nov 2026."
+    },
+    {
+      "name": "granny_nx",
+      "title": "Granny",
+      "repo": "xflipperkast/granny_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android port (own compatibility runtime) (Android). v1.0.0, 23 Oct 2026 (row added 7 Dec 2026, the card existed on the page without a CATALOGUE row; author/repo verified via the GBAtemp Granny 1/2/3 thread)."
     },
     {
       "name": "green-nx",
@@ -1340,6 +2080,22 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "gt4-revisited",
+      "title": "Gran Turismo 4",
+      "repo": "MicleaChristian/GT4-revisited",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Static recompilation (GT4Recomp fork, deko3d) (PS2, 2004). switch-v1.1, 11 Dec 2026, release ships gt4r.nro; Spec II build switch-specii-v1.1, 12 Dec 2026; Early; own game files required; additional port: gt4-switch-native-port (nx-v0.4.2, repo deleted)."
+    },
+    {
+      "name": "gta3-nx",
+      "title": "Grand Theft Auto III",
+      "repo": "mariob0y/gta3-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Android loader (main); decompilation / re3 (additional) (PS2/PC, 2001). Android loader v1.0.4, 16 Oct 2026 (mariob0y/gta3-nx); re3-nx v1.0, Sep 2020 (repo deleted after the 2021 DMCA); aarvsn revival v1.0.0, 31 Jul 2026."
     },
     {
       "name": "gtactw_nx",
@@ -1369,6 +2125,14 @@
       "repo": "rashevskyv/guardian-heroes-recomp-public",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "guwange-nx",
+      "title": "Guwange",
+      "repo": "ChanseyIsTheBest/guwange-nx",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Recompilation (Arcade, 1999). v1.0.1, 28 Oct 2026."
     },
     {
       "name": "gvasviewer",
@@ -1411,12 +2175,29 @@
       "description": "OpenCE-based Halo: Combat Evolved port for Switch, built from the Xbox decompilation with deko3d rendering. Includes a dedicated Switch package, controller support and documented multiplayer features; requires your own Xbox game data."
     },
     {
+      "name": "haloreach-nx",
+      "title": "Halo: Reach",
+      "repo": "Boss-Shifu/haloreach-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2010). WIP, build instructions only, no prebuilt build, no releases"
+    },
+    {
+      "name": "handkerchief2000-nx",
+      "title": "Handkerchief 2000",
+      "repo": "lsyymmilo/Handkerchief2000-NX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (x86 to C) (PC (Windows), 1999). 2.0, 24 Nov 2026, release provides an install package; Chinese text, save/load/delete slots, native widescreen; own game files required"
+    },
+    {
       "name": "happywheels_nx",
       "title": "Happy Wheels",
       "repo": "ChanseyIsTheBest/happywheels_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.0, 11 Aug 2026, own Android game files required."
     },
     {
       "name": "harbourmasters-starship",
@@ -1434,10 +2215,19 @@
     },
     {
       "name": "harrypotter3nx",
-      "title": "HarryPotter3NX",
+      "title": "Harry Potter and the Prisoner of Azkaban",
       "repo": "Ananasiy/HarryPotter3NX",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (Unreal Engine 2) (PC, 2004). v0.1.0, 7 Dec 2026, source-build only, no prebuilt NRO; runs on a real Switch per its README (menus, levels, sound, music, Bink movies, 16:9, saves); full playthrough..."
+    },
+    {
+      "name": "hawx_nx",
+      "title": "Tom Clancy's H.A.W.X HD",
+      "repo": "iqbalriz/hawx_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (Android). v0.1.0, 30 Nov 2026, Early; release ships hawx_nx.nro; own APK required."
     },
     {
       "name": "hayatog-armsx2-nx",
@@ -1456,12 +2246,21 @@
       "category": "port"
     },
     {
+      "name": "hcl-switch",
+      "title": "Hydra Castle Labyrinth",
+      "repo": "Rinnegatamante/HCL-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port, Rinnegatamante (HCL-Switch) (PC freeware, 2011). Backfill (2018-02)"
+    },
+    {
       "name": "heartstar_nx",
       "title": "Heart Star",
       "repo": "ChanseyIsTheBest/heartstar_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2017). v1.0.0, 20 Sep 2026; own Android game required."
     },
     {
       "name": "hekate-pro",
@@ -1472,11 +2271,76 @@
       "category": "port"
     },
     {
+      "name": "heroes-lore-2-the-knight-of-frozen_sea-recomp",
+      "title": "Heroes Lore 2: The Knight of Frozen Sea",
+      "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Recompilation (Mobile). v0.2.18, 25 Oct 2026, release ships heroes_lore_2.nro; Early."
+    },
+    {
+      "name": "heroes-lore-3-stigmata-of-gaia",
+      "title": "Heroes Lore 3: Stigmata of Gaia",
+      "repo": "davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Recompilation (Mobile). v1.0.9, 12 Dec 2026, full release ships heroes_lore_3.nro (Switch 1 build)."
+    },
+    {
+      "name": "heroes-lore-5-covenant-of-darkness-recomp",
+      "title": "Heroes Lore 5: Covenant of Darkness",
+      "repo": "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Recompilation (Mobile). v1.1.6, 21 Oct 2026, full release ships heroes_lore_5.nro."
+    },
+    {
+      "name": "heroes-lore-zero-recomp",
+      "title": "Heroes Lore: Zero",
+      "repo": "davidkalil10/Heroes-Lore-Zero-Recomp",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Recompilation (Mobile). v1.0.18, 1 Nov 2026, full release ships heroes_lore_zero.nro (Switch 1 build)."
+    },
+    {
+      "name": "heroes5-switch",
+      "title": "Heroes of Might and Magic V",
+      "repo": "davidka2261-ai/heroes5-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Decompilation port (pc_decomp_homm5) (PC, 2005). v1.0.0, 5 Dec 2026, release ships heroes5.nro; x86 code recompiled to ARM, OpenGL ES rendering; own HoMM V 1.6 game files required."
+    },
+    {
+      "name": "heroes_lore_decomp",
+      "title": "Heroes Lore",
+      "repo": "Dima353/heroes_lore_decomp",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (decompilation) (Mobile (J2ME), 2007). v0.9.3, 13 Nov 2026, Early; own game files required."
+    },
+    {
+      "name": "heroofsparta_nx",
+      "title": "Hero of Sparta",
+      "repo": "iqbalriz/heroofsparta_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (native AArch32 wrapper) (Android, 2011). v0.1.0, 2 Dec 2026, release ships heroofsparta_nx.nro plus a zip; own Android APK/data files required."
+    },
+    {
+      "name": "hexic2-nx",
+      "title": "Hexic 2",
+      "repo": "ChanseyIsTheBest/hexic2-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Recompilation (Xbox 360). v1.0.1, 5 Nov 2026."
+    },
+    {
       "name": "hexichd-nx",
-      "title": "hexichd nx",
+      "title": "Hexic HD",
       "repo": "ChanseyIsTheBest/hexichd-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Recompilation (Xbox 360). v1.0.0, 4 Nov 2026."
     },
     {
       "name": "hitmango_nx",
@@ -1500,6 +2364,30 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "hmmmgc-nx",
+      "title": "Harvest Moon: Magical Melody",
+      "repo": "zxkzxx/HMMMGC-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Static recompilation (deko3d/Aurora) (GameCube, 2005). 0.1.0, 25 Nov 2026, native 720p/30 fps; loads your own NTSC-U disc image; tested on Switch Lite handheld (docked untested)."
+    },
+    {
+      "name": "hobbit-nx",
+      "title": "LEGO The Hobbit",
+      "repo": "LaLemniscata/hobbit-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Native port (Xbox 360, 2014). WIP, source only, no releases yet; unfinished native port, no game files included"
+    },
+    {
+      "name": "hogs-of-war-switch",
+      "title": "Hogs of War",
+      "repo": "rashevskyv/hogs-of-war-switch",
+      "section": "PS1",
+      "version_hint": "",
+      "description": "Static recompilation (psxrecomp) (PS1, 2000). WIP, source only, no releases"
+    },
+    {
       "name": "honeydew",
       "title": "Honeydew",
       "repo": "FrcJules/honeydew",
@@ -1515,6 +2403,14 @@
       "version_hint": ""
     },
     {
+      "name": "horizon-nx",
+      "title": "Minecraft: Java Edition 26.3, Horizon NX",
+      "repo": "KoHaku743/horizon-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Engine reimplementation in Rust (Horizon) (PC, 2026). v2.2.2, 26 Nov 2026 (KoHaku743 fork, release ships horizon.nro; 60 FPS since v1.2.0, much faster loading and in-game mod installs in v1.3.0; Microsoft sign-in and ..."
+    },
+    {
       "name": "hotel-luigi",
       "title": "Hotel Luigi",
       "repo": "Zexyen/Hotel-Luigi",
@@ -1527,14 +2423,24 @@
       "repo": "PalindromicBreadLoaf/HotPursuitNX",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (nfs-recompiled) (PC, 1997). v1.0.1-nx-pr1, 18 Sep 2026, Early, prerelease ships nfs2se.nro; own PC copy required. Submitted by a catalogue reader (issue #6)"
+    },
+    {
+      "name": "hp2_switch",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "repo": "the-deshpande/hp2_switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (Unreal Engine 1, OpenGL/libnx) (PC, 2002). v1.2.0, 19 Nov 2026, NSP and NRO, 60 FPS; own PC game files required."
     },
     {
       "name": "humbug-nx",
-      "title": "Humbug NX",
+      "title": "Humbug",
       "repo": "Zumoly/Humbug-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2020). v0.1.0, 6 Nov 2026, Early; own Android game required."
     },
     {
       "name": "ib3-switch",
@@ -1550,7 +2456,16 @@
       "repo": "Meluxz/iceage2-sw",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2006). v0.3.2, 2 Nov 2026."
+    },
+    {
+      "name": "ilomilo-nx",
+      "title": "ilomilo",
+      "repo": "ChanseyIsTheBest/ilomilo-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Port (Xbox 360 (XBLA)). v1.0.0, 26 Nov 2026, release ships ilomilo-nx.nro; web installer builds the package from your own game + Title Update #1; full game, \"autumn tale\" DLC and 2-player co-op, 1080p docked / 720p handheld per README."
     },
     {
       "name": "insaniquarium_nx",
@@ -1558,7 +2473,8 @@
       "repo": "ChanseyIsTheBest/insaniquarium_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.1, 6 Sep 2026, own Android game files required."
     },
     {
       "name": "ipswitch-megamix-patches",
@@ -1584,12 +2500,28 @@
       "version_hint": ""
     },
     {
+      "name": "isaacnx-plus",
+      "title": "The Binding of Isaac: Repentance+",
+      "repo": "NiHuShu/IsaacNX-Plus",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port attempt, antoniotorres02; additional port: NiHuShu (IsaacNX-Plus), source-build, 25 Nov 2026, builds on antoniotorres02's isaac-switch-native; guided builder produces the NRO/SD layout from your own Repent..."
+    },
+    {
       "name": "isaacrecomp",
       "title": "The Binding of Isaac (Flash)",
       "repo": "whylurking/IsaacRecomp",
       "section": "PC",
       "version_hint": "",
       "description": "Targets the original Flash Isaac rather than Rebirth. Every platform requires Isaac.exe from the player’s Steam copy; PC archives, Android APK and Switch homebrew have separate installation guides."
+    },
+    {
+      "name": "itc-nx",
+      "title": "Import Tuner Challenge",
+      "repo": "EN07Z/itc-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2006). v1.0.0, 9 Dec 2026, release ships itc-nx.nro; web installer builds the package from your own Xbox 360 disc; 720p handheld / 1080p docked with SMAA per its README."
     },
     {
       "name": "iwbtg-remastered-tribute-edition-switch",
@@ -1655,6 +2587,14 @@
       "description": "Jet Set Radio homebrew wrapper for the Android ARMv7 edition on Nintendo Switch. Runs the game's ARM code with the android32 compatibility layer, using the supported Android files."
     },
     {
+      "name": "jetforcegemini-nx",
+      "title": "Jet Force Gemini",
+      "repo": "guiwege/jetforcegemini-nx",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Static recompilation (N64Recomp), guiwege (jetforcegemini-nx) (N64, 1999). GitHub scrub"
+    },
+    {
       "name": "jetpackjoyride_nx",
       "title": "Jetpack Joyride",
       "repo": "NaGaa95/jetpackjoyride_nx",
@@ -1664,10 +2604,11 @@
     },
     {
       "name": "jetsetradiofuture-unleashed-nx",
-      "title": "JetSetRadioFuture Unleashed NX",
+      "title": "Jet Set Radio Future Unleashed",
       "repo": "Eladerino/JetSetRadioFuture-Unleashed-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2002 (fan project)). v0.5.7-switch, 30 Nov 2026."
     },
     {
       "name": "jorsall1-lostodysseyrecomp",
@@ -1682,6 +2623,14 @@
       "repo": "sthetix/JoyOff",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "jsrf-nx",
+      "title": "Jet Set Radio Future",
+      "repo": "skeammer/jsrf-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2002). v0.1.0, 1 Nov 2026."
     },
     {
       "name": "julius",
@@ -1714,11 +2663,20 @@
       "category": "port"
     },
     {
+      "name": "kameo-nx",
+      "title": "Kameo: Elements of Power",
+      "repo": "ChanseyIsTheBest/kameo-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Recompilation (Xbox 360, 2005). v1.0.1, 5 Nov 2026."
+    },
+    {
       "name": "kanelynch-nx",
-      "title": "kanelynch nx",
+      "title": "Kane & Lynch: Dead Men",
       "repo": "iqbalriz/kanelynch-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, Renut/deko3d) (Xbox 360, 2007). v1.0.0, 8 Dec 2026, release ships kanelynch-nx.nro; web installer builds the package from your own Xbox 360 disc + Title Update #2; campaign, split-screen co-op, Fragile Alliance via System Link."
     },
     {
       "name": "kart-recomp",
@@ -1735,11 +2693,20 @@
       "version_hint": ""
     },
     {
+      "name": "keflings-nx",
+      "title": "A Kingdom for Keflings",
+      "repo": "ChanseyIsTheBest/keflings-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2008). v1.0.1, 5 Nov 2026, own Xbox 360 game files required."
+    },
+    {
       "name": "ketsui-nx",
-      "title": "ketsui nx",
+      "title": "Ketsui: Kizuna Jigoku Tachi Extra",
       "repo": "ChanseyIsTheBest/ketsui-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Recompilation (Arcade, 2003). v1.0.0, 28 Oct 2026."
     },
     {
       "name": "keyx",
@@ -1776,7 +2743,8 @@
       "repo": "ChanseyIsTheBest/killerbean_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2014). v1.0.1, 18 Aug 2026; own Android game required."
     },
     {
       "name": "kinestop",
@@ -1801,6 +2769,14 @@
       "version_hint": ""
     },
     {
+      "name": "kof2002um-nx",
+      "title": "The King of Fighters 2002 Unlimited Match",
+      "repo": "tbittech/kof2002um-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Recompilation (Arcade/PS2, 2009). v0.1.2, 12 Nov 2026."
+    },
+    {
       "name": "krkr-ns",
       "title": "krkr ns",
       "repo": "DrFlyingPig/krkr-ns",
@@ -1809,10 +2785,27 @@
     },
     {
       "name": "kung-fu-chaos-switchport",
-      "title": "Kung Fu Chaos SwitchPort",
+      "title": "Kung Fu Chaos",
       "repo": "OutlastCode/Kung-Fu-Chaos-SwitchPort",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Clean-room port (x86 to ARM64 JIT + OpenGL NV2A renderer) (Xbox, 2003). v0.6.3, 10 Dec 2026, Early; release ships kfc-switch-0.6.3-public-install.zip with kfc.nro; own Xbox disc required."
+    },
+    {
+      "name": "kyujo",
+      "title": "Pokémon Stadium",
+      "repo": "clearmoon247/Kyujo",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Decompilation port (pret/team-hippodrome pokestadium decomp) (N64, 2000). 0.1.0, 15 Nov 2026, source-build only: the Windows builder builds the Switch .nro from your own ROM (no prebuilt NRO by design); additional por..."
+    },
+    {
+      "name": "kyujo2",
+      "title": "Pokémon Stadium 2",
+      "repo": "clearmoon247/kyujo2",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Native port (Kyujo) (N64, 2000). WIP, source-build only, no releases; own ROM required"
     },
     {
       "name": "l4t-megascript",
@@ -1836,7 +2829,8 @@
       "repo": "aks796/labyrinth2_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (iOS, 2009). v1.0.2, 1 Oct 2026; own mobile game required."
     },
     {
       "name": "lainnx",
@@ -1895,6 +2889,14 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "lazarus",
+      "title": "Mass Effect 2",
+      "repo": "VibePorter/Lazarus",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360). WIP, source-build only, Nov 2026, runs on real hardware (~29.4 FPS median, fidelity profile, overclocked logs); no releases; own Xbox 360 discs + TU2 required"
+    },
+    {
       "name": "lbbg_nx",
       "title": "LEGO Batman Beyond Gotham",
       "repo": "NaGaa95/lbbg_nx",
@@ -1924,11 +2926,36 @@
       "version_hint": ""
     },
     {
+      "name": "lego-batman-2-nx",
+      "title": "LEGO Batman 2: DC Super Heroes",
+      "repo": "derzhivkurse/lego-batman-2-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2012). Release tag \"installer\", 24 Nov 2026, release ZIP ships the game NRO plus an on-console installer; tested on Switch Lite; own Xbox 360 USA disc files required"
+    },
+    {
+      "name": "lego-lord-of-the-rings-nx",
+      "title": "LEGO The Lord of the Rings",
+      "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2012). v0.1.1, 10 Dec 2026, Early, ships lotr-v0.1.1.zip; own game files required."
+    },
+    {
+      "name": "lego-pirates-of-the-caribbean-nx",
+      "title": "LEGO Pirates of the Caribbean",
+      "repo": "derzhivkurse/lego-pirates-of-the-caribbean-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (PowerPC to ARM64) (Xbox 360, 2011). Release tag \"installer\", 30 Nov 2026, Early; SD zip contains the game's NRO, a 720p profile and a HOME-menu installer; release carries no version number; own X..."
+    },
+    {
       "name": "legobatman-recomp",
-      "title": "legobatman recomp",
+      "title": "LEGO Batman: The Videogame",
       "repo": "surblazer/legobatman-recomp",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360, 2008). v0.1.2, 18 Nov 2026, early/experimental per its README (~30 FPS on a stock Switch Lite, intro and first story levels tested, most of the game unchecked); release ships the Switch zip; own Xbox 360 disc required."
     },
     {
       "name": "libultraship-switch",
@@ -1976,12 +3003,36 @@
       "version_hint": ""
     },
     {
+      "name": "lookingglass-nx",
+      "title": "American McGee's Alice",
+      "repo": "adumah/lookingglass-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (Looking Glass re-remaster) (PC, 2000). v0.33.0-preview.4-switch, 12 Nov 2026, Early; release ships LookingGlass.nro; whole campaign's 39 visits load and run on console per its README, locked 30 FPS in 35 ..."
+    },
+    {
+      "name": "lp3-nx",
+      "title": "Lost Planet 3",
+      "repo": "ramonDias07/LP3-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2013). v0.3, 9 Dec 2026, first public release ships lp3-nx-v0.3.zip + installer; Early: physical Switch tests boot through logos, videos, title and menus into first-area gameplay at 4–15 FPS; freezes after a few minutes; own Xbox 360 disc dump required."
+    },
+    {
       "name": "lsfg-nx",
       "title": "lsfg",
       "repo": "PalindromicBreadLoaf/lsfg-nx",
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "lswtcs-nx",
+      "title": "LEGO Star Wars: The Complete Saga",
+      "repo": "lswtcs-nx/lswtcs-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (XenonRecomp) (Xbox 360, 2007). v0.6.0, 10 Dec 2026 (native Xbox 360 port; an Android-loader port by NaGaa95 is also listed in §1D)."
     },
     {
       "name": "lswtcs_nx",
@@ -1998,12 +3049,21 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "luanti-nx",
+      "title": "Luanti",
+      "repo": "adumah/Luanti-NX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2011). v0.1.0, 16 Oct 2026, Early; free and open source (formerly Minetest)."
+    },
+    {
       "name": "lummm_nx",
       "title": "Level UP: Mario's Minigames Mayhem",
       "repo": "aks796/lummm_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android (fan game), 2023). v1.0.0, 14 Sep 2026; fan game."
     },
     {
       "name": "lza-recomp",
@@ -2013,6 +3073,46 @@
       "version_hint": ""
     },
     {
+      "name": "m09-nx",
+      "title": "Magic: The Gathering, Duels of the Planeswalkers",
+      "repo": "IgnacioLeivaP/m09-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360 (XBLA), 2009). v1.0.0, 17 Nov 2026, source + installer release; you build the NRO from your own Xbox 360 game (plus files from your own PC version); hardware-tested from a clea..."
+    },
+    {
+      "name": "m12-nx",
+      "title": "Magic: The Gathering, Duels of the Planeswalkers 2012",
+      "repo": "IgnacioLeivaP/m12-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360 (XBLA), 2011). v1.1.1, 6 Dec 2026, source + installer release; own Xbox 360 game required"
+    },
+    {
+      "name": "m13-nx",
+      "title": "Magic: The Gathering, Duels of the Planeswalkers 2013",
+      "repo": "IgnacioLeivaP/m13-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360 (XBLA), 2012). v1.1.1, 6 Dec 2026, source + installer release; own Xbox 360 game required"
+    },
+    {
+      "name": "m14-nx",
+      "title": "Magic: The Gathering, Duels of the Planeswalkers 2014",
+      "repo": "IgnacioLeivaP/m14-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360 (XBLA), 2013). v1.0.1, 6 Dec 2026, source + installer release; own Xbox 360 game required"
+    },
+    {
+      "name": "m15-nx",
+      "title": "Magic: The Gathering, Duels of the Planeswalkers 2015",
+      "repo": "IgnacioLeivaP/m15-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360 (XBLA), 2014). v1.1.1, 6 Dec 2026, source + installer release; own Xbox 360 game required"
+    },
+    {
       "name": "madagascar-nx-port",
       "title": "MADAGASCAR NX PORT",
       "repo": "gerisson1996/MADAGASCAR-NX-PORT",
@@ -2020,12 +3120,29 @@
       "version_hint": ""
     },
     {
+      "name": "mafia-city-of-lost-heaven-switch-port",
+      "title": "Mafia: The City of Lost Heaven",
+      "repo": "csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (PC, 2002). Source-build, 21 Nov 2026, the included GUI builder builds a standalone NSP from your own PC v1.2 files; 720p handheld / 1080p docked; **WIP: untested on hardware at the time of writin..."
+    },
+    {
+      "name": "magicalquesttrilogy-nx",
+      "title": "Magical Quest Trilogy (Disney's)",
+      "repo": "simplePsyduck/MagicalQuestTrilogy-NX",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Native port (SNES, 1992–95). beta-v1, 17 Nov 2026, Magical Quest 1 fully playable per its README; parts 2/3 coming later."
+    },
+    {
       "name": "manhunt1_nx",
       "title": "manhunt1_nx",
       "repo": "marmota94/manhunt1_nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2003). v0.2.0, Nov 2026, experimental: public browser installer builds the SD package (manhunt1-nx-v0.2.0.zip) from your own Xbox disc; menu and first mission work on a physica..."
     },
     {
       "name": "maprando-nx",
@@ -2041,7 +3158,16 @@
       "repo": "delsonazevedo/mari0-switch",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Native port (PC (fan game), 2012). v1.0.0, 13 Aug 2026; free fan game; additional port: Mari0 A.E. (aks796)."
+    },
+    {
+      "name": "mass-attack-nx",
+      "title": "Kirby Mass Attack",
+      "repo": "xflipperkast/mass-attack-nx",
+      "section": "NDS",
+      "version_hint": "",
+      "description": "Static recompilation (Nintendo DS, 2011). WIP, source only, no releases; own USA ROM required"
     },
     {
       "name": "masseffect-nx",
@@ -2060,12 +3186,53 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "maxpayne2_nx",
+      "title": "Max Payne (Max Payne Mobile)",
+      "repo": "AshrafHanyy/maxpayne2_nx",
+      "section": "Vita",
+      "version_hint": "",
+      "description": "Android-.so loader (Vita port adapted) (PC, 2001, Android version used). 2021; updated 2026"
+    },
+    {
       "name": "mbhaxe-switch",
       "title": "MBHaxe",
       "repo": "ChanseyIsTheBest/MBHaxe-Switch",
       "section": "Manual",
       "version_hint": "",
-      "category": "tool"
+      "category": "tool",
+      "description": "Haxe source port (PC). v1.7.3s, 30 Aug 2026, collects the Marble Blast games; own game files required"
+    },
+    {
+      "name": "mc1_nx",
+      "title": "Modern Combat: Sandstorm",
+      "repo": "mzy1996/mc1_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android port (Android, 2010). v1.0.0, 29 Nov 2026, Playable, ships a Switch zip. The iqbalriz build (v0.1.0) is Early."
+    },
+    {
+      "name": "mc22nx",
+      "title": "Midnight Club 2",
+      "repo": "DevCrashDay/mc22nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Static recompilation (MC2Recomp) (PS2, 2003). WIP, no releases, build-it-yourself from your own ISO"
+    },
+    {
+      "name": "mc2bp_nx",
+      "title": "Modern Combat 2: Black Pegasus",
+      "repo": "mzy1996/mc2bp_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Port (Android, 2011). v1.0.0, 28 Nov 2026, release ships mc2bp_nx_v1.0.0.zip; own game files required."
+    },
+    {
+      "name": "mc4_nx",
+      "title": "Modern Combat 4: Zero Hour",
+      "repo": "Kaays/mc4_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (32-bit, android32 runtime) (Android, 2012). v1.0.1, 27 Oct 2026, native port of the Android 1.2.3e release; playable, hardware-tested through the campaign, 60 FPS target, 720p handheld / 1080p docked; own APK + OBB files required; multiplayer does not work (Gameloft servers gone)."
     },
     {
       "name": "mcdub3-nx",
@@ -2076,11 +3243,28 @@
       "description": "Xbox DUB Edition and Remix statically recompiled to native desktop and Switch programs."
     },
     {
+      "name": "mcla-nx",
+      "title": "Midnight Club: Los Angeles",
+      "repo": "Wivi2013/mcla-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2008). v0.3.0-c177 pre-release, 14 Nov 2026."
+    },
+    {
+      "name": "me2a-nx",
+      "title": "Madagascar: Escape 2 Africa",
+      "repo": "JohnJames29/ME2A-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ME2A-NX) (Xbox 360, 2008). v1.0.2, 4 Dec 2026."
+    },
+    {
       "name": "medabots-nx",
-      "title": "medabots nx",
+      "title": "Medabots: Rokusho / Metabee Version",
       "repo": "Niecks90/medabots-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "GBA",
+      "version_hint": "",
+      "description": "Static recompilation (GBARecomp), dual edition, both versions in one NRO (GBA, 2001/2003). v0.3.0, 6 Dec 2026, release ships medabots_nx.nro; 60 FPS per its README; own Rokusho / Metabee ROMs + GBA BIOS required."
     },
     {
       "name": "mega-man-w-switch-homebrew",
@@ -2136,9 +3320,48 @@
       "category": "port"
     },
     {
+      "name": "mgsv-recomp",
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "repo": "davidwstt/mgsv-recomp",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2015). Alpha, 10 Dec 2026; browser installer builds mgsv-nx.zip (NRO plus shaders) from your own Xbox 360 copy; boots and runs, crashes at times, intro audio muted; Early"
+    },
+    {
+      "name": "mickeyanddonaldcollection-nx",
+      "title": "Castle of Illusion Starring Mickey Mouse",
+      "repo": "simplePsyduck/MickeyAndDonaldCollection-NX",
+      "section": "Sega",
+      "version_hint": "",
+      "description": "Native port (Genesis / Mega Drive, 1990). v1.1.2, 17 Nov 2026"
+    },
+    {
+      "name": "minercraft-switch1",
+      "title": "MinerCraft Switch",
+      "repo": "cagatay179/minercraft-switch1",
+      "section": "PSP",
+      "version_hint": "",
+      "description": "Homebrew port (libnx) (PSP (homebrew)). WIP, source only, CI builds, no releases. No cover on the card: no art or screenshot of the PSP original could be found"
+    },
+    {
       "name": "mini-ninjas-nx",
       "title": "mini ninjas nx",
       "repo": "infriker/mini-ninjas-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "mirrorsedge-nx",
+      "title": "Mirror's Edge",
+      "repo": "etonedemid/mirrorsedge-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, Vulkan/NVK) (Xbox 360, 2008). launcher-v1.4.0, 1 Dec 2026, release ships mirrorsedge-nx.nro + launcher; ~27–49 FPS at chapter starts on hardware per the author; own Xbox 360 copy required."
+    },
+    {
+      "name": "miside-nx",
+      "title": "miside nx",
+      "repo": "BanhMi93P/miside-nx",
       "section": "",
       "version_hint": ""
     },
@@ -2151,12 +3374,36 @@
       "category": "port"
     },
     {
+      "name": "mkda-nx",
+      "title": "Mortal Kombat: Deadly Alliance",
+      "repo": "FOTLabs/mkda-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (XboxRecomp) (Xbox, 2002). v1.0.2, 20 Oct 2026; own Xbox game required."
+    },
+    {
       "name": "mkdd-nx",
       "title": "Mario Kart: Double Dash!!",
       "repo": "digdat0/mkdd-nx",
       "section": "GameCube",
       "version_hint": "",
       "description": "GameCube static recompilation with configurable camera/display options and native Switch input."
+    },
+    {
+      "name": "mkds_re_nx",
+      "title": "Mario Kart DS",
+      "repo": "xflipperkast/MKDS_RE_NX",
+      "section": "DS",
+      "version_hint": "",
+      "description": "Static recompilation (Nintendo DS). v1.0.2, 12 Dec 2026, full release ships MKDS_RE_NX-v1.0.2.nro; own European ROM required."
+    },
+    {
+      "name": "mksc-nx",
+      "title": "Mario Kart: Super Circuit",
+      "repo": "Niecks90/mksc-nx",
+      "section": "GBA",
+      "version_hint": "",
+      "description": "Static recompilation (GBA, 2001). v0.3.0, 25 Nov 2026."
     },
     {
       "name": "mkwii-switch-builder",
@@ -2172,6 +3419,14 @@
       "repo": "HopeAero/MLBPowerPros2008Recomp",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "mmim_nx",
+      "title": "MiiBumms Mega Item Mod",
+      "repo": "aks796/mmim_nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC (fan game)). v1.0.3, 20 Nov 2026, full release ships MMIM_Switch_v1.0.3.zip; port of MiiBumms item mod of the fan game NSMB Mario vs. Luigi; split-screen local for 1 to 4 players and online crossplay."
     },
     {
       "name": "mmxregenesis_nx",
@@ -2204,12 +3459,45 @@
       "version_hint": ""
     },
     {
+      "name": "mpayne2-nx",
+      "title": "Max Payne 2: The Fall of Max Payne",
+      "repo": "maafeu/MPayne2-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (deko3d) (Xbox, 2002). v1.0.2, 28 Nov 2026, release ships a prebuilt NRO; author reports the game complete, played through by hand, every level 60 fps handheld (1280×720); v1.0.2 brings faster frames and a clock-manager fix."
+    },
+    {
+      "name": "mpo_nx",
+      "title": "Metroid Prime Origins",
+      "repo": "bshurikan/mpo_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (Android). v1.1.2c, 23 Sep 2026, own free fan-game APK (v1.1.2+) required"
+    },
+    {
       "name": "mulmash_nx",
       "title": "MUL.MASH.TAB.BA.GAL.GAL",
       "repo": "ChanseyIsTheBest/mulmash_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2017). v1.0.0, 3 Sep 2026; own Android game required."
+    },
+    {
+      "name": "mvpbaseball05-nx",
+      "title": "MVP Baseball 2005",
+      "repo": "xsaja/mvpbaseball05-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2005). v0.2.0, 28 Oct 2026, Early; own Xbox game required."
+    },
+    {
+      "name": "mw12-nx",
+      "title": "Need for Speed: Most Wanted (2012)",
+      "repo": "keikaruu/mw12-nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (32-bit) (Android, 2012). v0.3.2, 9 Nov 2026, Early, experimental; additional port: keikaruu (mw12-nx), Xbox 360 static recompilation (ReXGlue), v0.1.0, 11 Dec 2026, Early, prerelease ships mw12-nx-swit..."
     },
     {
       "name": "mw2nx",
@@ -2217,14 +3505,24 @@
       "repo": "kyokoxdev/mw2nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "tool"
+      "category": "tool",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2009). v1.0.3, 29 Nov 2026, release ships an NSP plus a setup tool that builds the game files from your own Xbox 360 disc + Title Update 6; Campaign, Special Ops and Multiplay..."
+    },
+    {
+      "name": "mw3-nx",
+      "title": "Call of Duty: Modern Warfare 3",
+      "repo": "BanhMi93P/mw3-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2011). v0.2.1, 8 Dec 2026, release ships an NSP plus a setup zip; campaign, Special Ops and multiplayer on real hardware; own Xbox 360 copy + TU24 required; additional port: BanhMi93P (..."
     },
     {
       "name": "mw3nx",
-      "title": "mw3nx",
+      "title": "Call of Duty: Modern Warfare 3",
       "repo": "dxmxlxtxxn/mw3nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2011). v0.2.1, 8 Dec 2026, release ships an NSP plus a setup zip; campaign, Special Ops and multiplayer on real hardware; own Xbox 360 copy + TU24 required; additional port: BanhMi93P (mw3-nx) v1.0.1, 2 Dec 2026, ReXGlue/deko3d, singleplayer/Spec Ops plus offline multiplayer with Bot Warfare, release ships mw3-nx-v1.0.1.zip."
     },
     {
       "name": "n64modernruntime-nx",
@@ -2294,10 +3592,11 @@
     },
     {
       "name": "nbastreet3",
-      "title": "nbastreet3",
+      "title": "NBA Street V3",
       "repo": "sBananz/nbastreet3",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2005). v1.0.0, 3 Dec 2026, release ships STREETV3NX.nro; playable per its README (60 fps NTSC target, widescreen, Switch controls); web installer builds the package from your o..."
     },
     {
       "name": "nearchuckle_nx",
@@ -2306,6 +3605,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "neighbors-dark-riddle",
+      "title": "Dark Riddle",
+      "repo": "DevZer0D4Y/neighbors-dark-riddle",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Native reimplementation (C++) (Android (Unity)). Source-build, 17 Nov 2026, build_switch.sh produces darkriddle.nro from your own APK; all 7 levels per its README"
     },
     {
       "name": "nethersx2_nx",
@@ -2363,10 +3670,11 @@
     },
     {
       "name": "nflstreet2",
-      "title": "nflstreet2",
+      "title": "NFL Street 2",
       "repo": "sBananz/nflstreet2",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2004). v0.9.1, 11 Dec 2026, Early; release ships NFLS2NX.nro; PAL game at 50 FPS in menus and most of a match, busy plays ~38–45 FPS; browser installer builds the package from your own PAL ..."
     },
     {
       "name": "nfm-switch-port",
@@ -2389,6 +3697,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "nfshp2_switch_port",
+      "title": "Need for Speed: Hot Pursuit 2",
+      "repo": "HDErick/NFSHP2_Switch_Port",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Native decompilation port of the PS2 engine (PS2, 2002). v1.0, 18 Nov 2026, release ships NFSHP2-Switch.nro (Switch 1 build); 1280x720 on Switch per its README; own PS2 PAL 1.00 (SLES-50731) disc files required"
     },
     {
       "name": "nfsmostwanted2012-android-switch",
@@ -2434,6 +3750,14 @@
       "description": "Static recompilation of the original Xbox Need for Speed: Carbon for Nintendo Switch. The documented nfscx package includes target-specific launch and graphics choices."
     },
     {
+      "name": "nier-nx",
+      "title": "NieR Gestalt",
+      "repo": "LoLrD/nier-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, Vulkan) (Xbox 360, 2010). v1.0.2, 9 Dec 2026, released; release ships nier-nx.nro; formerly source-build only; you build the NRO/NSP from your own Xbox 360 disc dump; whole game starts, ..."
+    },
+    {
       "name": "nier-recomp",
       "title": "nier recomp",
       "repo": "IamWilmar/nier-recomp",
@@ -2441,11 +3765,28 @@
       "version_hint": ""
     },
     {
+      "name": "night100",
+      "title": "Scooby-Doo! Night of 100 Frights",
+      "repo": "matthewperiut/night100",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Recompilation (PS2, 2002). v1.0, 16 Oct 2026; additional port: Eladerino (no100f-nx), GameCube version, v0.1.2, 5 Dec 2026 (first release v0.0.1, 4 Dec 2026), statically recompiled to an .nro; boots and plays on real ..."
+    },
+    {
       "name": "nights-nx",
-      "title": "nights nx",
+      "title": "NiGHTS into Dreams…",
       "repo": "ChanseyIsTheBest/nights-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360 (XBLA), 2012). v1.0.3, 23 Nov 2026, release ships nights-nx.nro; 60 FPS default; own XBLA package + title update required, web installer builds the package"
+    },
+    {
+      "name": "no100f-nx",
+      "title": "Scooby-Doo! Night of 100 Frights",
+      "repo": "Eladerino/no100f-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Recompilation (PS2, 2002). v1.0, 16 Oct 2026; additional port: Eladerino (no100f-nx), GameCube version, v0.1.2, 5 Dec 2026 (first release v0.0.1, 4 Dec 2026), statically recompiled to an .nro; boots and plays on real ..."
     },
     {
       "name": "nojme",
@@ -2464,6 +3805,22 @@
       "category": "port"
     },
     {
+      "name": "nova_nx",
+      "title": "N.O.V.A., Near Orbit Vanguard Alliance",
+      "repo": "mzy1996/nova_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (32-bit engine, libnx32 + Mesa nouveau) (Android, 2009). v1.0.0, 3 Dec 2026, release ships nova_nx-1.0.0.zip; boots and plays on hardware per its README (~52 fps; one scaling fix unverified per the auth..."
+    },
+    {
+      "name": "nplus-nx",
+      "title": "N+",
+      "repo": "slicey64/nplus-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Switch port (Xbox 360 (XBLA), 2008). WIP, source only, tested in an emulator only"
+    },
+    {
       "name": "ns2jb-modloader",
       "title": "ns2jb modloader",
       "repo": "SebaaMG/ns2jb-modloader",
@@ -2472,18 +3829,11 @@
     },
     {
       "name": "nsmbw-nx",
-      "title": "nsmbw nx",
-      "repo": "timschneeb/nsmbw-nx",
-      "section": "",
-      "version_hint": ""
-    },
-    {
-      "name": "nsmbw-switch",
       "title": "New Super Mario Bros. Wii",
-      "repo": "schuler-ph/nsmbw-switch",
+      "repo": "timschneeb/nsmbw-nx",
       "section": "Wii",
       "version_hint": "",
-      "description": "Source-build static recompilation of New Super Mario Bros. Wii for Switch 1 homebrew, with local co-op. No prebuilt NRO is distributed; use your own USA SMNE01 revision 1 disc data."
+      "description": "Static recompilation / native Switch launcher for New Super Mario Bros. Wii with asset pack support."
     },
     {
       "name": "nsp-auto-installer-maker",
@@ -2527,6 +3877,14 @@
       "description": "Nintendo Switch adaptation of G-Diffuser for F-Zero X. Documents an NRO-based setup and optional 64DD Expansion Kit support."
     },
     {
+      "name": "nx-gravityrush",
+      "title": "Gravity Rush",
+      "repo": "Electr0Whale/nx-gravityrush",
+      "section": "Vita",
+      "version_hint": "",
+      "description": "Dedicated emulator build (Vita3K) (PS Vita, 2012). v1.0.0, 2 Dec 2026; own PS Vita game required."
+    },
+    {
       "name": "nx-ips-romfs-compilation",
       "title": "Nx Ips Romfs Compilation",
       "repo": "ChanseyIsTheBest/NX-IPS-romfs-compilation",
@@ -2566,6 +3924,14 @@
       "category": "tool"
     },
     {
+      "name": "nx-pop2",
+      "title": "Prince of Persia 2: The Shadow and the Flame",
+      "repo": "Cardas26/nx-pop2",
+      "section": "DOS",
+      "version_hint": "",
+      "description": "Static recompilation (IR-recomp) (DOS, 1993). v1.0.0, 23 Oct 2026, release ships nx-pop2.zip (pop2.nro); all levels and cutscenes played through on the Switch per its README; own DOS v1.1 files required"
+    },
+    {
       "name": "nx-pro-pack",
       "title": "NX-Pro-Pack",
       "repo": "NaGaa95/NX-Pro-Pack",
@@ -2587,6 +3953,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "nx-yumenikki",
+      "title": "Yume Nikki",
+      "repo": "Electr0Whale/nx-yumenikki",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Engine port (EasyRPG) (PC, 2004). v1.2.1, 10 Nov 2026"
     },
     {
       "name": "nx2-brerun",
@@ -2632,6 +4006,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "emu"
+    },
+    {
+      "name": "nxoblivion",
+      "title": "The Elder Scrolls IV: Oblivion",
+      "repo": "nxoblivion/NXOblivion",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue / XenonRecomp, deko3d) (Xbox 360, 2006). NXOblivion v0.1.23, 20 Nov 2026, installer builds the port from your own original single-disc Xbox 360 copy; additional port: NoXblivion v1.0.8, 10 Dec 2026, source-build/installer only, works with disc 1 of the 2-disc edition, up to 60 fps; own copy required."
     },
     {
       "name": "nxpress",
@@ -2692,7 +4074,8 @@
       "repo": "HDErick/OpenBLOPS-NX",
       "section": "Digest",
       "version_hint": "",
-      "category": "tool"
+      "category": "tool",
+      "description": "Source reconstruction (PC, 2010). v1.1.1, 30 Nov 2026; additional port (Zombies only): Thaolia (bo1-zombies-enhanced-edition), release 2026-11-26_v2, decompiled-engine port, playable solo/multiplayer per the author; needs your own Steam copy, converted on a PC."
     },
     {
       "name": "openbor",
@@ -2740,6 +4123,14 @@
       "category": "port"
     },
     {
+      "name": "openomf-nx-modern",
+      "title": "One Must Fall: 2097",
+      "repo": "Thorhax/OpenOMF-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (OpenOMF) (PC (DOS), 1994). v0.8.7-nx, 10 Sep 2026, Early; own game files required."
+    },
+    {
       "name": "openpreyswitch",
       "title": "openPREYswitch",
       "repo": "hazevauks/openPREYswitch",
@@ -2748,11 +4139,36 @@
       "category": "port"
     },
     {
+      "name": "openq4_s",
+      "title": "Quake 4",
+      "repo": "VLPLAY-Games/openQ4_S",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (openQ4 engine) (PC, 2005). v1.2.0, 15 Nov 2026"
+    },
+    {
+      "name": "openra-switch",
+      "title": "OpenRA",
+      "repo": "zqzhuhai-commits/OpenRA-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (PC, 2010). v1.0, 15 Oct 2026; free engine (Command & Conquer / Red Alert / Dune 2000)."
+    },
+    {
+      "name": "openspindrift_nx",
+      "title": "Sonic 3D Blast",
+      "repo": "simplePsyduck/OpenSpinDrift_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android-.so loader wrapper (OpenSpinDrift, by Mr. Matt) (Sega Saturn, 1996). v1.0, 25 Nov 2026, source-build, no GitHub release; user supplies libmain.so plus assets including their own Saturn disc image"
+    },
+    {
       "name": "opensyobonnx",
-      "title": "OpenSyobonNX",
+      "title": "Open Syobon Action",
       "repo": "doggywatty/OpenSyobonNX",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC freeware, 2007). v1.0.2, 7 Dec 2026, release ships OpenSyobonNX-1.0.2.zip"
     },
     {
       "name": "opentyrian-nx",
@@ -2770,11 +4186,20 @@
       "version_hint": "1.0"
     },
     {
+      "name": "operation-darkness-nx",
+      "title": "Operation Darkness",
+      "repo": "liartes/operation-darkness-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2008). v1.0.0, 13 Nov 2026"
+    },
+    {
       "name": "oracles-nx",
-      "title": "oracles nx",
+      "title": "Zelda: Oracle of Ages",
       "repo": "toniisound/oracles-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Decompilation (oracles-decomp, native C) (GBC, 2001). v1.0.0, 10 Oct 2026"
     },
     {
       "name": "osbm",
@@ -2789,7 +4214,8 @@
       "repo": "ChanseyIsTheBest/osmos_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.0, 1 Sep 2026, own Android game files required."
     },
     {
       "name": "ounce2nx",
@@ -2807,10 +4233,11 @@
     },
     {
       "name": "outrun2-decomp",
-      "title": "outrun2 decomp",
+      "title": "OutRun 2006: Coast 2 Coast",
       "repo": "r4dius/outrun2-decomp",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Decompilation port (Xbox, 2006). v0.9, 1 Dec 2026, Early; own copy of the game required."
     },
     {
       "name": "p5r-android",
@@ -2832,7 +4259,40 @@
       "repo": "ChanseyIsTheBest/papapear_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2013). v1.0.0, 9 Sep 2026; own Android game required."
+    },
+    {
+      "name": "papapizzatg_nx",
+      "title": "Papa's Pizzeria To Go!",
+      "repo": "xflipperkast/papapizzatg_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2012). v1.0.0, 20 Aug 2026; own Android game required."
+    },
+    {
+      "name": "papasburgeria_nx",
+      "title": "Papa's Burgeria To Go!",
+      "repo": "xflipperkast/papasburgeria_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2013). v1.0.0, 19 Oct 2026; own Android game required."
+    },
+    {
+      "name": "papascluckeria_nx",
+      "title": "Papa's Cluckeria To Go!",
+      "repo": "xflipperkast/papascluckeria_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2022). v1.0.0, 18 Oct 2026; own Android game required."
+    },
+    {
+      "name": "papaspaleteria_nx",
+      "title": "Papa's Paleteria To Go!",
+      "repo": "xflipperkast/papaspaleteria_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2024). v1.0.0, 18 Oct 2026; own Android game required."
     },
     {
       "name": "paperboat-nx-modern",
@@ -2850,6 +4310,14 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "partyboard-nx",
+      "title": "Mario Party 4",
+      "repo": "Yirr777/PartyBoard-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Party Board port (native port with Vulkan/NVK) (GameCube, 2002). v0.2.0-preview, 7 Nov 2026, early preview: ~60 FPS in boards and minigames with sound and movies, a full party plays through to the final results, 18 of 61 minigames tested on console per its README; own GameCube disc image (USA/Europe) required."
+    },
+    {
       "name": "patchwork-nx",
       "title": "patchwork nx",
       "repo": "TheRomeoAlfa/patchwork-nx",
@@ -2857,12 +4325,21 @@
       "version_hint": ""
     },
     {
+      "name": "pba-switch-port",
+      "title": "Pokemon Battle Advanced",
+      "repo": "High-Or/pba-switch-port",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (Godot) (PC (fan game)). WIP, source-build only; boots and runs on a real Switch at about 21 fps per its README; no releases"
+    },
+    {
       "name": "pcl_nx",
       "title": "Pocket League Crystal",
       "repo": "ChanseyIsTheBest/pcl_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.0, 25 Sep 2026, own Android game files required."
     },
     {
       "name": "peggle1-nx",
@@ -2872,6 +4349,22 @@
       "version_hint": ""
     },
     {
+      "name": "pekka-kana-2-switch",
+      "title": "Pekka Kana 2",
+      "repo": "biuspoly/pekka-kana-2-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (PC, 2003). v1.0, 28 Oct 2026, release ships pk2.nro."
+    },
+    {
+      "name": "pepperland-nx",
+      "title": "The Beatles: Rock Band",
+      "repo": "SantiBros/Pepperland-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2009). v1.0.0, 27 Nov 2026, own copy of the game required."
+    },
+    {
       "name": "perfect_dark",
       "title": "Perfect Dark",
       "repo": "perfect-dark-pc-port/perfect_dark",
@@ -2879,11 +4372,60 @@
       "version_hint": "???"
     },
     {
+      "name": "persona-psp-switch-port",
+      "title": "Shin Megami Tensei: Persona",
+      "repo": "Sezero75/persona-psp-switch-port",
+      "section": "PSP",
+      "version_hint": "",
+      "description": "Static recompilation (Nakagawa Recomp) (PSP, 2009). Builder v0.1.6, 21 Nov 2026, builder builds the Switch package from your own US Undub ISO (ULUS10432 v1.00); tested on Switch hardware, smooth gameplay and audio/vid..."
+    },
+    {
       "name": "pes13_nx",
-      "title": "pes13 nx",
+      "title": "Pro Evolution Soccer 2013",
       "repo": "Ibnuard/pes13_nx",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "PC port (FEX) (PC, 2012). v0.4.2, 12 Oct 2026, Early; own PC game required."
+    },
+    {
+      "name": "pes21_nx",
+      "title": "PES 2021 (eFootball PES 2021 Mobile)",
+      "repo": "Ibnuard/pes21_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (libnx) (Android, 2020). v0.1.98, 24 Aug 2026, Early; release ships pes21_nx NRO; complete offline Exhibition flow, 95 teams; own PES 2021 Mobile v5.3.0 copy required; repo screenshots are from Ryujinx"
+    },
+    {
+      "name": "pewdiepie_nx",
+      "title": "PewDiePie: Legend of Brofist",
+      "repo": "xflipperkast/PewDiePie_NX",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android port (own compatibility runtime) (Android, 2015). v1.0.2, 18 Nov 2026, release ships pewdiepie_nx.nro; own ARM64 APK (game version 1.4.6) required"
+    },
+    {
+      "name": "pgr3-nx",
+      "title": "Project Gotham Racing 3",
+      "repo": "ChanseyIsTheBest/pgr3-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, Renut/deko3d) (Xbox 360, 2005). v1.0.0, 3 Dec 2026, release ships pgr3-nx.nro; own Xbox 360 disc required (web installer)"
+    },
+    {
+      "name": "phantom-tracks-nx",
+      "title": "Zelda: Phantom Hourglass",
+      "repo": "Eladerino/phantom-tracks-nx",
+      "section": "NDS",
+      "version_hint": "",
+      "description": "Static recompilation (Nintendo DS, 2007). Source-build only, Dec 2026, buildable Switch source (CMake/libnx) producing an .nro; README states it boots and plays on real hardware (software renderer, stock clocks); own ..."
+    },
+    {
+      "name": "pharaoh_cleopatra-nx",
+      "title": "Pharaoh + Cleopatra (Pharaoh Gold)",
+      "repo": "lsyymmilo/Pharaoh_Cleopatra-NX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (Akhenaten engine) (PC (GOG), 1999/2000). WIP, source-build only, 29 Nov 2026, engine builds to an NRO; repeated real-hardware rounds logged; playable to the city screen at ~15 FPS, save bugs still open; o..."
     },
     {
       "name": "phigros_nx",
@@ -2891,7 +4433,16 @@
       "repo": "ChanseyIsTheBest/phigros_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2019). v1.0.3, 20 Aug 2026, own Android game files required."
+    },
+    {
+      "name": "pho-anh-hai-switch",
+      "title": "Brother Hai's Pho Restaurant",
+      "repo": "brendongl/pho-anh-hai-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (godot-switch-nro) (PC). Source-build only, no release yet (repo last pushed 22 Oct 2026), WIP; own Steam copy required"
     },
     {
       "name": "picofly-pro-cfw",
@@ -2902,12 +4453,28 @@
       "category": "port"
     },
     {
+      "name": "pinball-nx",
+      "title": "Pokémon Pinball",
+      "repo": "Niecks90/pinball-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (GBC, 1999). v0.2.0, 27 Nov 2026, release ships pinball-nx.nro; own game files required"
+    },
+    {
       "name": "pipensx",
       "title": "PipenSX",
       "repo": "i3sey/pipensx",
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "pivvot_nx",
+      "title": "Pivvot",
+      "repo": "vipotaenko02/pivvot_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, Unity) (Android). v0.9.0, 29 Nov 2026, release ships pivvot_nx.nro; own game files required."
     },
     {
       "name": "playguard",
@@ -2925,6 +4492,14 @@
       "version_hint": ""
     },
     {
+      "name": "plumbersdontwearties-sdl",
+      "title": "Plumber's Don't Wear Ties",
+      "repo": "MaikelChan/PlumbersDontWearTies-SDL",
+      "section": "PC",
+      "version_hint": "",
+      "description": "SDL2 implementation (PC, 1993). v0.2-switch, 10 Jan 2022, Switch release ships PlumbersDontWearTies-switch-v0.2.zip"
+    },
+    {
       "name": "plume-nx",
       "title": "plume",
       "repo": "PalindromicBreadLoaf/plume-nx",
@@ -2938,7 +4513,16 @@
       "repo": "ChanseyIsTheBest/poinpy_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2022). v1.0.1, 7 Aug 2026, own Android game files required."
+    },
+    {
+      "name": "pokemmo-nx",
+      "title": "PokeMMO",
+      "repo": "Petit-Prince-dev/PokeMMO-NX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native client port (PC, 2012). v1.1.9, 10 Nov 2026; online; own Pokemon ROMs required."
     },
     {
       "name": "pokemon-ds-widescreen",
@@ -2971,6 +4555,14 @@
       "version_hint": ""
     },
     {
+      "name": "pokersmash-nx",
+      "title": "Poker Smash",
+      "repo": "ChanseyIsTheBest/pokersmash-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360 XBLA). v1.0.0, 26 Nov 2026, release ships pokersmash-nx.nro; own game files required."
+    },
+    {
       "name": "pokeswitch",
       "title": "Pokeswitch",
       "repo": "absrdm/Pokeswitch",
@@ -2992,7 +4584,8 @@
       "repo": "ChanseyIsTheBest/poorbunny_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android). v1.0.0, 20 Sep 2026, own Android game files required."
     },
     {
       "name": "porpoise",
@@ -3010,6 +4603,22 @@
       "version_hint": "",
       "category": "port",
       "description": "Port0r provides a Sega Rally Championship port for Nintendo Switch. The Switch guide and switch-v0.5.3 release identify the matching game and target."
+    },
+    {
+      "name": "pou_nx",
+      "title": "Pou",
+      "repo": "xflipperkast/pou_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (Android, 2012). v1.0.0, 24 Aug 2026; own copy of the game required."
+    },
+    {
+      "name": "powder-nx",
+      "title": "The Powder Toy",
+      "repo": "VelocityRa/powder-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (PC, 2008). v1.0, 15 Sep 2019, release ships powder-nx_v1.0.nro."
     },
     {
       "name": "ppsspp-nx",
@@ -3034,12 +4643,36 @@
       "version_hint": ""
     },
     {
+      "name": "project-dam-nx",
+      "title": "GoldenEye 007",
+      "repo": "christphe/project-dam-nx",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Switch port of goldeneye-pc-port (decomp-based PC port), \"Project Dam\" (N64, 1997). v0.2.0, 16 Nov 2026, additional port: jshsakura (goldeneye-007-switch), source-build only"
+    },
+    {
       "name": "projectcane",
       "title": "Sly Cooper and the Thievius Raccoonus — ProjectCane",
       "repo": "NaGaa95/ProjectCane",
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "projectdream_nx",
+      "title": "Sonic Dream Team",
+      "repo": "aks796/projectdream_nx",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Android/Apple Arcade port, two ports (Apple Arcade, 2023). aks796 v1.0.2, 23 Nov 2026; Thorhax v1.10.3, 20 Nov 2026, release ships sdt_nx.nro; own game files required."
+    },
+    {
+      "name": "prostreet-nx",
+      "title": "Need for Speed: Pro Street",
+      "repo": "Wivi2013/prostreet-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2007). 0.11.1 Beta4, 11 Dec 2026, Early, release ships a prebuilt nfsps.nro, ~29 FPS average per its README; own Xbox 360 copy required. The earlier Kaays port (nfsprostreet-nx) is gone..."
     },
     {
       "name": "prototype-switch",
@@ -3058,6 +4691,14 @@
       "category": "port"
     },
     {
+      "name": "ps2-iso-switch-port",
+      "title": "Guitar Hero II",
+      "repo": "Memphyz/ps2-iso-switch-port",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Static recompilation (GH Classic, deko3d) (PlayStation 2, 2006). WIP, source-build only; builds NRO or NSP from your own PS2 ISO"
+    },
+    {
       "name": "psi-ops-switch",
       "title": "Psi Ops Switch",
       "repo": "ModSeS/Psi-Ops-Switch",
@@ -3065,12 +4706,37 @@
       "version_hint": ""
     },
     {
+      "name": "psoplus-nx",
+      "title": "Phantasy Star Online Episode I & II Plus",
+      "repo": "FurryLilManChild/PSOPlus-nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Port (GameCube, 2003). v1.2.0, 1 Dec 2026, release ships PSOPlus-nx-1.2.0.zip; own game files required."
+    },
+    {
+      "name": "psychonauts-nx",
+      "title": "Psychonauts",
+      "repo": "Ligux01/Psychonauts-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation / native port (PC, 2005). v0.5.8, 11 Dec 2026, release ships psychonauts-nx.nro; own Windows Steam copy required; busy areas can drop below 30 FPS per its README; additional port: i3sey (PsychoSW)..."
+    },
+    {
+      "name": "psychosw",
+      "title": "Psychonauts",
+      "repo": "i3sey/PsychoSW",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation / native port (PC, 2005). v0.5.8, 11 Dec 2026, release ships psychonauts-nx.nro; own Windows Steam copy required; busy areas can drop below 30 FPS per its README; additional port: i3sey (PsychoSW)..."
+    },
+    {
       "name": "pure-nx",
       "title": "Pure (czn999)",
       "repo": "cznn999/pure-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (Xbox 360, 2008). v0.25, 12 Nov 2026, Early; own Xbox 360 game required."
     },
     {
       "name": "pvs_nx",
@@ -3078,7 +4744,8 @@
       "repo": "ChanseyIsTheBest/pvs_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2012). v1.0.0, 2 Sep 2026, own Android game files required."
     },
     {
       "name": "pvz-portable",
@@ -3111,12 +4778,36 @@
       "category": "port"
     },
     {
+      "name": "pvzdlc_nx",
+      "title": "Plants vs. Zombies: DLC Edition",
+      "repo": "aks796/pvzdlc_nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port of the fan-made DLC Edition (PC (fan-made edition)). Beta 2.5.3, 23 Nov 2026, release ships the Switch zip (PvZ_DLC_Edition_Switch_Beta2.5.zip); beta, own game files required per the project"
+    },
+    {
+      "name": "quake2-nx-modern",
+      "title": "Quake II",
+      "repo": "Thorhax/Quake2-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "description": "NXQuake2 (Yamagi Quake II), fgsfdsfgs (PC, 1997). build 060, 20 Dec 2022; additional port: Thorhax (Quake2-NX-Modern) v8.21-nx, 1 Sep 2026, release ships nxquake2.nro, [additional port](https://github.com/Thorhax/Quak..."
+    },
+    {
       "name": "r-drg-switch-hero",
       "title": "Switch Hero",
       "repo": "R-drg/switch-hero",
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "ra2-engine-switch",
+      "title": "Command & Conquer: Red Alert 2",
+      "repo": "Thorhax/ra2-engine-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Engine port (ra2-engine-switch) (PC, 2000). v1.4.3, 11 Nov 2026, release ships Switch zips; own game files required."
     },
     {
       "name": "racewave46-switch",
@@ -3126,11 +4817,27 @@
       "version_hint": ""
     },
     {
+      "name": "raging-blast-2-switch",
+      "title": "Dragon Ball: Raging Blast 2",
+      "repo": "brickyup/raging-blast-2-switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Vulkan renderer) (Xbox 360, 2010). v0.2.0, 2 Nov 2026, release is an installer (rb2-switch-installer-v0.2.0.zip) that builds rb2.nro from your own Xbox 360 Europe copy; boots, menus and fights working per its README (menus 60 FPS, fights ~44–56 FPS)."
+    },
+    {
       "name": "raikopon",
       "title": "Raikopon",
       "repo": "Raibatsu/raikopon",
       "section": "Emulators",
       "version_hint": "1.6.1 rai"
+    },
+    {
+      "name": "rainbowsix_shadow_vanguard_nx",
+      "title": "Rainbow Six: Shadow Vanguard",
+      "repo": "mzy1996/rainbowsix_shadow_vanguard_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit .so loader, android32 runtime) (Android (Xperia Play), 2011). v1.0.1, 8 Dec 2026, release ships rainbowsix_shadow_vanguard_nx_sd_v1.0.0.zip; played through on real hardware per its README (60 f..."
     },
     {
       "name": "rampagere",
@@ -3150,12 +4857,28 @@
       "description": "The Wind Waker (GameCube) port, our fork: file mods, Ukrainian translation support, analog camera. Bring your own game files."
     },
     {
+      "name": "raymanoriginsrecomp-switch",
+      "title": "Rayman Origins",
+      "repo": "Hihoffff/RaymanOriginsRecomp-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2011). WIP, source only, no releases; own copy required"
+    },
+    {
       "name": "rbonaldi-switch-hero",
       "title": "Switch Hero (RafaelBonaldi)",
       "repo": "RBonaldi/switch-hero",
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "realdrift_nx",
+      "title": "Real Drift Car Racing",
+      "repo": "dpadninja/realdrift_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2014). v1.5.3, 4 Nov 2026; own Android game required."
     },
     {
       "name": "reblue",
@@ -3165,11 +4888,27 @@
       "version_hint": ""
     },
     {
+      "name": "rechan-switch",
+      "title": "Jackie Chan Stuntmaster",
+      "repo": "CostelaCNX/ReChan-Switch",
+      "section": "PS1",
+      "version_hint": "",
+      "description": "Static recompilation (PlayStation, 2000). v1.0.1-switch.1, 31 Aug 2026; own PlayStation game required."
+    },
+    {
       "name": "recompnx",
       "title": "RecompNX",
       "repo": "CodyG0228/RecompNX",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "reditus-regis-nx",
+      "title": "The Lord of the Rings: The Return of the King",
+      "repo": "NiceneNerd/Reditus-Regis-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Static recompilation (GameCube, 2003). v0.1.0, 29 Nov 2026, WIP; release ships a Switch ZIP (rotk.nro); Switch build proven in an emulator in its docs, real-hardware play not yet stated; own GameCube disc image required"
     },
     {
       "name": "redriver2-switch",
@@ -3186,11 +4925,20 @@
       "version_hint": "4.0.2"
     },
     {
+      "name": "rehatched-nx",
+      "title": "Angry Birds Trilogy",
+      "repo": "slicey64/rehatched-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2012). Release 1.0, 16 Nov 2026."
+    },
+    {
       "name": "rehomm4",
-      "title": "ReHoMM4",
+      "title": "Heroes of Might and Magic IV",
       "repo": "evilHazzarD/ReHoMM4",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (ReHoMM4, incl. both expansions) (PC, 2002). v0.5.3, 28 Nov 2026, release ships reHoMM4-v0.5.3-switch.nro; own GOG Complete Edition copy required."
     },
     {
       "name": "rekhcom",
@@ -3209,6 +4957,14 @@
       "category": "port"
     },
     {
+      "name": "rensanity",
+      "title": "Crash Twinsanity",
+      "repo": "dampestwriter/reNsanity",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Decompilation port (twinsanity-reversed + NativeEE), source-build only (PS2, 2004). Repo 15 Nov 2026; build.sh produces reNsanity.nro; additional port: ELBURRITOCALIENT (TwinsanityEvolved-Switch), WIP source only, Swi..."
+    },
+    {
       "name": "renut-nx",
       "title": "renut nx",
       "repo": "ChanseyIsTheBest/renut-nx",
@@ -3224,17 +4980,27 @@
     },
     {
       "name": "repop-switch",
-      "title": "rePOP Switch",
+      "title": "Prince of Persia: The Sands of Time",
       "repo": "barelyagamer/rePOP-Switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (rePOP) (Xbox, 2003). v1.1, 9 Dec 2026, release ships rePOP.nro; runs on a Switch Lite at 60 FPS per the author's video; own game files required"
     },
     {
       "name": "resident-code-veronica-nx-port",
-      "title": "RESIDENT CODE VERONICA NX PORT",
+      "title": "Resident Evil Code: Veronica X",
       "repo": "gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
-      "section": "",
-      "version_hint": ""
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Native decompilation port (recvx-decomp / Project Veronica) (PS2, 2001). v1.1-nx, 16 Nov 2026"
+    },
+    {
+      "name": "return-to-castle-nx",
+      "title": "Return to Castle Wolfenstein",
+      "repo": "g-brrzzn/return-to-castle-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "iortcw port, capsterx; additional port g-brrzzn (return-to-castle-nx) (PC, 2001). Pre-release, 21 Nov 2020, listed pre-release, treat as early; additional port: g-brrzzn v1.2.0, 11 Dec 2026, iortcw-based native port, ..."
     },
     {
       "name": "revolt_nx",
@@ -3253,12 +5019,44 @@
       "category": "port"
     },
     {
+      "name": "ristar_nx",
+      "title": "Ristar",
+      "repo": "simplePsyduck/Ristar_nx",
+      "section": "Sega",
+      "version_hint": "",
+      "description": "Native port (Genesis / Mega Drive, 1995). beta-v1, 17 Nov 2026, true 16:9 widescreen, save states and filters per its README; release ships Ristar_nx.nro; own ROM required"
+    },
+    {
       "name": "ristretto",
       "title": "Ristretto",
       "repo": "PalindromicBreadLoaf/ristretto",
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "road-rash-nx",
+      "title": "Road Rash",
+      "repo": "DevCrashDay/road-rash-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Port via web NRO builder (PC, 1996). Direct NRO in repo."
+    },
+    {
+      "name": "rogueleadernx",
+      "title": "Star Wars Rogue Squadron II: Rogue Leader",
+      "repo": "digdat0/RogueLeaderNX",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Static recompilation (Red Two) (GameCube, 2001). v0.2.0, 8 Dec 2026, release ships RogueLeader-NX.nro + shaders; playable on retail hardware in handheld at 720p; own GSWE64 ISO/RVZ required"
+    },
+    {
+      "name": "rondo-nx",
+      "title": "Castlevania: Rondo of Blood",
+      "repo": "FurryLilManChild/rondo-nx",
+      "section": "PCE-CD",
+      "version_hint": "",
+      "description": "Static recompilation (PC Engine CD, 1993). v1.2.1, 12 Nov 2026; played on hardware, runs well; own disc image and System Card 3.0 BIOS required."
     },
     {
       "name": "rpcs3-nx",
@@ -3289,7 +5087,8 @@
       "repo": "ChanseyIsTheBest/rr6-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue, deko3d/reNut) (Xbox 360, 2005). v1.0.3.1, 2 Dec 2026, release ships rr6-nx.nro; web installer builds package from your own Xbox 360 disc."
     },
     {
       "name": "rt64",
@@ -3307,11 +5106,27 @@
       "version_hint": ""
     },
     {
+      "name": "s4ep1-nx",
+      "title": "Sonic the Hedgehog 4: Episode I",
+      "repo": "FurryLilManChild/S4ep1-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360 XBLA, 2010). v1.0, 21 Nov 2026"
+    },
+    {
       "name": "s4ep2-nx",
       "title": "Sonic 4 Episode 2",
       "repo": "boraeskicioglu/s4ep2-nx",
       "section": "Android",
       "version_hint": "0.1"
+    },
+    {
+      "name": "s4ep2-xbla-nx",
+      "title": "Sonic the Hedgehog 4: Episode II",
+      "repo": "FurryLilManChild/S4ep2-XBLA-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360 XBLA, 2012). v0.5.1, 22 Nov 2026, release ships S4ep2-XBLA-nx-0.5.1-switch.zip; own game files required; additional port: boraeskicioglu (s4ep2-nx) v0.2, 11 Aug 2026, Android wrapper, release ships s4ep2_nx.nro, [additional port](https://github.com/boraeskicioglu/s4ep2-nx)."
     },
     {
       "name": "sa2-nx",
@@ -3339,6 +5154,14 @@
       "category": "port"
     },
     {
+      "name": "samurai-ii-android-nx",
+      "title": "Samurai II: Vengeance",
+      "repo": "Zumoly/samurai-ii-android-nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android wrapper (Android). v0.1.0, 21 Nov 2026, release ships a Switch zip; own game files required."
+    },
+    {
       "name": "sandboxels-nx",
       "title": "Sandboxels NX",
       "repo": "souldbminerr/sandboxels-nx",
@@ -3348,10 +5171,19 @@
     },
     {
       "name": "sasrt-nx",
-      "title": "sasrt nx",
+      "title": "Sonic & All-Stars Racing Transformed",
       "repo": "ChanseyIsTheBest/sasrt-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d/Renut) (Xbox 360, 2012). v1.0.1, 23 Nov 2026, NRO in release and via web installer from your own game; single player, story and split screen."
+    },
+    {
+      "name": "sc2-nx",
+      "title": "Soulcalibur II",
+      "repo": "toniisound/sc2-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2003). release 0.5.0, 20 Nov 2026 (markaurel13, release ships soulcalibur2.nro, all three console guest fighters, GBAtemp release thread)"
     },
     {
       "name": "sc5p2-nx",
@@ -3361,6 +5193,46 @@
       "version_hint": ""
     },
     {
+      "name": "scbl-nx",
+      "title": "Splinter Cell: Blacklist",
+      "repo": "itouchdennis/scbl-nx",
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Static recompilation (scbl-nx) (Wii U, 2013). v0.7.3, 1 Dec 2026, 29 Nov 2026, WIP; source-build (scbl.nro built from your own dump via Blacklist.rpx) + installer releases; no explicit playability statement yet"
+    },
+    {
+      "name": "scpcb-nx",
+      "title": "SCP: Containment Breach",
+      "repo": "r4lix/scpcb-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2012). v0.2.0-ue22-pre1, 6 Oct 2026, Early prerelease; free game."
+    },
+    {
+      "name": "scpt-nx",
+      "title": "Splinter Cell: Pandora Tomorrow",
+      "repo": "itouchdennis/scpt-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Vulkan/NVK) (Xbox, 2004). v0.4.1, 7 Dec 2026, source-build (no prebuilt NRO by design; Docker builder builds it from your own copy); menus and the first missions playable on hardware, later missi..."
+    },
+    {
+      "name": "sd2-nx",
+      "title": "Soda Dungeon 2",
+      "repo": "LaLemniscata/sd2-nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (Android, 2020). v0.1.0-test, 4 Nov 2026, prerelease (Early); playable on an OLED Switch, handheld and docked per its README, testing not finished; own Google Play copy required"
+    },
+    {
+      "name": "secretofevermore-nx",
+      "title": "Secret of Evermore",
+      "repo": "Thorhax/SecretOfEvermore-NX",
+      "section": "SNES",
+      "version_hint": "",
+      "description": "Native recompilation (snesrecomp) (SNES, 1995). v1.1.0, 8 Dec 2026, release ships SecretOfEvermore.nro built from your own ROM; hardware-verified, locked 60 FPS, 16:9, 2-player co-op"
+    },
+    {
       "name": "seedsow-fs-kaihen",
       "title": "seedsow fs kaihen",
       "repo": "Malev0/seedsow-fs-kaihen",
@@ -3368,11 +5240,36 @@
       "version_hint": ""
     },
     {
+      "name": "segasonic-nx",
+      "title": "SegaSonic the Hedgehog",
+      "repo": "Thorhax/SegaSonic-NX",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Standalone port (Arcade (Sega System 32), 1993). v1.0.0, 11 Oct 2026; additional port: UnseenSonic (segasonic-recompiled) v21, 11 Oct 2026, native ARM64 recomp; campaign 100% completion confirmed on a real Switch OLED..."
+    },
+    {
+      "name": "segasonic-recompiled",
+      "title": "SegaSonic the Hedgehog",
+      "repo": "UnseenSonic/segasonic-recompiled",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Standalone port (Arcade (Sega System 32), 1993). v1.0.0, 11 Oct 2026; additional port: UnseenSonic (segasonic-recompiled) v21, 11 Oct 2026, native ARM64 recomp; campaign 100% completion confirmed on a real Switch OLED..."
+    },
+    {
+      "name": "sf4-nx",
+      "title": "Street Fighter IV",
+      "repo": "jvankooo/sf4-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox 360, 2009). v0.1.0, 23 Oct 2026, release ships sf4-nx.nro; the vanilla game (Ultra Street Fighter IV has its own row)"
+    },
+    {
       "name": "sfa-nx",
-      "title": "sfa nx",
+      "title": "Star Fox Adventures",
       "repo": "digdat0/sfa-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Native Nintendo Switch port of Star Fox Adventures with precompiled shader pack support."
     },
     {
       "name": "sh2-nx",
@@ -3401,11 +5298,20 @@
       "description": "Nintendo Switch static recompilation port of Silent Hill 4: The Room using its PC GOG edition. The project documents execution on Switch, widescreen and source-specific runtime changes."
     },
     {
+      "name": "shadow-nx",
+      "title": "Shadow the Hedgehog",
+      "repo": "FurryLilManChild/Shadow-nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Static recompilation (GameCube, 2005). v0.5.0, 20 Nov 2026, release ships Shadow-nx-0.5.0-switch.zip; own game files required."
+    },
+    {
       "name": "shank1-nx",
-      "title": "shank1 nx",
+      "title": "Shank",
       "repo": "zhtipu/shank1-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Recompilation (Xbox 360, 2010). v1.0.2, 14 Nov 2026"
     },
     {
       "name": "shank2-nx",
@@ -3413,7 +5319,24 @@
       "repo": "zhtipu/shank2-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "emu"
+      "category": "emu",
+      "description": "Recompilation (Xbox 360, 2012). v1.0.1, 14 Nov 2026"
+    },
+    {
+      "name": "sheepdogwolf-nx",
+      "title": "Sheep, Dog 'n' Wolf",
+      "repo": "adumah/SheepDogWolf-NX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2001). v1.0.1, 22 Oct 2026; own copy of the game required."
+    },
+    {
+      "name": "sheroes-nx",
+      "title": "Sonic Heroes",
+      "repo": "FurryLilManChild/sheroes-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2003). v0.5.0, 14 Nov 2026; additional port: teclilla18 (sonic-heroes-recomp) v0.1.0-alpha.1, 12 Nov 2026, GameCube recomp, WIP test build, release ships SonicHeroes-Switch-Set..."
     },
     {
       "name": "shh-nx-port",
@@ -3455,12 +5378,21 @@
       "version_hint": "9.2.3"
     },
     {
+      "name": "shreknx",
+      "title": "Shrek 2",
+      "repo": "Ananasiy/shrekNX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (PC, 2004). WIP, source-build only (releases carry no assets); README reports 50-60 FPS in tested levels"
+    },
+    {
       "name": "silent-hill-downpour-switch",
       "title": "silent-hill-downpour-switch",
       "repo": "fungalspores/silent-hill-downpour-switch",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (Xbox 360, 2012). v0.3.0, 26 Oct 2026"
     },
     {
       "name": "silent-hill-hd-collection-nx",
@@ -3486,6 +5418,14 @@
       "category": "tool"
     },
     {
+      "name": "simpsons-nx-modern",
+      "title": "The Simpsons (arcade)",
+      "repo": "Thorhax/Simpsons-NX-Modern",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Decomp-based source port (Arcade, 1991). v1.0.6, 12 Dec 2026; second port v1.2.0, 20 Nov 2026, release ships simpsons-switch.zip"
+    },
+    {
       "name": "simpsons-port",
       "title": "The Simpsons",
       "repo": "cheviman/simpsons-port",
@@ -3499,7 +5439,8 @@
       "repo": "Zumoly/sims3-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2007). v0.1.1, 16 Nov 2026"
     },
     {
       "name": "singularity-nx",
@@ -3510,11 +5451,28 @@
       "category": "port"
     },
     {
+      "name": "slay_the_spire_nx",
+      "title": "Slay the Spire",
+      "repo": "Ibnuard/slay_the_spire_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2021). v0.1.1, 13 Aug 2026, Early; own Android game required."
+    },
+    {
+      "name": "sleeping-dogs-nx",
+      "title": "Sleeping Dogs",
+      "repo": "BanhMi93P/sleeping-dogs-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d/Renut) (Xbox 360, 2012). v1.0.6, 2 Dec 2026, release ships sleeping-dogs-nx-v1.0.6.zip; TU1 + DLC support; own Xbox 360 game files required; third project: Ibnuard (sleepingdogs_n..."
+    },
+    {
       "name": "sleepingdogs_nx",
-      "title": "sleepingdogs nx",
+      "title": "sleepingdogs_nx",
       "repo": "Ibnuard/sleepingdogs_nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Port",
+      "version_hint": "",
+      "description": "Port / Recomp (Switch Port)."
     },
     {
       "name": "slipstreamce",
@@ -3523,6 +5481,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "slither_nx",
+      "title": "Slither.io",
+      "repo": "xflipperkast/slither_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2016). v1.0.0, 30 Aug 2026; own Android game required."
     },
     {
       "name": "sm",
@@ -3537,7 +5503,8 @@
       "repo": "aks796/sm127_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Native port (PC (fan game)). WIP; repo public, no build released yet"
     },
     {
       "name": "sm3dl-nx",
@@ -3552,7 +5519,16 @@
       "repo": "aks796/sm63redux_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Native port (PC (fan game), 2024). v1.0.0, 15 Sep 2026; free fan game."
+    },
+    {
+      "name": "sm64coopdx-switch",
+      "title": "Super Mario 64 Co-op (sm64coopdx-switch)",
+      "repo": "ArcheSV/sm64coopdx-switch",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "description": "Decompilation port, online co-op/Lua (N64, 1996). Sep 2026 (repo/blog); additional Switch fork: ArcheSV (sm64coopdx-switch) r1.5.1-v0.1.4-alpha.3-mp, 11 Jul 2026, release ships sm64coopdx-switch.zip, [additional port]..."
     },
     {
       "name": "smk2_nx",
@@ -3560,7 +5536,8 @@
       "repo": "ChanseyIsTheBest/smk2_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2016). v1.0.0, 10 Sep 2026, own Android game files required."
     },
     {
       "name": "smm2recomp",
@@ -3591,6 +5568,14 @@
       "version_hint": ""
     },
     {
+      "name": "sonadvance-nx",
+      "title": "SonAdvance-nx",
+      "repo": "FurryLilManChild/SonAdvance-nx",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Port / Recomp (Switch Port)."
+    },
+    {
       "name": "songate",
       "title": "Songate",
       "repo": "AndryTheBeast/Songate",
@@ -3603,6 +5588,38 @@
       "repo": "heyjoeway/Sonic-CD-11-Decompilation",
       "section": "PC",
       "version_hint": "1.3.0"
+    },
+    {
+      "name": "sonic-cd-2011-switchedition",
+      "title": "Sonic CD (2011)",
+      "repo": "LittlePlanetCD/Sonic-CD-2011-SwitchEdition",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Decompilation (Mobile/RSDK, 2011 (orig. Sega CD 1993)). v1.3, 27 Nov 2021; additional port: LittlePlanetCD (Sonic-CD-2011-SwitchEdition), \"origins-update\", 18 Sep 2023, updated heyjoeway-line build with its own Switch..."
+    },
+    {
+      "name": "sonic-heroes-recomp",
+      "title": "Sonic Heroes",
+      "repo": "teclilla18/sonic-heroes-recomp",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2003). v0.5.0, 14 Nov 2026; additional port: teclilla18 (sonic-heroes-recomp) v0.1.0-alpha.1, 12 Nov 2026, GameCube recomp, WIP test build, release ships SonicHeroes-Switch-Set..."
+    },
+    {
+      "name": "sonic-pocket-redux-nx",
+      "title": "Sonic Pocket Adventure",
+      "repo": "boraeskicioglu/sonic-pocket-redux-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (Sonic Pocket Redux) (Neo Geo Pocket Color, 1999). v0.1.1, 4 Dec 2026, release ships sonic-pocket-redux.nro; tested on real Switch hardware per README; own ROM required"
+    },
+    {
+      "name": "sonic-r-nx-modern",
+      "title": "Sonic R",
+      "repo": "Thorhax/Sonic-R-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Decompiled PC version rebuilt in C (libnx/SDL2) (PC / Sega Saturn, 1997). v1.0.1, 17 Sep 2026, release ships sonicr.nro; full 60 FPS gameplay, widescreen 720p per its README; own PC copy required."
     },
     {
       "name": "sonic-racing-crossworlds-switch-mods",
@@ -3619,6 +5636,22 @@
       "version_hint": ""
     },
     {
+      "name": "sonic3air",
+      "title": "Sonic 3 A.I.R. (Angel Island Revisited)",
+      "repo": "fm360/sonic3air",
+      "section": "Sega",
+      "version_hint": "",
+      "description": "Fan remaster port (Genesis, 1994 fan remaster). 10 Sep 2022 (22.09.10); additional port: fm360/sonic3air v26.03.28.0-switch-rel2, 21 Sep 2026, release ships Sonic3AIR.nro; additional port: Leerp-debug (Sonic3AIR-Switc..."
+    },
+    {
+      "name": "sonic3air-switch-modern",
+      "title": "Sonic 3 A.I.R. (Angel Island Revisited)",
+      "repo": "Leerp-debug/Sonic3AIR-Switch-Modern",
+      "section": "Sega",
+      "version_hint": "",
+      "description": "Fan remaster port (Genesis, 1994 fan remaster). 10 Sep 2022 (22.09.10); additional port: fm360/sonic3air v26.03.28.0-switch-rel2, 21 Sep 2026, release ships Sonic3AIR.nro; additional port: Leerp-debug (Sonic3AIR-Switc..."
+    },
+    {
       "name": "sonic_advance2_nx",
       "title": "Sonic Advance 2",
       "repo": "boraeskicioglu/sonic_advance2_nx",
@@ -3632,7 +5665,8 @@
       "repo": "aks796/sonic_allstars_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader port; second port: static recompilation (ReXGlue) (Android / Xbox 360). v1.0.0, 28 Nov 2026, second port: NRO via release and web installer from your own game; single player + split screen, TU2 + DLC; a..."
     },
     {
       "name": "sonic_r_nx",
@@ -3659,6 +5693,22 @@
       "category": "port"
     },
     {
+      "name": "sonicadvance-nx",
+      "title": "Sonic Advance",
+      "repo": "Niecks90/sonicadvance-nx",
+      "section": "GBA",
+      "version_hint": "",
+      "description": "Static recompilation (GBARecomp) (GBA, 2001). v0.1.5, 19 Nov 2026, release ships sonic_advance_nx.nro; 60 FPS per its README; own USA ROM + GBA BIOS required; second port: FurryLilManChild (SonAdvance-nx), v0.5.0, 21 ..."
+    },
+    {
+      "name": "sonicadvdxnx",
+      "title": "Sonic Adventure DX",
+      "repo": "woerldonz-pixel/SonicADVDXNX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Port (Sonic Adventure DX with BetterSADX) (PC, 2003 (Steam version used)). v1.0, 3 Dec 2026, release ships SADX-NX.7z with sadx.nro; own game files required"
+    },
+    {
       "name": "sonicboomdash_nx",
       "title": "Sonic Dash 2: Sonic Boom",
       "repo": "ChanseyIsTheBest/sonicboomdash_nx",
@@ -3680,7 +5730,8 @@
       "repo": "Thorhax/SonicDreamTeam-NX",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android/Apple Arcade port, two ports (Apple Arcade, 2023). aks796 v1.0.2, 23 Nov 2026; Thorhax v1.10.3, 20 Nov 2026, release ships sdt_nx.nro; own game files required"
     },
     {
       "name": "sonicjump_nx",
@@ -3699,12 +5750,21 @@
       "category": "port"
     },
     {
+      "name": "sonicrush-nx",
+      "title": "Sonic Rush",
+      "repo": "FurryLilManChild/SonicRush-nx",
+      "section": "DS",
+      "version_hint": "",
+      "description": "Port (Nintendo DS, 2005). v0.5.0, 23 Nov 2026, release ships SonicRush-nx-0.5.0.zip; own game files required."
+    },
+    {
       "name": "sorx_nx",
       "title": "sorx",
       "repo": "delsonazevedo/sorx_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Fan remake port (PC (fan remake), 2024). v1.0.1, 14 Aug 2026; free fan game."
     },
     {
       "name": "sotn_nx",
@@ -3722,6 +5782,14 @@
       "category": "port"
     },
     {
+      "name": "soulcalibur_nx",
+      "title": "SoulCalibur",
+      "repo": "simplePsyduck/SoulCalibur_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android (orig. Arcade, 1998)). beta-v1, 19 Nov 2026, buggy beta per its release notes; release ships soulcalibur_nx.nro; runs the Android v1.0.15 build natively on Switch h..."
+    },
+    {
       "name": "spacecadetpinball-nx",
       "title": "Space Cadet",
       "repo": "averne/SpaceCadetPinball-NX",
@@ -3736,6 +5804,14 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "speedracer_tgp-nx",
+      "title": "Speed Racer: The Great Plan",
+      "repo": "r4lix/speedracer_tgp-nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Native port (Mobile (J2ME), 2007). v0.1.0, 11 Oct 2026, Early; own game files required."
+    },
+    {
       "name": "sphaira",
       "title": "sphaira",
       "repo": "NaGaa95/sphaira",
@@ -3745,10 +5821,11 @@
     },
     {
       "name": "spiderman2-2004-nx",
-      "title": "SpiderMan2 2004 NX",
+      "title": "Spider-Man 2",
       "repo": "SantiBros/SpiderMan2-2004-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (Xbox, 2004). v0.5.1, 5 Dec 2026, release zip ships the port locked, unlocked with your own Xbox disc's default.xbe via its installer page; marked playable in its README"
     },
     {
       "name": "spiderman_total_mayhem_nx",
@@ -3756,7 +5833,8 @@
       "repo": "boraeskicioglu/spiderman_total_mayhem_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (32-bit) (Android, 2010). v1.0.0, 4 Oct 2026, release ships spiderman_total_mayhem_nx.nro; own game files required"
     },
     {
       "name": "spidermonkey-nx",
@@ -3768,10 +5846,11 @@
     },
     {
       "name": "spm-nx",
-      "title": "spm nx",
+      "title": "Super Paper Mario",
       "repo": "Eladerino/spm-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Static recompilation (New Super Paper Bros recomp, JosiahG) (Wii, 2007). v0.5.3, 3 Dec 2026"
     },
     {
       "name": "srw64-recomp",
@@ -3781,12 +5860,44 @@
       "version_hint": ""
     },
     {
+      "name": "ssasr-nx",
+      "title": "Sonic & SEGA All-Stars Racing",
+      "repo": "ChanseyIsTheBest/ssasr-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Android loader port; second port: static recompilation (ReXGlue) (Android / Xbox 360). v1.0.0, 28 Nov 2026, second port: NRO via release and web installer from your own game; single player + split screen, TU2 + DLC; additional port: aks796 (sonic_allstars_nx) v1.0.3, 1 Oct 2026, Android (AArch32) wrapper, release ships sonic_allstars_nx.zip, [additional port](https://github.com/aks796/sonic_allstars_nx)."
+    },
+    {
+      "name": "ssx-nx",
+      "title": "SSX",
+      "repo": "maafeu/SSX-nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (android32 runtime, 32-bit) (Android, 2012). v0.2.0, 11 Dec 2026, Early; release ships SSX-nx-0.2.0.zip; the build / web installer produces the Switch package from your own SSX APK (0.0.8430); tested on..."
+    },
+    {
+      "name": "ssx3nx",
+      "title": "SSX 3",
+      "repo": "sBananz/SSX3NX",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Native port (Xbox, 2003). v1.2.2, 5 Dec 2026, release ships SSX3NX.nro; 30 FPS races / 60 FPS menus at stock clocks; own PAL Xbox copy required."
+    },
+    {
       "name": "status-monitor-overlay",
       "title": "Status-Monitor-Overlay",
       "repo": "ppkantorski/Status-Monitor-Overlay",
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "stevenrpg_nx",
+      "title": "Steven Universe: Attack the Light",
+      "repo": "iqbalriz/stevenrpg_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2015). v0.1.0, 30 Oct 2026, Early; own Android game required."
     },
     {
       "name": "stevensnd-gtalcs_nx",
@@ -3805,6 +5916,14 @@
       "category": "port"
     },
     {
+      "name": "stonestory_nx",
+      "title": "Stone Story RPG",
+      "repo": "xflipperkast/stonestory_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2019). v1.0.0, 17 Oct 2026; own Android game required."
+    },
+    {
       "name": "street-nx",
       "title": "street nx",
       "repo": "xsaja/street-nx",
@@ -3817,6 +5936,14 @@
       "repo": "xsaja/street2-nx",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "streetv2-nx",
+      "title": "NBA Street Vol. 2",
+      "repo": "sBananz/STREETV2-NX",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (xboxrecomp) (Xbox, 2003). v1.2.5, 1 Dec 2026, builder builds NBASV2NX.nro from your own PAL Xbox ISO; matches at full 50 FPS, widescreen, saves/music/commentary work per its README; v1.1.1 fixes ..."
     },
     {
       "name": "strikers",
@@ -3842,11 +5969,20 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "stupid-zombies-nx",
+      "title": "Stupid Zombies",
+      "repo": "Terremotixx/Stupid-Zombies-NX",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (Android). v1.0.2, 11 Nov 2026"
+    },
+    {
       "name": "sunset-port",
-      "title": "sunset port",
+      "title": "Sunset Riders",
       "repo": "cheviman/sunset-port",
-      "section": "",
-      "version_hint": ""
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Native port (decompilation) (Arcade, 1991). v1.0.4, 12 Dec 2026, Playable; release ships ssriders-switch.zip with Arcade and Most Wanted Edition NROs; checked frame by frame against MAME per its README; own MAME ssriders ROM set required."
     },
     {
       "name": "super-mario-bros--remastered-switch",
@@ -3854,7 +5990,8 @@
       "repo": "delsonazevedo/Super-Mario-Bros.-Remastered-Switch",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Native port (PC (fan game), 2025). v1.0.0, 28 Jul 2026; free fan game; additional port: toniisound (smbr-nx) v1.1.1."
     },
     {
       "name": "super-mario-world-remastered-plus-switch",
@@ -3871,11 +6008,28 @@
       "version_hint": ""
     },
     {
+      "name": "super3dx-plus-nx",
+      "title": "Wangan Midnight Maximum Tune 3DX+",
+      "repo": "dev1ce369/super3dx-plus-nx",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Static recompilation (Arcade, 2009). v1.0.0-switch, 22 Nov 2026, release ships super3dx+nx.nro; tested on Switch hardware with the Export (English) version; second port: Holymagi (Super3DXPlus-NX) v1.0.1, 21 Nov 2026"
+    },
+    {
+      "name": "superhexagon-nx",
+      "title": "Super Hexagon",
+      "repo": "r4lix/superhexagon-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2012). v1.0.0, 29 Oct 2026; own copy of the game required."
+    },
+    {
       "name": "supermariowar-nx",
-      "title": "supermariowar nx",
+      "title": "Super Mario War",
       "repo": "brendongl/supermariowar-nx",
-      "section": "",
-      "version_hint": ""
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (PC, 2006). 2.0.0-nx5, 13 Jan 2026; additional port: p-sam (supermariowar-nx) v2.0.0-nx2, 10 Feb 2019, earlier Switch port, [additional port](https://github.com/p-sam/supermariowar-nx); additional port: re..."
     },
     {
       "name": "supermk-nx",
@@ -3891,6 +6045,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "emu"
+    },
+    {
+      "name": "superstardustdeltanx",
+      "title": "Super Stardust Delta",
+      "repo": "DevCrashDay/SuperStardustDeltaNX",
+      "section": "Vita",
+      "version_hint": "",
+      "description": "Static recompilation (Nativ) (PS Vita, 2012). v1, 20 Nov 2026, source-build release: builder recompiles your own copy (PCSA00006, US v1.00) into SuperStardustDelta.nro + forwarder NSP"
     },
     {
       "name": "swi-nx",
@@ -3920,6 +6082,14 @@
       "repo": "TomasUribe/switch-frame-tap",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "switch-funkin",
+      "title": "Friday Night Funkin', Switch Funkin'",
+      "repo": "Slushi-Github/Switch-Funkin",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (Psych Engine 1.0.4, lime-switch/libnx) (PC (open-source), 2020). v2.0.0, 30 Nov 2026, ships SwitchFunkin.nro; also on the HB App Store (backlog find via the rotating deep sweep, added 7 Dec 2026)."
     },
     {
       "name": "switch-l4t-kernel-4-9",
@@ -4018,7 +6188,16 @@
       "repo": "dannyboyjaros/switchclassof09",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Runtime port (PC, 2021). v1.0.0, 8 Nov 2026, own game files required."
+    },
+    {
+      "name": "switchclassof09thereup",
+      "title": "Class of '09: The Re-Up",
+      "repo": "dannyboyjaros/switchclassof09thereup",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (Ren'Py runtime) (PC, 2023). v1.0.1, 10 Nov 2026; own copy of the game required."
     },
     {
       "name": "switchdeck",
@@ -4142,12 +6321,44 @@
       "description": "Android ARMv7 game adapted to Switch, with controller input, touch, local saves and an offline costume shop."
     },
     {
+      "name": "tcrsv2x360-port-switch",
+      "title": "Tom Clancy's Rainbow Six: Vegas 2",
+      "repo": "ipungsx/TCRSV2x360-Port-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Switch port (Xbox 360) (Xbox 360, 2008). v0.1.16, 10 Dec 2026, Early, ships a Switch zip; own game required."
+    },
+    {
+      "name": "tcrsvx360-port-switch",
+      "title": "Tom Clancy's Rainbow Six: Vegas",
+      "repo": "ipungsx/TCRSVx360-Port-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Switch port (Xbox 360) (Xbox 360, 2006). 0.1.3, 10 Dec 2026, Early, ships a Switch zip; own game required."
+    },
+    {
       "name": "tdkr_nx",
       "title": "tdkr_nx",
       "repo": "lemasterxar5/tdkr_nx",
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "teenyfigure_nx",
+      "title": "Teen Titans GO Figure!",
+      "repo": "iqbalriz/teenyfigure_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2018). v0.1.0, 31 Oct 2026, Early; own Android game required."
+    },
+    {
+      "name": "teenytitans_nx",
+      "title": "Teeny Titans",
+      "repo": "iqbalriz/teenytitans_nx",
+      "section": "Android",
+      "version_hint": "",
+      "description": "Android loader (Android, 2016). v0.1.0, 31 Oct 2026, Early; own Android game required."
     },
     {
       "name": "tegraburn-nx",
@@ -4170,7 +6381,16 @@
       "repo": "xsaja/tekken6-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue, reNut/deko3d) (Xbox 360, 2009). v1.0.1, 28 Nov 2026, release ships tekken6-nx.nro; web installer builds the package from your own European Xbox 360 disc"
+    },
+    {
+      "name": "tetris-dx-switch-recomp",
+      "title": "Tetris DX",
+      "repo": "samuelcaldas/tetris-dx-switch-recomp",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (Game Boy Color, 1998). v0.1.0, 6 Dec 2026, prerelease, release ships tetrisdx.nro; not emulation per its README; own ROM required"
     },
     {
       "name": "tf2_nx",
@@ -4194,6 +6414,22 @@
       "version_hint": ""
     },
     {
+      "name": "th17-switch",
+      "title": "Touhou 17: Wily Beast and Weakest Creature",
+      "repo": "saekaze/th17-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (th17-switch) (PC, 2019). v1.00b-r1, 24 Nov 2026, release ships touhou17.nro; full game (6 stages + Extra, endings, replays); own game files required"
+    },
+    {
+      "name": "th20-switch",
+      "title": "Touhou 20: Fossilized Wonders",
+      "repo": "saekaze/th20-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2025). v1.00a-r1, 25 Nov 2026, release ships touhou20.nro; no game files included"
+    },
+    {
       "name": "the-legend-of-zelda-link-s-awakening-dx-hd-alek-s-ultimate-nx-edition",
       "title": "Link's Awakening DX HD - Alek's Ultimate NX Edition (Alek)",
       "repo": "Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
@@ -4215,7 +6451,8 @@
       "repo": "Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
       "section": "Manual",
       "version_hint": "",
-      "category": "tool"
+      "category": "tool",
+      "description": "Port / Recomp (Switch Port)."
     },
     {
       "name": "the-oracles-project-nx",
@@ -4247,7 +6484,8 @@
       "repo": "ChanseyIsTheBest/the_executive_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2015). v1.0.0, 3 Sep 2026, own Android game files required."
     },
     {
       "name": "themezer-nx",
@@ -4263,7 +6501,8 @@
       "repo": "ChanseyIsTheBest/theroom4_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2017). v1.0.0, 7 Aug 2026; own Android game required."
     },
     {
       "name": "theroomthree_nx",
@@ -4271,7 +6510,8 @@
       "repo": "ChanseyIsTheBest/theroomthree_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2015). v1.0.0, 6 Aug 2026; own Android game required."
     },
     {
       "name": "threehouses_touchscreen",
@@ -4280,6 +6520,22 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "thug2-nx",
+      "title": "Tony Hawk's Underground 2",
+      "repo": "ip-xc/thug2-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (x86-to-C++, deko3d), ip-xc (thug2-nx) (Xbox, 2004). SwitchPorts / GitHub"
+    },
+    {
+      "name": "thwww-switch",
+      "title": "Touhou: Wonderful Waking World",
+      "repo": "saekaze/thWWW-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC (fan game)). v1.00d-r1, 28 Oct 2026; free fan game"
     },
     {
       "name": "tico",
@@ -4406,7 +6662,8 @@
       "repo": "Vasin228/timeshift-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2007). First GitHub release p310-notel, 7 Dec 2026, ships TimeShift-NX_p310-notel_GitHub_Release.zip; playable on hardware at ~10–15 FPS per its README"
     },
     {
       "name": "titansouls-nx",
@@ -4414,7 +6671,16 @@
       "repo": "siiiimooooon/TitanSouls-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (so-loader, android32 runtime) (Android, 2015). v1.0.1, 21 Nov 2026, release ships titansouls_nx.nro; tested on a Switch Lite per its README/release notes (60 FPS at stock clocks, 720p handheld); own An..."
+    },
+    {
+      "name": "tkdr-nx",
+      "title": "Tekken: Dark Resurrection",
+      "repo": "Erikssen04/tkdr-nx",
+      "section": "PSP",
+      "version_hint": "",
+      "description": "Static recompilation (PSP, 2006). v1.0.0, 6 Dec 2026, source-build only (release carries no binary assets); Docker builder produces tkdr-nx.nro from your own ULUS-10139 USA v1.00 ISO; locked 60 FPS on stock clocks at ..."
     },
     {
       "name": "tmc",
@@ -4424,11 +6690,35 @@
       "version_hint": "v0.25"
     },
     {
+      "name": "tmnt-nx",
+      "title": "Teenage Mutant Ninja Turtles (2003)",
+      "repo": "LoLrD/tmnt-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Static recompilation (deko3d) (Xbox, 2003). Source-build, 30 Nov 2026, starts, plays, saves and loads at 60 FPS at stock clocks, tested on a Switch OLED; you build the app from your own disc dump; no prebuilt release ..."
+    },
+    {
       "name": "tmnt-port",
       "title": "tmnt port",
       "repo": "cheviman/tmnt-port",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "tmnt-turtles-in-time-reshelled-recompiled",
+      "title": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
+      "repo": "rashevskyv/tmnt-turtles-in-time-reshelled-recompiled",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360 (XBLA), 2009). switch-v0.1.1 (build 0.113), 19 Nov 2026, release ships TurtlesInTimeReshelled-switch-0.113.nro; early build, barely tested per its release notes: full g..."
+    },
+    {
+      "name": "toheart-nx",
+      "title": "To Heart",
+      "repo": "760194962/toheart-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Engine reimplementation (LVNS3, SDL2) (PC, 1997). v0.2 nightly, 7 Dec 2026, nightly pre-release ships toheart-nx.nro; plays the scenario (backgrounds, event CGs, sprites, script interpreter, choices, CD music/SFX); sa..."
     },
     {
       "name": "torchlight-nx",
@@ -4460,7 +6750,40 @@
       "repo": "ChanseyIsTheBest/totalpartykill_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Android loader (Android, 2019). v1.0.0, 18 Sep 2026; own Android game required"
+    },
+    {
+      "name": "townsmen_nx",
+      "title": "Townsmen",
+      "repo": "Ibnuard/townsmen_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (Android, 2016). v0.1.0, 16 Aug 2026, Early; own Android game required"
+    },
+    {
+      "name": "transformers-war-for-cybertron-nx",
+      "title": "Transformers: War for Cybertron",
+      "repo": "Aspirata/transformers-war-for-cybertron-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2010). build-60, 20 Nov 2026, source-build only (no prebuilt NRO); playable per its README, ~28.5 FPS average on an overclocked Switch in the author’s build-55 session; missin..."
+    },
+    {
+      "name": "transformers2rotf-nx",
+      "title": "Transformers: Revenge of the Fallen",
+      "repo": "mzy1996/Transformers2ROTF-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2009). v9.0-VIVO, Nov 2026, WIP"
+    },
+    {
+      "name": "transformers3dotm-nx",
+      "title": "Transformers: Dark of the Moon",
+      "repo": "mzy1996/Transformers3DOTM-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2011). fix42 stage, Nov 2026, WIP"
     },
     {
       "name": "triaevum-switch",
@@ -4470,11 +6793,27 @@
       "version_hint": ""
     },
     {
+      "name": "tsto-nx",
+      "title": "The Simpsons: Tapped Out",
+      "repo": "neverlless/tsto-nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android arm64 engine loader (Android). v0.1.0, 21 Nov 2026, release ships tsto-nx.nro; tested on a Switch OLED: boot, town, touch/controller, sound and saving work at 50–60 FPS handheld; fully offline, video cutscenes..."
+    },
+    {
       "name": "tte_nx",
       "title": "Ticket to Earth",
       "repo": "ChanseyIsTheBest/tte_nx",
       "section": "Android",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "ttt2-nx",
+      "title": "Tekken Tag Tournament 2",
+      "repo": "Erikssen04/ttt2-nx",
+      "section": "Wii",
+      "version_hint": "",
+      "description": "Static recompilation (Wii U, 2012). WIP, source-build only; the 1.0.0 tag (11 Dec 2026) carries no release assets, so no downloadable Switch build is proven"
     },
     {
       "name": "ttydrecomp",
@@ -4484,12 +6823,21 @@
       "version_hint": ""
     },
     {
+      "name": "turres-duae-nx",
+      "title": "The Lord of the Rings: The Two Towers",
+      "repo": "NiceneNerd/Turres-Duae-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "description": "Static recompilation (GameCube, 2002). v0.1.0, 29 Nov 2026, release ships a Switch ZIP (tt.nro); runs on real hardware through the opening movie, main menu and level select per its README; own GameCube disc image required."
+    },
+    {
       "name": "tw2de_nx",
       "title": "tw2de_nx",
       "repo": "recomp-nx/tw2de_nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Static recompilation (ReXGlue) (Xbox 360, 2011). v0.2.0, 20 Nov 2026 (recomp-nx release); v1ab1 build 0.1.32 source-only"
     },
     {
       "name": "tweebbonx",
@@ -4533,11 +6881,28 @@
       "category": "port"
     },
     {
+      "name": "umvc3-switch",
+      "title": "Ultimate Marvel vs. Capcom 3",
+      "repo": "banid0y/umvc3-switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Port (PC (Steam), 2017 (orig. PS3/Xbox 360, 2011)). Version 1.0 (test release), Nov 2026, repo ships umvc3.nro and umvc3-ce.nro (Community Edition 1.2.3b); installer builds the package from your own Steam install; pho..."
+    },
+    {
+      "name": "undertale-yellow-nx",
+      "title": "Undertale Yellow",
+      "repo": "NalienDev/Undertale-Yellow-NX",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC (fan game), 2023). v1.0, 30 Aug 2026; free fan game"
+    },
+    {
       "name": "undisputed3-nx",
-      "title": "Undisputed3 NX",
+      "title": "UFC Undisputed 3",
       "repo": "Biancato-Diego/Undisputed3-NX",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360, 2012). v0.150.0 (prerelease), 7 Dec 2026, release ships ufc3-runtime.nro (update for existing installs; no complete first-time bundle yet); fighter selection and rende..."
     },
     {
       "name": "unleashedrecomp-nx2",
@@ -4545,6 +6910,14 @@
       "repo": "Lightmaxifrvr/UnleashedRecomp-NX2",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "unreal_nx",
+      "title": "Unreal / Unreal Gold",
+      "repo": "fgsfdsfgs/unreal_nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "UnrealNX loader, fgsfdsfgs (PC, 1998). r2, 26 Dec 2022"
     },
     {
       "name": "uprisingnx",
@@ -4555,10 +6928,11 @@
     },
     {
       "name": "uprisingrecompiled",
-      "title": "UprisingRecompiled",
+      "title": "Kid Icarus: Uprising",
       "repo": "Angle-Brackets/UprisingRecompiled",
-      "section": "",
-      "version_hint": ""
+      "section": "DS",
+      "version_hint": "",
+      "description": "AOT recompilation (self-bootstrapping) (Nintendo 3DS, 2012). v0.4.1, 12 Dec 2026, early; release ships UprisingNX-v0.4.0-switch.zip + uprising_nx.nro; the NRO compiles your own decrypted US 3DS ROM (CTR-P-AKDE) on the console; repo renamed from UprisingNX."
     },
     {
       "name": "usf4-nx",
@@ -4569,11 +6943,27 @@
       "category": "port"
     },
     {
+      "name": "usm_switch",
+      "title": "Ultimate Spider-Man",
+      "repo": "the-deshpande/usm_switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (PC, 2005). v1.1.0, 15 Nov 2026"
+    },
+    {
       "name": "vanilla-conquer",
       "title": "Command & Conquer / Red Alert",
       "repo": "capsterx-switch/Vanilla-Conquer",
       "section": "PC",
       "version_hint": "0.6"
+    },
+    {
+      "name": "vb-wario-land-switch",
+      "title": "Wario Land (Virtual Boy)",
+      "repo": "IgnacioLeivaP/VB-Wario-land-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Dedicated player port (Virtual Boy, 1995). v1.0, 14 Jul 2026; own Virtual Boy game required"
     },
     {
       "name": "vcmi_nx",
@@ -4590,11 +6980,36 @@
       "version_hint": ""
     },
     {
+      "name": "vcsnx",
+      "title": "Grand Theft Auto: Vice City Stories",
+      "repo": "fsalamancar/VCSNX",
+      "section": "PSP",
+      "version_hint": "",
+      "description": "Static recompilation (PSP, 2006). v0.4.0, 18 Oct 2026; plus PS2 version port by unlimited6204 (vcs_nx) v0.1.0, 9 Dec 2026."
+    },
+    {
       "name": "vectornx",
-      "title": "VectorNX",
+      "title": "Vector",
       "repo": "harrysof/VectorNX",
-      "section": "",
-      "version_hint": ""
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (Android). v0.7.0, 7 Dec 2026, Early; release ships vector_nx.nro; own APK required"
+    },
+    {
+      "name": "vestavia-hills-classic-switch",
+      "title": "Vestavia Hills Classic",
+      "repo": "MD-Wade/Vestavia-Hills-Classic-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Homebrew port (NSP) (PC (homebrew)). v0.9.5, 3 Apr 2022, Early, ships an installable NSP"
+    },
+    {
+      "name": "vf4-nx",
+      "title": "Virtua Fighter 4: Final Tuned",
+      "repo": "toniisound/vf4-nx",
+      "section": "Arcade",
+      "version_hint": "",
+      "description": "Recompilation port (deko3d) (Arcade (Sega Naomi 2), 2004). WIP, source-build only, 10 Dec 2026, no releases; you build the NRO from your own MAME vf4tuned set; author labels it work in progress"
     },
     {
       "name": "vita3k-nx",
@@ -4612,11 +7027,51 @@
       "version_hint": "1.0.1"
     },
     {
+      "name": "vovochka",
+      "title": "Velikolepny Vovochka",
+      "repo": "worthis/Vovochka",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Reimplementation (PC, 2002). v1.0.1.0, 16 Sep 2026; own game files required"
+    },
+    {
       "name": "vpl_nx",
       "title": "Valkyrie Profile Lenneth",
       "repo": "delsonazevedo/vpl_nx",
       "section": "Android",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "warcraft3-switch",
+      "title": "Warcraft III",
+      "repo": "zqzhuhai-commits/Warcraft3-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native port (PC, 2002). v0.1.8, 19 Oct 2026, Early; own PC game required"
+    },
+    {
+      "name": "warioland4-nx",
+      "title": "Wario Land 4",
+      "repo": "Niecks90/warioland4-nx",
+      "section": "GBA",
+      "version_hint": "",
+      "description": "Static recompilation (GBA, 2001). v0.1.1, 27 Nov 2026, 60 FPS at 720p; release ships warioland4-nx.nro; own game files required"
+    },
+    {
+      "name": "warthog-switch",
+      "title": "Warthog (Halo: Combat Evolved decomp)",
+      "repo": "ChupathingyCE/warthog-switch",
+      "section": "Xbox",
+      "version_hint": "",
+      "description": "Decompilation (Xbox, 2001). build-6, 30 Oct 2026; additional port: Jmesmykil (NxHalo) v0.2.9.9-switch-unified37-deko-preview, 26 Oct 2026, experimental preview NSP, tested on a real Switch 1, [additional port](https:/..."
+    },
+    {
+      "name": "white-album-1998-decomp",
+      "title": "WHITE ALBUM",
+      "repo": "760194962/WHITE-ALBUM-1998-decomp",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Decompilation port (PC, 1998). WIP, source only with a Switch build target, no releases"
     },
     {
       "name": "wiicompiled-switch2",
@@ -4647,6 +7102,22 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "wolf4sdl-nx-modern",
+      "title": "Wolf4SDL-NX-Modern",
+      "repo": "Thorhax/Wolf4SDL-NX-Modern",
+      "section": "Port",
+      "version_hint": "",
+      "description": "Port / Recomp (Switch Port)."
+    },
+    {
+      "name": "wolfensteinx360-port-switch",
+      "title": "Wolfenstein",
+      "repo": "ipungsx/wolfensteinX360-Port-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Switch port (Xbox 360) (Xbox 360, 2009). v0.2.8, 7 Dec 2026, Early, ships wolfenstein.nro; own game required"
+    },
+    {
       "name": "woodyre",
       "title": "Woody Woodpecker: Escape from Buzz Buzzard Park",
       "repo": "jjmhalew/WoodyRE",
@@ -4655,11 +7126,59 @@
       "description": "Engine reimplementation using the original PC CD’s data, with texture replacement and controller support."
     },
     {
+      "name": "wotw-nx",
+      "title": "Tom and Jerry: War of the Whiskers",
+      "repo": "JohnJames29/WOTW-NX",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Native port (PlayStation 2, 2002). v0.94.1, 2 Nov 2026, Early; own copy of the game required."
+    },
+    {
+      "name": "wowee-switch",
+      "title": "World of Warcraft: Wrath of the Lich King (WoWee client)",
+      "repo": "joshshiman/wowee-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native client port (libnx, NVK Vulkan) (PC, 2008 (3.3.5a client)). WIP, source-build only, Oct 2026, builds wowee.nro from your own 3.3.5a data; local realm or non-Warden private servers only; no prebuilt release"
+    },
+    {
+      "name": "wwe2k14-nx",
+      "title": "WWE 2K14",
+      "repo": "FOTLabs/wwe2k14-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d) (Xbox 360, 2013). v1.0.1, 2 Dec 2026, release ships WWE2K14-NX-1.0.1.zip; browser installer builds the package from your own Xbox 360 disc"
+    },
+    {
       "name": "xash3d-fwgs",
       "title": "Half Life",
       "repo": "FWGS/xash3d-fwgs",
       "section": "PC",
       "version_hint": "4109"
+    },
+    {
+      "name": "xash3d-switch",
+      "title": "Half-Life",
+      "repo": "legofan623/xash3d-switch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Xash3D, xash3d-switch Datamats (15 Sep 2019), clamintus update (26 Jan 2022), xash3d-fwgs continuous (fgsfdsfgs/FWGS, Jan 2026) (PC, 1998). 2019–2026; GBAtemp thread notes HL/BS/OpFor libraries merged upstream, automa..."
+    },
+    {
+      "name": "xi-on-3dswitch",
+      "title": "Final Fantasy XI",
+      "repo": "hasanzainul10/xi-on-3dswitch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Native client (fork of xi-on-anything) (PC, 2002). WIP, build-it-yourself with the PC builder; Switch prereleases so far carry only the settings app (switch-v0.2, 30 Nov 2026); plays on private LandSandBoat servers wi..."
+    },
+    {
+      "name": "xmow-nx",
+      "title": "X-Men Origins: Wolverine - Uncaged Edition",
+      "repo": "ramonDias07/XMOW-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, deko3d, gears2-nx app layer) (Xbox 360, 2009). v1.0, 1 Dec 2026, full release; released, ready NRO + installer; tested on a physical Switch, ~25–30% more FPS in heavy GPU scenes; own Xbo..."
     },
     {
       "name": "yamanx",
@@ -4706,6 +7225,14 @@
       "category": "tool"
     },
     {
+      "name": "yttd-nx",
+      "title": "Your Turn to Die",
+      "repo": "sukalibur9/yttd-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Loader / wrapper (nx.js) (PC (RPG Maker MV)). v1.0.6, 22 Nov 2026"
+    },
+    {
       "name": "zelda-la-dx-hd-updated",
       "title": "The Legend of Zelda: Link's Awakening DX HD",
       "repo": "delsonazevedo/Zelda-LA-DX-HD-Updated",
@@ -4733,7 +7260,24 @@
       "repo": "worthis/ZeldaOLB-new-engine",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "description": "Engine port (Solarus) (PC (fan game), 2006). v1.1.1, 25 Aug 2026; free fan game"
+    },
+    {
+      "name": "zeldaroth-new-engine",
+      "title": "Zelda: Return of the Hylian",
+      "repo": "worthis/ZeldaROTH-new-engine",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Engine port (Solarus) (PC (fan game), 2005). v1.1.4, 25 Aug 2026; free fan game"
+    },
+    {
+      "name": "zenonia_nx",
+      "title": "Zenonia",
+      "repo": "DI4VOLO-dev/Zenonia_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android loader (Android, 2009). zenonia1-v1.0.3, 17 Oct 2026; own Android game required"
     },
     {
       "name": "zerodroid",
@@ -4744,11 +7288,43 @@
       "category": "port"
     },
     {
+      "name": "zerorangerswitch",
+      "title": "ZeroRanger",
+      "repo": "D-Official/ZeroRangerSwitch",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Source port (PC, 2018). FIX-9, 31 May 2024, own ZeroRanger data.win (Steam/itch) required to build the NSP"
+    },
+    {
       "name": "zg-switch",
       "title": "zg switch",
       "repo": "MegaTail/zg-switch",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "zombieinfection_nx",
+      "title": "Zombie Infection",
+      "repo": "mzy1996/zombieInfection_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "iOS runtime port (iOS/iPad, 2010 (Gameloft)). Source-build only, Dec 2026, buildable Switch source producing an .nro; repo docs record a real-hardware boot (runtime starts, guest entry point reached), decoder bugs fix..."
+    },
+    {
+      "name": "zombievilleusa2_nx",
+      "title": "Zombieville USA 2",
+      "repo": "simplePsyduck/ZombievilleUSA2_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (32-bit, android32 runtime) (Android). v1.0, 21 Nov 2026, release ships zombievilleusa2_nx.nro; own APK (v1.6.1) required. Note: the repo README still carries a stale \"not yet built or run\" status line..."
+    },
+    {
+      "name": "zombievilleusa_nx",
+      "title": "Zombieville USA",
+      "repo": "simplePsyduck/ZombievilleUSA_nx",
+      "section": "Mobile",
+      "version_hint": "",
+      "description": "Android wrapper (Android, 2009). v1.0, 1 Dec 2026, Playable, ships zombievilleusa_nx.nro. First game; Zombieville USA 2 was already listed"
     },
     {
       "name": "zombotron_nx",
@@ -4771,6 +7347,14 @@
       "repo": "ChanseyIsTheBest/zuma-nx",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "zumasrevenge-nx",
+      "title": "Zuma's Revenge",
+      "repo": "ChanseyIsTheBest/zumasrevenge-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Static recompilation (PC (PopCap), 2009). v1.0.2, 25 Nov 2026, release ships the Switch build; own game files required (backlog card correction 25 Nov 2026: previously carried in prose only)"
     }
   ]
 }
