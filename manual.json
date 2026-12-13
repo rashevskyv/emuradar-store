@@ -2415,5 +2415,11 @@
   },
   {
     "repo": "JohnUzoka/TriAevum-Switch"
+  },
+  {
+    "repo": "lemasterxar5/blacklight_reswitch",
+    "title": "blacklight_reswitch",
+    "section": "Digest",
+    "category": "port"
   }
 ]
