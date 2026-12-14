@@ -2451,5 +2451,8 @@
     "title": "ezRemote Client",
     "section": "Digest",
     "category": "tool"
+  },
+  {
+    "repo": "Thorhax/ChaotixRecompiled"
   }
 ]
