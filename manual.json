@@ -2439,5 +2439,17 @@
   },
   {
     "repo": "BanhMi93P/wod-nx"
+  },
+  {
+    "repo": "Mayo0x0/NXSimpleDownloader",
+    "title": "NX Simple Downloader",
+    "section": "Digest",
+    "category": "port"
+  },
+  {
+    "repo": "cy33hc/switch-ezremote-client",
+    "title": "ezRemote Client",
+    "section": "Digest",
+    "category": "tool"
   }
 ]
