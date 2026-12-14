@@ -50,8 +50,8 @@
   "reason": "no published release"
  },
  {
-  "name": "blume",
-  "repo": "VibePorter/Blume",
+  "name": "bloodomen2nx",
+  "repo": "felipesuarez-dev/BloodOmen2NX",
   "reason": "no published release"
  },
  {
@@ -67,11 +67,6 @@
  {
   "name": "brutal-recomp",
   "repo": "dtnprt/brutal-recomp",
-  "reason": "no published release"
- },
- {
-  "name": "bully-nx",
-  "repo": "givethesourceplox/bully-NX",
   "reason": "no published release"
  },
  {
@@ -93,6 +88,11 @@
   "name": "castlevania-revamped-open-source-edition-switch",
   "repo": "delsonazevedo/Castlevania-ReVamped-Open-Source-Edition-Switch",
   "reason": "no published release"
+ },
+ {
+  "name": "cave-story-engine-2",
+  "repo": "heyjoeway/Cave-Story-Engine-2",
+  "reason": "error: HTTPError: HTTP Error 451: Unknown"
  },
  {
   "name": "celosia-nx",
@@ -120,9 +120,24 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "commander-genius",
+  "repo": "EliasOenal/Commander-Genius",
+  "reason": "no published release"
+ },
+ {
+  "name": "condemned-winenx",
+  "repo": "fungalspores/condemned-winenx",
+  "reason": "no published release"
+ },
+ {
   "name": "crimson-skies-hrr-nx",
   "repo": "falk/crimson-skies-hrr-nx",
   "reason": "no published release"
+ },
+ {
+  "name": "crosscraft",
+  "repo": "CrossCraft/CrossCraft",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "cruisn-blast-recomp",
@@ -142,6 +157,26 @@
  {
   "name": "dantes-inferno-nx",
   "repo": "VasilkovND/dantes-inferno-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "ddlc-love",
+  "repo": "LukeZGD/DDLC-LOVE",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "di-nx",
+  "repo": "ramonDias07/DI-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "doa2u-nx",
+  "repo": "toniisound/doa2u-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "doa3-nx",
+  "repo": "toniisound/doa3-nx",
   "reason": "no published release"
  },
  {
@@ -173,6 +208,11 @@
   "name": "eos-pro",
   "repo": "NaGaa95/EOS-Pro",
   "reason": "no published release"
+ },
+ {
+  "name": "euphoria-switch",
+  "repo": "syhily/euphoria-switch",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "fastcars-recomp-nx2",
@@ -210,11 +250,6 @@
   "reason": "no published release"
  },
  {
-  "name": "ftl_switch",
-  "repo": "eortas/FTL_switch",
-  "reason": "no published release"
- },
- {
   "name": "fusecheck",
   "repo": "sthetix/FuseCheck",
   "reason": "no .nro inside the archive assets"
@@ -228,6 +263,11 @@
   "name": "fuzionfrenzy-nx",
   "repo": "brendongl/fuzionfrenzy-nx",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "fzerogx-nx",
+  "repo": "Thaolia/FZeroGX-nx",
+  "reason": "no published release"
  },
  {
   "name": "fzerox",
@@ -245,11 +285,6 @@
   "reason": "no published release"
  },
  {
-  "name": "gh3-nx",
-  "repo": "guillermedev75/gh3-nx",
-  "reason": "no published release"
- },
- {
   "name": "ghostship",
   "repo": "HarbourMasters/Ghostship",
   "reason": "no .nro inside the archive assets"
@@ -257,11 +292,6 @@
  {
   "name": "gmod-nx",
   "repo": "qq541885/gmod-nx",
-  "reason": "no published release"
- },
- {
-  "name": "grand-theft-auto-iv-episodes-from-liberty-city-native-port-nintendo-switch",
-  "repo": "kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch",
   "reason": "no published release"
  },
  {
@@ -278,6 +308,11 @@
   "name": "gvasviewer",
   "repo": "turtle-insect/GvasViewer",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "h2nx",
+  "repo": "milkydino/h2nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "haloreach-nx",
@@ -310,14 +345,9 @@
   "reason": "only .rar/.zst archives: not supported"
  },
  {
-  "name": "hobbit-nx",
-  "repo": "LaLemniscata/hobbit-nx",
-  "reason": "no published release"
- },
- {
-  "name": "hogs-of-war-switch",
-  "repo": "rashevskyv/hogs-of-war-switch",
-  "reason": "no published release"
+  "name": "helltaker-switch",
+  "repo": "D3fau4/Helltaker-switch",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "hooklink",
@@ -360,9 +390,19 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "jc2nx",
+  "repo": "Vasin228/jc2nx",
+  "reason": "no published release"
+ },
+ {
   "name": "kaidrop",
   "repo": "mizuiroame/kaidrop",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "kart-public",
+  "repo": "heyjoeway/Kart-Public",
+  "reason": "no published release"
  },
  {
   "name": "kart-recomp",
@@ -387,11 +427,6 @@
  {
   "name": "kirby-forgotten-land-recompiled",
   "repo": "scarxity/kirby-forgotten-land-recompiled",
-  "reason": "no .nro inside the archive assets"
- },
- {
-  "name": "kyujo",
-  "repo": "clearmoon247/Kyujo",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -430,6 +465,16 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "lego-batman-2-nx",
+  "repo": "derzhivkurse/lego-batman-2-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "lego-pirates-of-the-caribbean-nx",
+  "repo": "derzhivkurse/lego-pirates-of-the-caribbean-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "libultraship-switch",
   "repo": "PalindromicBreadLoaf/libultraship-switch",
   "reason": "no published release"
@@ -438,6 +483,11 @@
   "name": "lineageos-oc-nx_tab",
   "repo": "NaGaa95/LineageOS-OC-nx_tab",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "lp2-nx",
+  "repo": "ramonDias07/LP2-nx",
+  "reason": "no published release"
  },
  {
   "name": "lsfg-nx",
@@ -480,6 +530,11 @@
   "reason": "no published release"
  },
  {
+  "name": "majistic-nx",
+  "repo": "kelvynzucco/majistic-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "mass-attack-nx",
   "repo": "xflipperkast/mass-attack-nx",
   "reason": "no published release"
@@ -492,6 +547,16 @@
  {
   "name": "mgsv-recomp",
   "repo": "davidwstt/mgsv-recomp",
+  "reason": "no published release"
+ },
+ {
+  "name": "mh4-genesis-switch",
+  "repo": "ZeroUnoDLC/MH4-GENESIS-SWITCH",
+  "reason": "no published release"
+ },
+ {
+  "name": "mightymike",
+  "repo": "carstene1ns/MightyMike",
   "reason": "no published release"
  },
  {
@@ -517,6 +582,11 @@
  {
   "name": "mpo_nx",
   "repo": "bshurikan/mpo_nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "mspacmanmazemadnessrecomp",
+  "repo": "adumah/MsPacManMazeMadnessRecomp",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -550,6 +620,11 @@
   "reason": "no published release"
  },
  {
+  "name": "neverball",
+  "repo": "carstene1ns/neverball",
+  "reason": "no published release"
+ },
+ {
   "name": "nextbeans",
   "repo": "PalindromicBreadLoaf/NeXtBeans",
   "reason": "no published release"
@@ -577,6 +652,11 @@
  {
   "name": "ns2jb-modloader",
   "repo": "SebaaMG/ns2jb-modloader",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "nsmbw-switch",
+  "repo": "schuler-ph/nsmbw-switch",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -635,6 +715,16 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "opentrickynx",
+  "repo": "DevCrashDay/OpenTrickyNX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "outrunners-port",
+  "repo": "cheviman/outrunners-port",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "p5r-android",
   "repo": "Brandon04Gonzalez/p5r-android",
   "reason": "no .nro or .zip asset"
@@ -648,6 +738,11 @@
   "name": "pepperland-nx",
   "repo": "SantiBros/Pepperland-NX",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "perfect_dark_port",
+  "repo": "fgsfdsfgs/perfect_dark_port",
+  "reason": "no published release"
  },
  {
   "name": "persona-psp-switch-port",
@@ -690,24 +785,14 @@
   "reason": "no published release"
  },
  {
-  "name": "project-dam-nx",
-  "repo": "christphe/project-dam-nx",
-  "reason": "no published release"
+  "name": "project8recomp_nx",
+  "repo": "SubterraneanHomesickAyan/project8recomp_nx",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "projectcane",
   "repo": "NaGaa95/ProjectCane",
   "reason": "no published release"
- },
- {
-  "name": "ps2-iso-switch-port",
-  "repo": "Memphyz/ps2-iso-switch-port",
-  "reason": "no published release"
- },
- {
-  "name": "psychosw",
-  "repo": "i3sey/PsychoSW",
-  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "raging-blast-2-switch",
@@ -723,11 +808,6 @@
   "name": "rekhcom",
   "repo": "MatyMeatBoy/ReKHCoM",
   "reason": "no .nro inside the archive assets"
- },
- {
-  "name": "rensanity",
-  "repo": "dampestwriter/reNsanity",
-  "reason": "no published release"
  },
  {
   "name": "renut_nx_ultimate_base",
@@ -775,13 +855,18 @@
   "reason": "no published release"
  },
  {
-  "name": "sc2-nx",
-  "repo": "toniisound/sc2-nx",
-  "reason": "no published release"
- },
- {
   "name": "scbl-nx",
   "repo": "itouchdennis/scbl-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "scct-nx",
+  "repo": "itouchdennis/scct-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "scda-nx",
+  "repo": "itouchdennis/scda-nx",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -790,9 +875,19 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "sdlpop",
+  "repo": "usineur/SDLPoP",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "seedsow-fs-kaihen",
   "repo": "Malev0/seedsow-fs-kaihen",
   "reason": "no published release"
+ },
+ {
+  "name": "serious-engine",
+  "repo": "fgsfdsfgs/Serious-Engine",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "shield-l4t-initramfs",
@@ -835,6 +930,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "sm64ex",
+  "repo": "fgsfdsfgs/sm64ex",
+  "reason": "no published release"
+ },
+ {
   "name": "smm2recomp",
   "repo": "smm2recomp/smm2recomp",
   "reason": "no .nro inside the archive assets"
@@ -845,13 +945,28 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "sonic-1-2-2013-decompilation",
+  "repo": "heyjoeway/Sonic-1-2-2013-Decompilation",
+  "reason": "no published release"
+ },
+ {
+  "name": "sonic-1-sms-remake-switch",
+  "repo": "MDashK/sonic-1-sms-remake-switch",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "sonic-2-sms-remake-switch",
+  "repo": "MDashK/sonic-2-sms-remake-switch",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "sonic-cd-11-decompilation",
   "repo": "heyjoeway/Sonic-CD-11-Decompilation",
   "reason": "no published release"
  },
  {
-  "name": "sonic-heroes-recomp",
-  "repo": "teclilla18/sonic-heroes-recomp",
+  "name": "sonic-mania-decompilation",
+  "repo": "RSDKModding/Sonic-Mania-Decompilation",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -863,6 +978,11 @@
   "name": "sonic-riders-recomp",
   "repo": "teclilla18/sonic-riders-recomp",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "sonic-time-twisted-nsw",
+  "repo": "MDashK/Sonic-Time-Twisted-NSW",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "spaghettikart",
@@ -877,6 +997,21 @@
  {
   "name": "spidermonkey-nx",
   "repo": "souldbminerr/spidermonkey-NX",
+  "reason": "no published release"
+ },
+ {
+  "name": "splintercellconviction_nx",
+  "repo": "mzy1996/SplinterCellConviction_nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "spongebob_movie-switch",
+  "repo": "csskillbad/Spongebob_movie-switch",
+  "reason": "no published release"
+ },
+ {
+  "name": "sssv-nx",
+  "repo": "Hellsing/sssv-nx",
   "reason": "no published release"
  },
  {
@@ -895,9 +1030,24 @@
   "reason": "no published release"
  },
  {
+  "name": "street12-nx",
+  "repo": "JohnJames29/Street12-NX",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "summer-carnival-92-recca-recomp",
+  "repo": "sodasoba1/Summer-Carnival-92-Recca-Recomp",
+  "reason": "no published release"
+ },
+ {
   "name": "super-odyssey-pc-recomp",
   "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "super3dxplus-nx",
+  "repo": "Holymagi/Super3DXPlus-NX",
+  "reason": "only .rar/.zst archives: not supported"
  },
  {
   "name": "superstardustdeltanx",
@@ -975,6 +1125,16 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "td-nx",
+  "repo": "ramonDias07/TD-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "terrabuilder-nx",
+  "repo": "JohnUzoka/terrabuilder-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "threehouses_touchscreen",
   "repo": "clownswords-slop/threehouses_touchscreen",
   "reason": "no .nro inside the archive assets"
@@ -1010,13 +1170,13 @@
   "reason": "no .nro or .zip asset"
  },
  {
-  "name": "transformers2rotf-nx",
-  "repo": "mzy1996/Transformers2ROTF-NX",
-  "reason": "no published release"
+  "name": "ts2-xbox-nx",
+  "repo": "Zumoly/ts2-xbox-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
-  "name": "transformers3dotm-nx",
-  "repo": "mzy1996/Transformers3DOTM-NX",
+  "name": "tsfp-xbox-nx",
+  "repo": "Zumoly/tsfp-xbox-nx",
   "reason": "no published release"
  },
  {
@@ -1060,8 +1220,18 @@
   "reason": "no published release"
  },
  {
+  "name": "watchdogs-nx",
+  "repo": "itsv1eds/watchdogs-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "white-album-1998-decomp",
   "repo": "760194962/WHITE-ALBUM-1998-decomp",
+  "reason": "no published release"
+ },
+ {
+  "name": "wipeout-rewrite-nintendo-switch-homebrew",
+  "repo": "emuman100/wipeout-rewrite-nintendo-switch-homebrew",
   "reason": "no published release"
  },
  {
@@ -1072,11 +1242,6 @@
  {
   "name": "wowee-switch",
   "repo": "joshshiman/wowee-switch",
-  "reason": "no published release"
- },
- {
-  "name": "xash3d-switch",
-  "repo": "legofan623/xash3d-switch",
   "reason": "no published release"
  },
  {
