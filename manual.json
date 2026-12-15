@@ -2457,5 +2457,11 @@
   },
   {
     "repo": "ChanseyIsTheBest/pgr4-nx"
+  },
+  {
+    "repo": "dukeflywalker/h2nx",
+    "title": "Halo 2",
+    "section": "Digest",
+    "category": "port"
   }
 ]
