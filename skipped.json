@@ -170,6 +170,11 @@
   "reason": "no published release"
  },
  {
+  "name": "djangohee",
+  "repo": "orikami-dev/DjangoHee",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "doa2u-nx",
   "repo": "toniisound/doa2u-nx",
   "reason": "no published release"
@@ -311,7 +316,7 @@
  },
  {
   "name": "h2nx",
-  "repo": "milkydino/h2nx",
+  "repo": "dukeflywalker/h2nx",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -803,11 +808,6 @@
   "name": "raymanoriginsrecomp-switch",
   "repo": "Hihoffff/RaymanOriginsRecomp-Switch",
   "reason": "no .nro or .zip asset"
- },
- {
-  "name": "rekhcom",
-  "repo": "MatyMeatBoy/ReKHCoM",
-  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "renut_nx_ultimate_base",

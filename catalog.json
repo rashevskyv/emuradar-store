@@ -1515,6 +1515,13 @@
       "description": "Plus a second port, Dunwall by VibePorter (source-build WIP). github.com/VibePorter/Dunwall"
     },
     {
+      "name": "djangohee",
+      "title": "DjangoHee",
+      "repo": "orikami-dev/DjangoHee",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "dk64recomp-nx",
       "title": "N64, Donkey Kong 64",
       "repo": "Trinalord777/DK64Recomp-NX",
@@ -2533,10 +2540,10 @@
     {
       "name": "h2nx",
       "title": "Halo 2",
-      "repo": "milkydino/h2nx",
-      "section": "Xbox",
+      "repo": "dukeflywalker/h2nx",
+      "section": "Digest",
       "version_hint": "",
-      "description": "Static recompilation of the original Xbox Halo 2, built on dalves408's halo2-recomp and the xboxrecomp toolkit. The author reports the campaign played on a real Switch from the Armory through part of The Arbiter at 30..."
+      "category": "port"
     },
     {
       "name": "h3h-backgrounds",
@@ -5055,6 +5062,13 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Native port / static recompilation (ReXGlue, Renut/deko3d renderer). The whole game with Title Update #5, Geometry Wars: Retro Evolved, and the optional DLC car packs (27 cars). Runs at 720p handheld and docked at the..."
+    },
+    {
+      "name": "pgr4-nx",
+      "title": "pgr4 nx",
+      "repo": "ChanseyIsTheBest/pgr4-nx",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "phantom-tracks-nx",
