@@ -2466,5 +2466,11 @@
   },
   {
     "repo": "orikami-dev/DjangoHee"
+  },
+  {
+    "repo": "ffhome/NSGManager",
+    "title": "NSGManager",
+    "section": "Digest",
+    "category": "tool"
   }
 ]
