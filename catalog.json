@@ -4389,6 +4389,14 @@
       "version_hint": ""
     },
     {
+      "name": "nsgmanager",
+      "title": "NSGManager",
+      "repo": "ffhome/NSGManager",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "tool"
+    },
+    {
       "name": "nsmbw-nx",
       "title": "nsmbw nx",
       "repo": "timschneeb/nsmbw-nx",

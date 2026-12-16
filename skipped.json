@@ -660,6 +660,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "nsgmanager",
+  "repo": "ffhome/NSGManager",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "nsmbw-switch",
   "repo": "schuler-ph/nsmbw-switch",
   "reason": "no .nro inside the archive assets"
