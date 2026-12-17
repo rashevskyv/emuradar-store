@@ -2472,5 +2472,11 @@
     "title": "NSGManager",
     "section": "Digest",
     "category": "tool"
+  },
+  {
+    "repo": "qret/autorun",
+    "title": "Autorun",
+    "section": "Digest",
+    "category": "port"
   }
 ]
