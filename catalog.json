@@ -5456,6 +5456,14 @@
       "description": "release includes the Switch zip"
     },
     {
+      "name": "qret-autorun",
+      "title": "Autorun",
+      "repo": "qret/autorun",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "quake2-nx-modern",
       "title": "Quake II",
       "repo": "Thorhax/Quake2-NX-Modern",
@@ -7326,6 +7334,13 @@
       "version_hint": "",
       "category": "port",
       "description": "Android loader · 32-bit Released (Android). 32-bit Android wave, Sep–Oct 2026"
+    },
+    {
+      "name": "tdu-nx",
+      "title": "TDU nx",
+      "repo": "cellux1002/TDU-nx",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "teenyfigure_nx",

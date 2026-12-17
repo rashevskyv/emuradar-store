@@ -115,6 +115,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "clannad-remake-switch",
+  "repo": "niceboat0/CLANNAD-remake-Switch",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "class-of-09-nsw",
   "repo": "Arceler0/Class-of-09-NSW",
   "reason": "no .nro inside the archive assets"
@@ -298,11 +303,6 @@
   "name": "gmod-nx",
   "repo": "qq541885/gmod-nx",
   "reason": "no published release"
- },
- {
-  "name": "grand-theft-auto-iv-native-port-nintendo-switch",
-  "repo": "kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
-  "reason": "only .rar/.zst archives: not supported"
  },
  {
   "name": "gtav-nx",
@@ -988,6 +988,11 @@
   "name": "sonic-time-twisted-nsw",
   "repo": "MDashK/Sonic-Time-Twisted-NSW",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "sonicadvdxnx",
+  "repo": "woerldonz-pixel/SonicADVDXNX",
+  "reason": "no published release"
  },
  {
   "name": "spaghettikart",
