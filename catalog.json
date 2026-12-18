@@ -4637,6 +4637,13 @@
       "version_hint": ""
     },
     {
+      "name": "onyxshell",
+      "title": "onyxshell",
+      "repo": "dmhol/onyxshell",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "open-ptk",
       "title": "open-ptk",
       "repo": "artem14133q/open-ptk",
@@ -7673,6 +7680,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "emu"
+    },
+    {
+      "name": "ticodlplus",
+      "title": "TicoDL+",
+      "repo": "digdat0/ticodlplus",
+      "section": "Manual",
+      "version_hint": "",
+      "category": "tool"
     },
     {
       "name": "timeshift-nx",
