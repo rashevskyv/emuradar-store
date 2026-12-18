@@ -258,6 +258,16 @@ if __name__ == "__main__":
     unittest.main()
 
 
+def test_unchanged_package_takes_a_new_manual_category(monkeypatch, tmp_path):
+    import build_store as b
+    monkeypatch.setattr(b, "latest_release", lambda repo: {"tag_name": "0.8.2"})
+    monkeypatch.setattr(b, "ensure_icon", lambda out, old: None)
+    old = {"name": "tico", "version": "0.8.2", "download": "http://x/tico.zip", "category": "port", "description": "d"}
+    entry, built = b.process_entry({"repo": "o/tico", "name": "tico", "category": "emu"}, old, "o/s", str(tmp_path), {"tico.zip"})
+    assert not built and entry["category"] == "emu"
+    assert old["category"] == "port"
+
+
 def test_nro_icon_reads_aset_block():
     import struct
     import build_store as b

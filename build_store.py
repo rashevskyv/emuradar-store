@@ -518,6 +518,10 @@ def process_entry(e, old, store_repo, zips_dir, store_assets):
             if e.get(k) and old.get(k) != e[k]:
                 old = dict(old)
                 old[k] = e[k]
+        category = e.get("category") if e.get("category") in CATEGORIES else CATEGORY
+        if old.get("category") != category:   # manual.json category changed after the build
+            old = dict(old)
+            old["category"] = category
         return old, False
 
     asset, member, nro_size = pick_source(rel.get("assets") or [], e["repo"], e["name"], open_remote_zip)
