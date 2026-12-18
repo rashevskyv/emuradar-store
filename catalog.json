@@ -7558,8 +7558,9 @@
       "name": "tico",
       "title": "Tico",
       "repo": "ticohq/tico",
-      "section": "Emulators",
-      "version_hint": "0.7.8"
+      "section": "Manual",
+      "version_hint": "0.7.8",
+      "category": "emu"
     },
     {
       "name": "tico-dolphin",
