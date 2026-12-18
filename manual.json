@@ -1014,6 +1014,12 @@
     "category": "port"
   },
   {
+    "repo": "ticohq/tico",
+    "title": "Tico",
+    "section": "Manual",
+    "category": "emu"
+  },
+  {
     "repo": "ticohq/tico-dolphin",
     "title": "Tico Dolphin",
     "section": "Manual",
