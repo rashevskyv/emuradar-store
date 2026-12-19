@@ -2496,5 +2496,11 @@
   },
   {
     "repo": "dmhol/onyxshell"
+  },
+  {
+    "repo": "Hellsing/yugiohfmr-nx",
+    "title": "Yu-Gi-Oh! Forbidden Memories",
+    "section": "Digest",
+    "category": "port"
   }
 ]
