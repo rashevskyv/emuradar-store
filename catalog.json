@@ -6672,6 +6672,13 @@
       "description": "Android loader · 32-bit Released (Android). 32-bit Android wave, Sep–Oct 2026"
     },
     {
+      "name": "spacemarine-nx",
+      "title": "spacemarine nx",
+      "repo": "BanhMi93P/spacemarine-nx",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "spaghettikart",
       "title": "Mario Kart 64",
       "repo": "HarbourMasters/SpaghettiKart",
@@ -8329,6 +8336,14 @@
       "section": "PC",
       "version_hint": "",
       "description": "playable"
+    },
+    {
+      "name": "yugiohfmr-nx",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
+      "repo": "Hellsing/yugiohfmr-nx",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
     },
     {
       "name": "zelda-la-dx-hd-updated",

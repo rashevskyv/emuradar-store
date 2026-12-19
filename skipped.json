@@ -275,11 +275,6 @@
   "reason": "no .nro inside the archive assets"
  },
  {
-  "name": "fzerogx-nx",
-  "repo": "Thaolia/FZeroGX-nx",
-  "reason": "no published release"
- },
- {
   "name": "fzerox",
   "repo": "PalindromicBreadLoaf/fzerox",
   "reason": "no published release"
