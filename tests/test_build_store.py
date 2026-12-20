@@ -254,6 +254,36 @@ class RangeReader(unittest.TestCase):
             bs.open_remote_zip(big)
 
 
+class FilesEntry(unittest.TestCase):
+    """A manual.json "files" entry: several assets, each at its own card path; the first is the binary."""
+
+    def test_zip_has_every_file_and_manifest(self):
+        e = {"name": "shell", "title": "Shell", "files": [
+            {"asset": "sw.nro", "path": "switch/shell/shell.nro"},
+            {"asset": "core.nsp", "path": "atmosphere/contents/1/exefs.nsp"},
+            {"asset": "core.nsp", "path": "config/shell/core.nsp"}]}
+        rel = {"assets": [asset("sw.nro"), asset("core.nsp")]}
+        calls = []
+        old, bs.download = bs.download, lambda url: calls.append(url) or url.encode()
+        try:
+            files, (data, binary) = bs.files_zip(e, rel, "v1")
+        finally:
+            bs.download = old
+        self.assertEqual(binary, "switch/shell/shell.nro")
+        self.assertEqual(len(calls), 2)  # a repeated asset is fetched once
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            self.assertEqual(z.read("config/shell/core.nsp"), z.read("atmosphere/contents/1/exefs.nsp"))
+            self.assertEqual(z.read("manifest.install").decode().splitlines(),
+                             ["U: switch/shell/shell.nro", "U: atmosphere/contents/1/exefs.nsp", "U: config/shell/core.nsp"])
+        self.assertEqual(bs.manual_files(e)[0], "switch/shell/shell.nro")
+        self.assertIsNone(bs.manual_files({"name": "x"}))
+
+    def test_missing_asset_skips(self):
+        e = {"name": "shell", "files": [{"asset": "gone.nro", "path": "a"}]}
+        with self.assertRaises(bs.Skip):
+            bs.files_zip(e, {"assets": []}, "v1")
+
+
 if __name__ == "__main__":
     unittest.main()
 

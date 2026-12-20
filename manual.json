@@ -2495,7 +2495,33 @@
     "repo": "cellux1002/TDU-nx"
   },
   {
-    "repo": "dmhol/onyxshell"
+    "repo": "dmhol/onyxshell",
+    "files": [
+      {
+        "asset": "onyxshell-switcher.nro",
+        "path": "switch/onyxshell/onyxshell.nro"
+      },
+      {
+        "asset": "onyxshell.nro",
+        "path": "config/onyxshell/onyxshell.nro"
+      },
+      {
+        "asset": "onyxcore.nsp",
+        "path": "atmosphere/contents/0100000000001000/exefs.nsp"
+      },
+      {
+        "asset": "onyxoverlay.nsp",
+        "path": "atmosphere/contents/010000000000100C/exefs.nsp"
+      },
+      {
+        "asset": "onyxloader.nsp",
+        "path": "atmosphere/contents/0100000000001009/exefs.nsp"
+      },
+      {
+        "asset": "onyxloader.nsp",
+        "path": "config/onyxshell/onyxloader.nsp"
+      }
+    ]
   },
   {
     "repo": "Hellsing/yugiohfmr-nx",

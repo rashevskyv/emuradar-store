@@ -10,6 +10,7 @@ Files written to --out (default: repo root):
     zips/<name>.zip    one mini zip per package; NOT committed, uploaded as assets of release 'store'
 
 A mini zip holds switch/<name>/<file>.nro, manifest.install and info.json, nothing else.
+(A manual.json entry with "files" is the exception: its zip holds those files at the given paths.)
 Standard library only. Set GITHUB_TOKEN to lift the anonymous API limit.
 """
 import argparse
@@ -168,19 +169,44 @@ def _stem(cand):
     return base[:-4] if base.lower().endswith(".nro") else base
 
 
-def build_zip(name, title, tag, nro_name, nro_bytes):
-    """The mini zip: switch/<name>/<nro>, manifest.install and info.json."""
-    path = f"switch/{name}/{nro_name}"
+def build_files_zip(name, title, tag, files):
+    """A zip of [(path, bytes)] plus manifest.install and info.json. The first file is the package's binary."""
+    paths = [p for p, _ in files]
     info = json.dumps({"version": tag, "name": name, "title": title}, ensure_ascii=False) + "\n"
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w") as z:
-        for member, data in ((path, nro_bytes),
-                             ("manifest.install", manifest_text([path]).encode("utf-8")),
+        for member, data in (*files, ("manifest.install", manifest_text(paths).encode("utf-8")),
                              ("info.json", info.encode("utf-8"))):
             zi = zipfile.ZipInfo(member, date_time=ZIP_TIME)
             zi.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(zi, data)
-    return buf.getvalue(), path
+    return buf.getvalue(), paths[0]
+
+
+def build_zip(name, title, tag, nro_name, nro_bytes):
+    """The mini zip: switch/<name>/<nro>, manifest.install and info.json."""
+    return build_files_zip(name, title, tag, [(f"switch/{name}/{nro_name}", nro_bytes)])
+
+
+def manual_files(e):
+    """The paths a manual.json entry with "files" installs, or None. Needed by a package of several files
+    (Onyx Shell: HOME menu parts on the card), which a single .nro cannot describe."""
+    return [f["path"] for f in e["files"]] if e.get("files") else None
+
+
+def files_zip(e, rel, tag):
+    """The zip of a manual.json "files" entry: every release asset goes to its own path; the first is the binary."""
+    assets = {a["name"]: a for a in rel.get("assets") or []}
+    missing = [f["asset"] for f in e["files"] if f["asset"] not in assets]
+    if missing:
+        raise Skip("release has no asset " + ", ".join(missing))
+    cache = {}
+    files = []
+    for f in e["files"]:
+        if f["asset"] not in cache:
+            cache[f["asset"]] = download(assets[f["asset"]]["browser_download_url"])
+        files.append((f["path"], cache[f["asset"]]))
+    return files, build_files_zip(e["name"], e.get("title", ""), tag, files)
 
 
 def repo_entry(e, release, zip_len, nro_size, md5, binary, download):
@@ -509,7 +535,7 @@ def process_entry(e, old, store_repo, zips_dir, store_assets):
     tag = rel.get("tag_name") or ""
     zip_path = os.path.join(zips_dir, f"{e['name']}.zip")
     have_zip = (f"{e['name']}.zip" in store_assets) if store_assets is not None else os.path.exists(zip_path)
-    if old and old.get("version") == tag and old.get("download") and have_zip:
+    if old and old.get("version") == tag and old.get("download") and have_zip and old.get("files") == manual_files(e):
         ensure_icon(os.path.dirname(zips_dir), old)
         if old.get("description", "").startswith("Switch port"):
             old = dict(old)
@@ -524,17 +550,25 @@ def process_entry(e, old, store_repo, zips_dir, store_assets):
             old["category"] = category
         return old, False
 
-    asset, member, nro_size = pick_source(rel.get("assets") or [], e["repo"], e["name"], open_remote_zip)
-    nro_name = os.path.basename(member or asset["name"])
-    nro_bytes = fetch_nro(asset, member, open_remote_zip)
+    if e.get("files"):
+        files, (zip_bytes, path) = files_zip(e, rel, tag)
+        nro_bytes, source = files[0][1], "files " + ", ".join(f["asset"] for f in e["files"])
+        asset, member = {"name": source}, None
+        nro_size = sum(len(b) for _, b in files)
+    else:
+        asset, member, nro_size = pick_source(rel.get("assets") or [], e["repo"], e["name"], open_remote_zip)
+        nro_name = os.path.basename(member or asset["name"])
+        nro_bytes = fetch_nro(asset, member, open_remote_zip)
+        zip_bytes, path = build_zip(e["name"], e.get("title", ""), tag, nro_name, nro_bytes)
     write_icon(os.path.dirname(zips_dir), e["name"], nro_bytes)
-    zip_bytes, path = build_zip(e["name"], e.get("title", ""), tag, nro_name, nro_bytes)
     os.makedirs(zips_dir, exist_ok=True)
     with open(zip_path, "wb") as f:
         f.write(zip_bytes)
     md5 = hashlib.md5(zip_bytes).hexdigest()
     entry = repo_entry(e, rel, len(zip_bytes), len(nro_bytes), md5, "/" + path,
                        download_url(store_repo, e["name"]))
+    if manual_files(e):
+        entry["files"] = manual_files(e)
     apply_description(entry, e)
     print(f"  {e['name']}: {tag} <- {asset['name']}" + (f" [{member}]" if member else ""))
     return entry, True
