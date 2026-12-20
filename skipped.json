@@ -170,11 +170,6 @@
   "reason": "no .nro inside the archive assets"
  },
  {
-  "name": "di-nx",
-  "repo": "ramonDias07/DI-nx",
-  "reason": "no published release"
- },
- {
   "name": "djangohee",
   "repo": "orikami-dev/DjangoHee",
   "reason": "no .nro or .zip asset"
