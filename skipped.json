@@ -480,11 +480,6 @@
   "reason": "no .nro inside the archive assets"
  },
  {
-  "name": "lp2-nx",
-  "repo": "ramonDias07/LP2-nx",
-  "reason": "no published release"
- },
- {
   "name": "lsfg-nx",
   "repo": "PalindromicBreadLoaf/lsfg-nx",
   "reason": "no published release"
@@ -1007,11 +1002,6 @@
  {
   "name": "spongebob_movie-switch",
   "repo": "csskillbad/Spongebob_movie-switch",
-  "reason": "no published release"
- },
- {
-  "name": "sssv-nx",
-  "repo": "Hellsing/sssv-nx",
   "reason": "no published release"
  },
  {

@@ -2753,6 +2753,14 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "hk-checker",
+      "title": "HKChecker",
+      "repo": "gasu95/HK-Checker",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "hl2_nx",
       "title": "Half Life 2",
       "repo": "NaGaa95/hl2_nx",
@@ -5797,6 +5805,13 @@
       "description": "Includes a 4-player local splitscreen mode. GitHub scrub find, in none of the master catalogues"
     },
     {
+      "name": "roadrash-jailbreak-decomp",
+      "title": "roadrash jailbreak decomp",
+      "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "rocksndiamonds",
       "title": "Rocks'n'Diamonds",
       "repo": "rsn8887/rocksndiamonds",
@@ -7053,6 +7068,13 @@
       "description": "Port of the open-source jump-and-run, Milestone 1 content."
     },
     {
+      "name": "svpc-nx",
+      "title": "SVPC NX",
+      "repo": "zxkzxx/SVPC-NX",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "svr2011-nx-port",
       "title": "WWE SmackDown vs. Raw 2011",
       "repo": "Spaced1127/SVR2011-NX-Port",
@@ -7253,6 +7275,13 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "switchpluginmanager",
+      "title": "SwitchPluginManager",
+      "repo": "niufox/SwitchPluginManager",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "switchports",
