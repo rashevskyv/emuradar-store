@@ -2540,5 +2540,11 @@
   },
   {
     "repo": "zxkzxx/SVPC-NX"
+  },
+  {
+    "repo": "gasu95/HK-Checker",
+    "title": "HKChecker",
+    "section": "Digest",
+    "category": "port"
   }
 ]
