@@ -1966,6 +1966,13 @@
       "description": "Static recompilation (ReXGlue) with Vulkan/Mesa NVK rendering: menus and campaign playable, about 30 fps at stock clocks (25 in intense combat), gyro aiming. Requires your own Xbox 360 files (Title ID 565507D9)."
     },
     {
+      "name": "fear2-recomp",
+      "title": "FEAR2 Recomp",
+      "repo": "Hostility554/FEAR2-Recomp",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "feedingfrenzy-nx",
       "title": "Feeding Frenzy",
       "repo": "ChanseyIsTheBest/feedingfrenzy-nx",
@@ -2892,6 +2899,13 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android loader · 64-bit Released (Android). 64-bit Android wave"
+    },
+    {
+      "name": "injustice-nx",
+      "title": "injustice nx",
+      "repo": "FelipheStival/injustice-nx",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "insaniquarium_nx",
