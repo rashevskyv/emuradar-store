@@ -33,6 +33,23 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/aom_nx/icon.png"
   },
   {
+   "name": "bo2-requiem-nx",
+   "title": "Call of Duty: Black Ops II",
+   "author": "HDErick",
+   "description": "Switch 2 port: Xbox 360 / PC",
+   "version": "0.5.1",
+   "updated": "21/12/2026",
+   "url": "https://github.com/HDErick/BO2-Requiem-NX",
+   "category": "port",
+   "asset": "bo2requiem-Switch2.zip",
+   "target": "sdmc:/switch/t6gameSW2",
+   "stripPrefix": "switch/t6gameSW2/",
+   "sha256": "aac8a6fc611aaa460b46a4de5d388e5f60e42a986ab43bbb9aaaae051a756e8d",
+   "size": 81522021,
+   "download_url": "https://github.com/HDErick/BO2-Requiem-NX/releases/download/0.5.1/bo2requiem-Switch2.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/bo2-requiem-nx/icon.png"
+  },
+  {
    "name": "cemu-nx",
    "title": "Cemu",
    "author": "NaGaa95",
@@ -193,6 +210,23 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/dolphin-nx/icon.png"
   },
   {
+   "name": "fear2-recomp",
+   "title": "FEAR2 Recomp",
+   "author": "Hostility554",
+   "description": "Switch 2 port",
+   "version": "v0.1.2",
+   "updated": "21/12/2026",
+   "url": "https://github.com/Hostility554/FEAR2-Recomp",
+   "category": "port",
+   "asset": "FEAR2-switch2-v0.1.2.zip",
+   "target": "sdmc:/switch/fear2",
+   "stripPrefix": "switch/fear2/",
+   "sha256": "fafaa000b574aae253310361b3dbb558fed83745aff64730b0f91f71e4772cde",
+   "size": 37929054,
+   "download_url": "https://github.com/Hostility554/FEAR2-Recomp/releases/download/v0.1.2/FEAR2-switch2-v0.1.2.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/fear2-recomp/icon.png"
+  },
+  {
    "name": "ff3_3d_nx",
    "title": "Final Fantasy III 3D Remake",
    "author": "NaGaa95",
@@ -289,6 +323,22 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/funkin/icon.png"
   },
   {
+   "name": "gamepad-media-center-aggregator",
+   "title": "GMCA",
+   "author": "thcolin",
+   "description": "Switch 2 port: Digest",
+   "version": "v1.5.0",
+   "updated": "19/11/2026",
+   "url": "https://github.com/thcolin/gamepad-media-center-aggregator",
+   "category": "port",
+   "asset": "GMCA-switch2.nro.zip",
+   "target": "sdmc:/switch/gamepad-media-center-aggregator",
+   "sha256": "a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8",
+   "size": 21482244,
+   "download_url": "https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA-switch2.nro.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/gamepad-media-center-aggregator/icon.png"
+  },
+  {
    "name": "gtactw_nx",
    "title": "Grand Theft Auto Chinatown Wars",
    "author": "NaGaa95",
@@ -383,6 +433,23 @@
    "size": 28552992,
    "download_url": "https://github.com/NaGaa95/hl2_nx/releases/download/1.0.6/hl2_nx2.nro",
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/hl2_nx/icon.png"
+  },
+  {
+   "name": "jorsall1-lostodysseyrecomp",
+   "title": "LostOdysseyRecomp",
+   "author": "Jorsall1",
+   "description": "Switch 2 port",
+   "version": "v0.4.0",
+   "updated": "22/12/2026",
+   "url": "https://github.com/Jorsall1/LostOdysseyRecomp",
+   "category": "port",
+   "asset": "LostOdysseyRecomp-Switch2-v0.4.0.zip",
+   "target": "sdmc:/switch/LostOdysseyRecomp",
+   "stripPrefix": "switch/LostOdysseyRecomp/",
+   "sha256": "b7eba04421775e23a50e5ec872d020cd41282a3fd074e5942415174c4afc0bc2",
+   "size": 182629946,
+   "download_url": "https://github.com/Jorsall1/LostOdysseyRecomp/releases/download/v0.4.0/LostOdysseyRecomp-Switch2-v0.4.0.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/jorsall1-lostodysseyrecomp/icon.png"
   },
   {
    "name": "layton2_nx",
@@ -528,6 +595,39 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/nx2-brerun/icon.png"
   },
   {
+   "name": "openblops-nx",
+   "title": "OpenBLOPS-NX",
+   "author": "HDErick",
+   "description": "OpenBLOPS-NX , source reconstruction for Windows PC & Nintendo Switch, in the same family as the Requiem NX port above (release signed HDErick, NaGa & TheGabr0). v1.0.0 “Full Release”, 16 Nov 2026 (supersedes the firs...",
+   "version": "1.1.1",
+   "updated": "30/11/2026",
+   "url": "https://github.com/HDErick/OpenBLOPS-NX",
+   "category": "tool",
+   "asset": "OpenBLOPS-NX2.zip",
+   "target": "sdmc:/switch/OpenBLOPS-NX2",
+   "stripPrefix": "switch/OpenBLOPS-NX2/",
+   "sha256": "93736798fe23606f8a04412dc154b4d24e9054f5410ae05b54302159b2493d9b",
+   "size": 28124513,
+   "download_url": "https://github.com/HDErick/OpenBLOPS-NX/releases/download/1.1.1/OpenBLOPS-NX2.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/openblops-nx/icon.png"
+  },
+  {
+   "name": "pokeplatinum",
+   "title": "pokeplatinum",
+   "author": "cybervisi0n",
+   "description": "Switch 2 port",
+   "version": "v0.2.9",
+   "updated": "20/12/2026",
+   "url": "https://github.com/cybervisi0n/pokeplatinum",
+   "category": "port",
+   "asset": "release_ounce.zip",
+   "target": "sdmc:/switch/pokeplatinum",
+   "stripPrefix": "pokeplatinum/",
+   "sha256": "4fc85112a5617ac5ea6f895007f7e7843bd5a62bcf5f7517663be4abad2bc927",
+   "size": 9885390,
+   "download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.9/release_ounce.zip"
+  },
+  {
    "name": "portzone-nx",
    "title": "portzone nx",
    "author": "JohnUzoka",
@@ -592,6 +692,38 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/safehouse/icon.png"
   },
   {
+   "name": "skate3-nx2",
+   "title": "Skate 3",
+   "author": "irolup",
+   "description": "Switch 2 port: Xbox 360",
+   "version": "v1.0.0",
+   "updated": "22/11/2026",
+   "url": "https://github.com/irolup/skate3-nx2",
+   "category": "port",
+   "asset": "skate3-nx2.zip",
+   "target": "sdmc:/switch/skate3-nx2",
+   "stripPrefix": "skate3-nx2/",
+   "sha256": "af7378edc530a474aeebc3220a2912877a7adcd228d7ca20b1317f7bbf3c880b",
+   "size": 52716821,
+   "download_url": "https://github.com/irolup/skate3-nx2/releases/download/v1.0.0/skate3-nx2.zip"
+  },
+  {
+   "name": "sotn-decomp",
+   "title": "Castlevania: Symphony of the Night",
+   "author": "rashevskyv",
+   "description": "Android loader port, part of the Nov 2026 RPG wave.",
+   "version": "v0.8.265",
+   "updated": "14/12/2026",
+   "url": "https://github.com/rashevskyv/sotn-decomp",
+   "category": "port",
+   "asset": "sotn-0.8.265-switch2.zip",
+   "target": "sdmc:/switch/sotn-decomp",
+   "sha256": "f9a533b2e7e285705b619b0920f01c8c07b0ebbfc58c7ec9a2ad10671f576c08",
+   "size": 60905625,
+   "download_url": "https://github.com/rashevskyv/sotn-decomp/releases/download/v0.8.265/sotn-0.8.265-switch2.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/sotn-decomp/icon.png"
+  },
+  {
    "name": "sotn_nx",
    "title": "Castlevania Symphony of the Night",
    "author": "NaGaa95",
@@ -654,6 +786,23 @@
    "size": 27076582,
    "download_url": "https://github.com/NaGaa95/tf2_nx/releases/download/1.0.3/tf2_nx2.nro",
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/tf2_nx/icon.png"
+  },
+  {
+   "name": "torchlight-rekindled",
+   "title": "torchlight rekindled",
+   "author": "GreenSwampDweller",
+   "description": "Switch 2 port",
+   "version": "1.2.1",
+   "updated": "08/12/2026",
+   "url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
+   "category": "port",
+   "asset": "TorchlightRekindled-1.2.1-switch2.zip",
+   "target": "sdmc:/switch/torchlight",
+   "stripPrefix": "switch/torchlight/",
+   "sha256": "03babb33b24ee05e47baa85a1609c9f88e1fa17a50433b69dad3b2094cc845ff",
+   "size": 11446038,
+   "download_url": "https://github.com/GreenSwampDweller/torchlight-rekindled/releases/download/1.2.1/TorchlightRekindled-1.2.1-switch2.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/torchlight-rekindled/icon.png"
   },
   {
    "name": "toronja",
