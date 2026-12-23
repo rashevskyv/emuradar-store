@@ -336,6 +336,15 @@ def test_old_package_with_a_switch2_binary_is_built_again(monkeypatch, tmp_path)
     assert switch2 == {}
 
 
+def test_repo_named_for_switch2_leaves_the_switch1_list(monkeypatch, tmp_path):
+    monkeypatch.setattr(bs, "latest_release", lambda repo: {"tag_name": "1", "assets": [{**asset("game.nro", 9), "digest": "sha256:ab"}]})
+    old = {"name": "x", "version": "1", "download": "http://x/x.zip", "binary": "/switch/x/game.nro"}
+    switch2 = {}
+    with pytest.raises(bs.Skip, match="only a Switch 2 build"):
+        bs.process_entry({"repo": "o/x-NX2", "name": "x"}, old, "o/s", str(tmp_path / "zips"), {"x.zip": "store"}, switch2)
+    assert switch2["x"]["asset"] == "game.nro"
+
+
 def test_new_zips_go_to_the_next_release_when_one_is_full(monkeypatch):
     monkeypatch.setattr(bs, "TAG_LIMIT", 2)
     have = {"a.zip": "store", "b.zip": "store"}

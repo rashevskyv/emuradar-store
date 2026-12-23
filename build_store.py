@@ -601,6 +601,8 @@ def process_entry(e, old, store_repo, zips_dir, store_assets, switch2=None):
             switch2[e["name"]] = s2
     if rel is None:
         raise Skip("no published release")
+    if is_switch2(e["repo"]) and not manual_files(e):   # same rule as in switch2_entry: every build there is for Switch 2
+        raise Skip("only a Switch 2 build")
     tag = rel.get("tag_name") or ""
     zip_path = os.path.join(zips_dir, f"{e['name']}.zip")
     have_zip = (f"{e['name']}.zip" in store_assets) if store_assets is not None else os.path.exists(zip_path)
