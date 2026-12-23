@@ -5799,6 +5799,13 @@
       "category": "tool"
     },
     {
+      "name": "nsmbud-recomp",
+      "title": "NSMBUD Recomp",
+      "repo": "morthbeb9786/NSMBUD-Recomp",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "nsmbw-native",
       "title": "Wii, New Super Mario Bros. Wii",
       "repo": "ShubhxYT/nsmbw-native",

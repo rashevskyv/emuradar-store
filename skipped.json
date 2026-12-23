@@ -297,7 +297,7 @@
  {
   "name": "fastcars-recomp-nx2",
   "repo": "itsPLK/fastcars-recomp-nx2",
-  "reason": "no .nro or .zip asset"
+  "reason": "only a Switch 2 build"
  },
  {
   "name": "fc3-nx",
@@ -812,6 +812,11 @@
  {
   "name": "nsgmanager",
   "repo": "ffhome/NSGManager",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "nsmbud-recomp",
+  "repo": "morthbeb9786/NSMBUD-Recomp",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -1345,6 +1350,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "switch2-gamevault",
+  "repo": "flex36ty/switch2-gamevault",
+  "reason": "only a Switch 2 build"
+ },
+ {
   "name": "switch2-hub-patcher",
   "repo": "mkopec/switch2-hub-patcher",
   "reason": "no published release"
@@ -1480,6 +1490,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "unleashedrecomp-nx2",
+  "repo": "Lightmaxifrvr/UnleashedRecomp-NX2",
+  "reason": "only a Switch 2 build"
+ },
+ {
   "name": "vestavia-hills-classic-switch",
   "repo": "MD-Wade/Vestavia-Hills-Classic-Switch",
   "reason": "no .nro or .zip asset"
@@ -1498,6 +1513,11 @@
   "name": "white-album-1998-decomp",
   "repo": "760194962/WHITE-ALBUM-1998-decomp",
   "reason": "no published release"
+ },
+ {
+  "name": "wiicompiled-switch2",
+  "repo": "6rimson/WiiCompiled-Switch2",
+  "reason": "only a Switch 2 build"
  },
  {
   "name": "wipeout-rewrite-nintendo-switch-homebrew",
