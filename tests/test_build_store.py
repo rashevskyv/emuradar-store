@@ -311,6 +311,7 @@ def test_switch2_entry_is_a_checked_direct_download():
     e = {"repo": "o/game-nx", "name": "game-nx", "title": "Game", "section": "PC"}
     got = bs.switch2_entry(e, rel("game.nro", "game-switch2.nro"))
     assert (got["asset"], got["sha256"], got["target"], got["updated"]) == ("game-switch2.nro", "a" * 64, "sdmc:/switch/game-nx", "01/12/2026")
+    assert bs.switch2_entry(e, rel("game-nx-rus-switch2.nro", "game-nx-switch2.nro"))["asset"] == "game-nx-switch2.nro"
     assert bs.switch2_entry(e, rel("game.nro", "game-switch2.zip")) is None      # Switch 1 only / not a bare .nro
     assert bs.switch2_entry(e, rel("game-switch2.nro", digest=None)) is None     # nothing to check the download with
     assert bs.switch2_entry({**e, "repo": "o/game-nx2"}, rel("game.nro"))["asset"] == "game.nro"

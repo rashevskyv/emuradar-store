@@ -299,7 +299,8 @@ def switch2_entry(e, release):
     cands = [a for a in nros if is_switch2(a["name"])] or (nros if is_switch2(e["repo"]) else [])
     if not cands:
         return None
-    best = min(cands, key=lambda a: (-name_score(a["name"][:-4], e["repo"], e["name"]), -a.get("size", 0), a["name"]))
+    best = min(cands, key=lambda a: (-name_score(SWITCH2_RE.sub("", a["name"][:-4]), e["repo"], e["name"]),
+                                     -a.get("size", 0), a["name"]))
     published = (release.get("published_at") or "")[:10]
     return {
         "name": e["name"],
