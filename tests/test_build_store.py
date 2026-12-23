@@ -8,6 +8,8 @@ import threading
 import unittest
 import zipfile
 
+import pytest
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, ROOT)
 import build_store as bs  # noqa: E402
