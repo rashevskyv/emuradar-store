@@ -441,11 +441,11 @@
    "updated": "10/12/2026",
    "url": "https://github.com/nebadasSwifty/masseffect-nx",
    "category": "port",
-   "asset": "masseffect-nx-rus-switch2.nro",
+   "asset": "masseffect-nx-switch2.nro",
    "target": "sdmc:/switch/masseffect-nx",
-   "sha256": "82f74f74c9a83178a1858ccfe831b57d14b032224cb30026db3194e2f1f86fab",
+   "sha256": "2ce4c80347e4d57eca73422cd8825ff11108f331de9855d09d9c6a768aeded39",
    "size": 113769683,
-   "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-rus-switch2.nro",
+   "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-switch2.nro",
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/masseffect-nx/icon.png"
   },
   {

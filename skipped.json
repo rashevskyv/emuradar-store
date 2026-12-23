@@ -480,6 +480,11 @@
   "reason": "no published release"
  },
  {
+  "name": "itsv1eds-watchdogs-nx",
+  "repo": "itsv1eds/watchdogs-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "iw4l-nx",
   "repo": "kyokoxdev/iw4L-nx",
   "reason": "no published release"
@@ -645,11 +650,6 @@
   "reason": "no published release"
  },
  {
-  "name": "malinkin-s-mgrr-nx",
-  "repo": "malinkin-s/mgrr-nx",
-  "reason": "no published release"
- },
- {
   "name": "mass-attack-nx",
   "repo": "xflipperkast/mass-attack-nx",
   "reason": "no published release"
@@ -668,6 +668,11 @@
   "name": "melonds-nx2",
   "repo": "Clutch0011/melonDS-NX2",
   "reason": "only a Switch 2 build"
+ },
+ {
+  "name": "mgrr-nx",
+  "repo": "malinkin-s/mgrr-nx",
+  "reason": "no published release"
  },
  {
   "name": "mgsv-recomp",
@@ -1487,11 +1492,6 @@
  {
   "name": "warband-nx",
   "repo": "SazukinPavel/warband-nx",
-  "reason": "no published release"
- },
- {
-  "name": "watchdogs-nx",
-  "repo": "itsv1eds/watchdogs-nx",
   "reason": "no published release"
  },
  {

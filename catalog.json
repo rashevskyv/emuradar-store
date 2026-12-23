@@ -114,14 +114,6 @@
       "list": "recompnx"
     },
     {
-      "name": "aarvsn-gta3-nx",
-      "title": "Grand Theft Auto III",
-      "repo": "aarvsn/gta3-nx",
-      "section": "PS2/PC",
-      "version_hint": "",
-      "list": "spd"
-    },
-    {
       "name": "abc_nx",
       "title": "After Burner Climax",
       "repo": "NaGaa95/abc_nx",
@@ -611,14 +603,6 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Treasure's missile-crazy mech shooter, the Xbox 360 HD edition: hundreds of missiles on screen, all of them yours to counter. Static recompilation, needs your own copy of the game.",
-      "list": "spd"
-    },
-    {
-      "name": "banhmi93p-watchdogs-nx",
-      "title": "Watch Dogs",
-      "repo": "BanhMi93P/watchdogs-nx",
-      "section": "Xbox 360",
-      "version_hint": "",
       "list": "spd"
     },
     {
@@ -3289,10 +3273,9 @@
     {
       "name": "gta3-nx",
       "title": "Grand Theft Auto III",
-      "repo": "mariob0y/gta3-nx",
-      "section": "PS2",
+      "repo": "aarvsn/gta3-nx",
+      "section": "PS2/PC",
       "version_hint": "",
-      "description": "Playable. An Android-version loader: it loads the Android game's libGame.so and runs it through Mesa/GLES. The headline release, 1.0.4 (16 Oct 2026), is a full release shipping gta3.nro; 60 FPS is possible with the 30...",
       "list": "spd"
     },
     {
@@ -3738,10 +3721,9 @@
     {
       "name": "horizon-nx",
       "title": "PC, Minecraft: Java Edition 26.3 (Horizon NX)",
-      "repo": "KoHaku743/horizon-nx",
+      "repo": "JohnUzoka/horizon-nx",
       "section": "PC",
       "version_hint": "",
-      "description": "engine reimplementation in Rust (Horizon, by the Horizon Team) · latest build: KoHaku743 fork, v2.2.2, 26 Nov 2026, the release ships horizon.nro · fork of JohnUzoka's original Switch port · 60 FPS since v1.2.0 via th...",
       "list": "spd"
     },
     {
@@ -3925,6 +3907,15 @@
       "list": "spd"
     },
     {
+      "name": "itsv1eds-watchdogs-nx",
+      "title": "Watch Dogs",
+      "repo": "itsv1eds/watchdogs-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). Per its status doc (reviewed 30 Nov 2026, Run 010), boot, menus, audio, cutscenes and interactive mission triggers are verified crash-free on physical Switch h...",
+      "list": "spd"
+    },
+    {
       "name": "iw4l-nx",
       "title": "Call of Duty: Modern Warfare 2",
       "repo": "kyokoxdev/iw4L-nx",
@@ -4053,14 +4044,6 @@
       "version_hint": "",
       "description": "JFSW Switch Released (PC, 1997). v1.1-NX, 5 Dec 2024",
       "list": "recompnx"
-    },
-    {
-      "name": "johnuzoka-horizon-nx",
-      "title": "PC, Minecraft: Java Edition 26.3 (Horizon NX)",
-      "repo": "JohnUzoka/horizon-nx",
-      "section": "PC",
-      "version_hint": "",
-      "list": "spd"
     },
     {
       "name": "jorsall1-lostodysseyrecomp",
@@ -4273,6 +4256,15 @@
       "section": "PS2",
       "version_hint": "",
       "description": "SwitchPorts catch-up [SP].",
+      "list": "spd"
+    },
+    {
+      "name": "kohaku743-horizon-nx",
+      "title": "PC, Minecraft: Java Edition 26.3 (Horizon NX)",
+      "repo": "KoHaku743/horizon-nx",
+      "section": "PC",
+      "version_hint": "",
+      "description": "engine reimplementation in Rust (Horizon, by the Horizon Team) · latest build: KoHaku743 fork, v2.2.2, 26 Nov 2026, the release ships horizon.nro · fork of JohnUzoka's original Switch port · 60 FPS since v1.2.0 via th...",
       "list": "spd"
     },
     {
@@ -4748,14 +4740,6 @@
       "list": "recompnx"
     },
     {
-      "name": "malinkin-s-mgrr-nx",
-      "title": "Metal Gear Rising: Revengeance",
-      "repo": "malinkin-s/mgrr-nx",
-      "section": "Xbox 360",
-      "version_hint": "",
-      "list": "spd"
-    },
-    {
       "name": "manhunt1_nx",
       "title": "manhunt1_nx",
       "repo": "marmota94/manhunt1_nx",
@@ -4781,6 +4765,15 @@
       "version_hint": "",
       "category": "port",
       "description": "Switch port of Mari0, the fan game that mixes Super Mario Bros. with Portal's portal gun. Free fan game.",
+      "list": "spd"
+    },
+    {
+      "name": "mariob0y-gta3-nx",
+      "title": "Grand Theft Auto III",
+      "repo": "mariob0y/gta3-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "description": "Playable. An Android-version loader: it loads the Android game's libGame.so and runs it through Mesa/GLES. The headline release, 1.0.4 (16 Oct 2026), is a full release shipping gta3.nro; 60 FPS is possible with the 30...",
       "list": "spd"
     },
     {
@@ -5030,10 +5023,9 @@
     {
       "name": "mgrr-nx",
       "title": "Metal Gear Rising: Revengeance",
-      "repo": "Spawnn-7/Mgrr-nx",
+      "repo": "malinkin-s/mgrr-nx",
       "section": "Xbox 360",
       "version_hint": "",
-      "description": "Static recompilation · ReXGlue Early (Xbox 360). v0.4, 27 Nov 2026",
       "list": "spd"
     },
     {
@@ -8806,6 +8798,15 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "spawnn-7-mgrr-nx",
+      "title": "Metal Gear Rising: Revengeance",
+      "repo": "Spawnn-7/Mgrr-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "description": "Static recompilation · ReXGlue Early (Xbox 360). v0.4, 27 Nov 2026",
+      "list": "spd"
+    },
+    {
       "name": "speedracer_tgp-nx",
       "title": "Speed Racer: The Great Plan",
       "repo": "r4lix/speedracer_tgp-nx",
@@ -10666,10 +10667,9 @@
     {
       "name": "watchdogs-nx",
       "title": "Watch Dogs",
-      "repo": "itsv1eds/watchdogs-nx",
+      "repo": "BanhMi93P/watchdogs-nx",
       "section": "Xbox 360",
       "version_hint": "",
-      "description": "Static recompilation (ReXGlue, reNut renderer on deko3d). Per its status doc (reviewed 30 Nov 2026, Run 010), boot, menus, audio, cutscenes and interactive mission triggers are verified crash-free on physical Switch h...",
       "list": "spd"
     },
     {
