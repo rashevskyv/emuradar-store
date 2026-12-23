@@ -290,17 +290,47 @@ def store_tag_for(name, store_assets):
     return store_assets[zip_name]
 
 
-def switch2_entry(e, release):
-    """The Switch 2 build of a release as a brewstore catalog entry, or None. Kefir Hub downloads the .nro from the
-    port's own release and checks its SHA-256, so only bare .nro assets that GitHub gives a digest for are listed."""
-    nros = [a for a in release.get("assets") or [] if a["name"].lower().endswith(".nro")
-            and (a.get("digest") or "").startswith("sha256:") and re.fullmatch(r"[\w.+ ()-]+", a["name"])]
+def zip_folder(names):
+    """The folder of a zip that holds its .nro files and everything else ("" is the root), or None: no .nro, or a
+    layout with files in other places, which one target folder cannot describe."""
+    folders = {n.rpartition("/")[0] for n in names if n.lower().endswith(".nro")}
+    top = min(folders, key=len, default=None)
+    if top is None or ".." in top or any(top and not n.startswith(top + "/") for n in names):
+        return None
+    return None if top.rpartition("/")[2] in ("switch", "sdcard") or (not top and any(n.startswith("switch/") for n in names)) else top
+
+
+def switch2_zip(assets, repo, open_zip):
+    """(asset, folder) of the largest Switch 2 .zip that Kefir Hub can unpack to one folder, or None."""
+    for a in sorted(assets, key=lambda a: (-a.get("size", 0), a["name"])):
+        if a["name"].lower().endswith(".zip") and (is_switch2(a["name"]) or is_switch2(repo)):
+            try:
+                with open_zip(a) as zf:
+                    folder = zip_folder([n for n in zf.namelist() if not n.endswith("/") and not n.startswith("__MACOSX/")])
+            except (Skip, zipfile.BadZipFile):
+                continue
+            if folder is not None:
+                return a, folder
+    return None
+
+
+def switch2_entry(e, release, open_zip=None):
+    """The Switch 2 build of a release as a brewstore catalog entry, or None. Kefir Hub downloads the .nro or the .zip
+    from the port's own release and checks its SHA-256, so only assets that GitHub gives a digest for are listed.
+    A bare .nro wins over a .zip."""
+    assets = [a for a in release.get("assets") or []
+              if (a.get("digest") or "").startswith("sha256:") and re.fullmatch(r"[\w.+ ()-]+", a["name"])]
+    nros = [a for a in assets if a["name"].lower().endswith(".nro")]
     # In a repo named for Switch 2 ("melonDS-NX2") the .nro is a Switch 2 build whatever its name.
     cands = [a for a in nros if is_switch2(a["name"])] or (nros if is_switch2(e["repo"]) else [])
-    if not cands:
-        return None
-    best = min(cands, key=lambda a: (-name_score(SWITCH2_RE.sub("", a["name"][:-4]), e["repo"], e["name"]),
-                                     -a.get("size", 0), a["name"]))
+    folder = None
+    if cands:
+        best = min(cands, key=lambda a: (-name_score(SWITCH2_RE.sub("", a["name"][:-4]), e["repo"], e["name"]),
+                                         -a.get("size", 0), a["name"]))
+    else:
+        best, folder = switch2_zip(assets, e["repo"], open_zip or open_remote_zip) or (None, None)
+        if best is None:
+            return None
     published = (release.get("published_at") or "")[:10]
     return {
         "name": e["name"],
@@ -312,7 +342,9 @@ def switch2_entry(e, release):
         "url": e.get("url") or f"https://github.com/{e['repo']}",
         "category": e.get("category") if e.get("category") in CATEGORIES else CATEGORY,
         "asset": best["name"],
-        "target": f"sdmc:/switch/{e['name']}",
+        # a port may look for its files in the folder the author chose
+        "target": f"sdmc:/switch/{folder.rpartition('/')[2] if folder else e['name']}",
+        **({"stripPrefix": folder + "/"} if folder else {}),
         "sha256": best["digest"][len("sha256:"):],
         "size": best.get("size", 0),
         "download_url": best["browser_download_url"],
@@ -595,8 +627,8 @@ def process_entry(e, old, store_repo, zips_dir, store_assets, switch2=None):
     """
     rel = latest_release(e["repo"])
     if switch2 is not None:
-        switch2.pop(e["name"], None)
         s2 = switch2_entry(e, rel) if rel else None
+        switch2.pop(e["name"], None)
         if s2:
             switch2[e["name"]] = s2
     if rel is None:

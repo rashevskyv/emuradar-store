@@ -145,7 +145,9 @@ A repo from a side list stays in the catalog until GitHub no longer has it. To r
 
 A file with `nx2`, `ns2`, `switch2` or `ounce` in its name is a Switch 2 build. `repo.json` never gets it.
 `switch2.json` lists such `.nro` files in the brewstore catalog format, with a direct link to the port's own
-release and its SHA-256. A Switch 2 build inside an archive is not listed.
+release and its SHA-256. If there is no such `.nro`,
+a Switch 2 `.zip` is listed: Kefir Hub unpacks the folder that holds the `.nro` (`stripPrefix`) to `target`. A `.zip`
+with files in several places, and any other archive type, is not listed.
 
 ## Single writer
 

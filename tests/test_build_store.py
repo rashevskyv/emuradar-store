@@ -314,9 +314,24 @@ def test_switch2_entry_is_a_checked_direct_download():
     got = bs.switch2_entry(e, rel("game.nro", "game-switch2.nro"))
     assert (got["asset"], got["sha256"], got["target"], got["updated"]) == ("game-switch2.nro", "a" * 64, "sdmc:/switch/game-nx", "01/12/2026")
     assert bs.switch2_entry(e, rel("game-nx-rus-switch2.nro", "game-nx-switch2.nro"))["asset"] == "game-nx-switch2.nro"
-    assert bs.switch2_entry(e, rel("game.nro", "game-switch2.zip")) is None      # Switch 1 only / not a bare .nro
+    assert bs.switch2_entry(e, rel("game.nro", "game.zip")) is None      # Switch 1 only
     assert bs.switch2_entry(e, rel("game-switch2.nro", digest=None)) is None     # nothing to check the download with
     assert bs.switch2_entry({**e, "repo": "o/game-nx2"}, rel("game.nro"))["asset"] == "game.nro"
+
+
+@pytest.mark.parametrize("members, target, prefix", [
+    (["switch/Game/", "switch/Game/g.nro", "switch/Game/data/x.bin"], "sdmc:/switch/Game", "switch/Game/"),
+    (["g.nro", "LICENSE"], "sdmc:/switch/game-nx", None),
+    (["switch/a/g.nro", "atmosphere/x"], None, None),      # files in two places
+    (["switch/g.nro"], None, None),                        # would mix with other apps
+    (["exefs/main"], None, None),
+])
+def test_switch2_zip_is_listed_with_its_folder(members, target, prefix):
+    rel = {"tag_name": "v1", "published_at": "2026-12-01T00:00:00Z",
+           "assets": [{**asset(n, 7), "digest": "sha256:" + "a" * 64} for n in ("game.nro", "game-switch2.zip")]}
+    e = {"repo": "o/game-nx", "name": "game-nx", "title": "Game"}
+    got = bs.switch2_entry(e, rel, lambda a: zipfile.ZipFile(io.BytesIO(make_zip({m: b"" for m in members}))))
+    assert (got and (got["asset"], got["target"], got.get("stripPrefix"))) == (target and ("game-switch2.zip", target, prefix))
 
 
 def test_switch2_titles_are_unique(tmp_path):
