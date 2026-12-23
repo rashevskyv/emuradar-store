@@ -7888,6 +7888,14 @@
       "description": "Recompilation Early (3DS). TriAevum-Switch v0.3.4, 11 Dec 2026"
     },
     {
+      "name": "trophynx",
+      "title": "TrophyNX (Imperius)",
+      "repo": "Imp3r1us/TrophyNX",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "ts2-xbox-nx",
       "title": "TimeSplitters 2",
       "repo": "Zumoly/ts2-xbox-nx",

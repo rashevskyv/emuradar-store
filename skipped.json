@@ -375,16 +375,6 @@
   "reason": "no published release"
  },
  {
-  "name": "jak-project-nx",
-  "repo": "fildicio/jak-project-nx",
-  "reason": "no .nro inside the archive assets"
- },
- {
-  "name": "jak-project-switch",
-  "repo": "fildicio/jak-project-switch",
-  "reason": "no .nro inside the archive assets"
- },
- {
   "name": "jc2nx",
   "repo": "Vasin228/jc2nx",
   "reason": "no published release"
