@@ -37,6 +37,22 @@ class Picking(unittest.TestCase):
         a, member, size = bs.pick_source(assets, "o/port", "port", fake_open({}))
         self.assertEqual((a["name"], member, size), ("port.nro", None, 500))
 
+    def test_switch2_builds_are_not_for_switch1(self):
+        a, _, _ = bs.pick_source([asset("cemu-nx2.nro", 900), asset("cemu.nro", 800)], "o/Cemu-nx", "cemu-nx", fake_open({}))
+        self.assertEqual(a["name"], "cemu.nro")
+        with self.assertRaisesRegex(bs.Skip, "only a Switch 2 build"):
+            bs.pick_source([asset("dkc2-ounce.nro", 900)], "o/dkc2", "dkc2", fake_open({}))
+        blobs = {"g.zip": make_zip({"g-switch2.nro": b"2" * 90, "g.nro": b"1" * 50})}
+        self.assertEqual(bs.pick_source([asset("g.zip")], "o/g", "g", fake_open(blobs))[1], "g.nro")
+        for name in ("Ounce2NX.nro", "srb2switch22.nro", "bouncemasters_nx.nro", "game-switch.nro"):
+            self.assertFalse(bs.is_switch2(name), name)
+
+    def test_small_helper_nro_does_not_hide_the_packed_game(self):
+        blobs = {"sotn-switch1.zip": make_zip({"sotn-0.8.nro": b"G" * 2000})}
+        a, member, _ = bs.pick_source([asset("sotn-check.nro", 1000), asset("sotn-switch1.zip"), asset("sotn-switch2.zip")],
+                                      "o/sotn-decomp", "sotn-decomp", fake_open(blobs))
+        self.assertEqual((a["name"], member), ("sotn-switch1.zip", "sotn-0.8.nro"))
+
     def test_nro_inside_zip(self):
         blobs = {"port.zip": make_zip({"readme.txt": b"hi", "bin/port.nro": b"N" * 40})}
         a, member, size = bs.pick_source([asset("port.zip")], "o/port", "port", fake_open(blobs))
@@ -286,6 +302,41 @@ class FilesEntry(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_switch2_entry_is_a_checked_direct_download():
+    def rel(*names, digest="sha256:" + "a" * 64):
+        return {"tag_name": "v1", "published_at": "2026-12-01T00:00:00Z",
+                "assets": [{**asset(n, 7), "digest": digest} for n in names]}
+    e = {"repo": "o/game-nx", "name": "game-nx", "title": "Game", "section": "PC"}
+    got = bs.switch2_entry(e, rel("game.nro", "game-switch2.nro"))
+    assert (got["asset"], got["sha256"], got["target"], got["updated"]) == ("game-switch2.nro", "a" * 64, "sdmc:/switch/game-nx", "01/12/2026")
+    assert bs.switch2_entry(e, rel("game.nro", "game-switch2.zip")) is None      # Switch 1 only / not a bare .nro
+    assert bs.switch2_entry(e, rel("game-switch2.nro", digest=None)) is None     # nothing to check the download with
+    assert bs.switch2_entry({**e, "repo": "o/game-nx2"}, rel("game.nro"))["asset"] == "game.nro"
+
+
+def test_switch2_titles_are_unique():
+    got = bs.switch2_list({n: {"name": n, "title": "Blur", "author": n.upper()} for n in ("b", "a")})
+    assert [e["title"] for e in got] == ["Blur", "Blur (B)"]
+
+
+def test_old_package_with_a_switch2_binary_is_built_again(monkeypatch, tmp_path):
+    monkeypatch.setattr(bs, "latest_release", lambda repo: {"tag_name": "1", "assets": [asset("x-nx2.nro", 9), asset("x.nro", 8)]})
+    monkeypatch.setattr(bs, "download", lambda url: b"NRO")
+    monkeypatch.setattr(bs, "apply_description", lambda entry, e: None)
+    old = {"name": "x", "version": "1", "download": "http://x/x.zip", "category": "port", "binary": "/switch/x/x-nx2.nro"}
+    switch2 = {"x": {"stale": 1}}
+    entry, built = bs.process_entry({"repo": "o/x", "name": "x"}, old, "o/s", str(tmp_path / "zips"), {"x.zip": "store"}, switch2)
+    assert built and entry["binary"] == "/switch/x/x.nro" and entry["download"].endswith("/store/x.zip")
+    assert switch2 == {}
+
+
+def test_new_zips_go_to_the_next_release_when_one_is_full(monkeypatch):
+    monkeypatch.setattr(bs, "TAG_LIMIT", 2)
+    have = {"a.zip": "store", "b.zip": "store"}
+    assert [bs.store_tag_for(n, have) for n in ("a", "c", "d", "e", "c")] == ["store", "store-2", "store-2", "store-3", "store-2"]
+    assert bs.store_tag_for("a", None) == "store"
 
 
 def test_unchanged_package_takes_a_new_manual_category(monkeypatch, tmp_path):

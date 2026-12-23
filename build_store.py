@@ -6,6 +6,7 @@
 
 Files written to --out (default: repo root):
     repo.json          package list in hbstore field names; committed; read by Kefir Hub
+    switch2.json       Switch 2 builds in the brewstore catalog format; committed; read by Kefir Hub on Switch 2
     skipped.json       entries with no usable Switch .nro, with the reason
     zips/<name>.zip    one mini zip per package; NOT committed, uploaded as assets of release 'store'
 
@@ -37,6 +38,8 @@ USER_AGENT = "emuradar-store-builder"
 CATEGORY = "port"
 CATEGORIES = ("port", "game", "emu", "tool", "advanced", "theme", "misc")   # manual.json may set one
 STORE_TAG = "store"
+STORE_TAGS = (STORE_TAG, "store-2", "store-3")   # GitHub allows 1000 assets per release
+TAG_LIMIT = 950
 STORE_TITLE = "Emu Radar Store packages"
 STORE_NOTES = "Rolling release with the package zips listed in repo.json. Written by the store workflow only."
 ARCHIVE_EXTS = (".7z", ".rar", ".tar", ".tgz", ".txz", ".zst", ".tar.gz", ".tar.xz", ".tar.bz2", ".tar.zst")
@@ -46,6 +49,14 @@ RANGE_BLOCK = 256 * 1024                 # read-ahead for the remote zip reader
 MAX_WAIT = 120                           # longest we sleep for the API limit before stopping
 ZIP_TIME = (1980, 1, 1, 0, 0, 0)         # fixed zip timestamps keep md5 reproducible
 UPLOAD_BATCH = 20
+
+
+# "cemu-nx2.nro", "dkc2-ounce.nro", "game-switch2.zip": built for Switch 2, does not start on Switch 1.
+SWITCH2_RE = re.compile(r"(?:^|[-_. ])(?:nx2|ns2|switch[-_ ]?2|ounce)(?=$|[-_. ])", re.I)
+
+
+def is_switch2(path):
+    return bool(SWITCH2_RE.search(path.rsplit("/", 1)[-1]))
 
 
 class Skip(Exception):
@@ -122,13 +133,16 @@ def archive_read(asset, member):
 def pick_source(assets, repo, name, open_zip):
     """Choose the .nro to ship. Returns (asset, member, size); member is None for a bare .nro.
 
-    Bare .nro assets win. Otherwise every .zip asset is listed (open_zip gives a ZipFile)
-    and its .nro members are candidates. Raises Skip with the reason when there are none.
+    Bare .nro assets win, unless all are under 1 MB with an unrelated name (a helper next to the packed game). Otherwise every
+    .zip asset is listed (open_zip gives a ZipFile) and its .nro members are candidates. Switch 2 builds
+    are never candidates. Raises Skip with the reason when there are none.
     """
+    everything, assets = assets, [a for a in assets if not is_switch2(a["name"])]
+    has_switch2 = any(a["name"].lower().endswith((".nro", ".zip", ".7z")) for a in everything if a not in assets)
     cands = [(a, None, a.get("size", 0)) for a in assets if a["name"].lower().endswith(".nro")]
     errors = []
     zips = [a for a in assets if a["name"].lower().endswith(".zip")]
-    if not cands:
+    if all(c[2] < 1024 * 1024 and not name_score(_stem(c), repo, name) for c in cands):
         for a in zips:
             try:
                 with open_zip(a) as zf:
@@ -137,7 +151,10 @@ def pick_source(assets, repo, name, open_zip):
                         if member.endswith("/") or member.startswith("__MACOSX/"):
                             continue
                         if member.lower().endswith(".nro"):
-                            cands.append((a, member, info.file_size))
+                            if is_switch2(member):
+                                has_switch2 = True
+                            else:
+                                cands.append((a, member, info.file_size))
             except Skip as e:
                 errors.append(str(e))
             except zipfile.BadZipFile:
@@ -146,12 +163,14 @@ def pick_source(assets, repo, name, open_zip):
         for a in assets:
             if a["name"].lower().endswith(UNPACK_EXTS):
                 try:
-                    cands += [(a, m, size) for m, size in archive_nros(a)]
+                    cands += [(a, m, size) for m, size in archive_nros(a) if not is_switch2(m)]
                 except Skip as e:
                     errors.append(str(e))
                 except Exception as e:  # a broken archive must not stop the run
                     errors.append(f"{a['name']}: cannot read ({type(e).__name__})")
     if not cands:
+        if has_switch2:
+            raise Skip("only a Switch 2 build")
         if zips or errors:
             raise Skip("; ".join(errors) or "no .nro inside the archive assets")
         if any(a["name"].lower().endswith(ARCHIVE_EXTS) for a in assets):
@@ -256,8 +275,47 @@ def apply_description(entry, e):
         entry["details"] = (text + platform + "\n\n" + entry.get("url", "")).strip()
 
 
-def download_url(repo, name):
-    return f"https://github.com/{repo}/releases/download/{STORE_TAG}/{name}.zip"
+def download_url(repo, name, tag=STORE_TAG):
+    return f"https://github.com/{repo}/releases/download/{tag}/{name}.zip"
+
+
+def store_tag_for(name, store_assets):
+    """The store release for a package zip: where it already is, else the first release with room."""
+    if store_assets is None:
+        return STORE_TAG
+    zip_name = f"{name}.zip"
+    if zip_name not in store_assets:
+        count = Counter(store_assets.values())
+        store_assets[zip_name] = next((t for t in STORE_TAGS if count[t] < TAG_LIMIT), STORE_TAGS[-1])
+    return store_assets[zip_name]
+
+
+def switch2_entry(e, release):
+    """The Switch 2 build of a release as a brewstore catalog entry, or None. Kefir Hub downloads the .nro from the
+    port's own release and checks its SHA-256, so only bare .nro assets that GitHub gives a digest for are listed."""
+    nros = [a for a in release.get("assets") or [] if a["name"].lower().endswith(".nro")
+            and (a.get("digest") or "").startswith("sha256:") and re.fullmatch(r"[\w.+ ()-]+", a["name"])]
+    # In a repo named for Switch 2 ("melonDS-NX2") the .nro is a Switch 2 build whatever its name.
+    cands = [a for a in nros if is_switch2(a["name"])] or (nros if is_switch2(e["repo"]) else [])
+    if not cands:
+        return None
+    best = min(cands, key=lambda a: (-name_score(a["name"][:-4], e["repo"], e["name"]), -a.get("size", 0), a["name"]))
+    published = (release.get("published_at") or "")[:10]
+    return {
+        "name": e["name"],
+        "title": e.get("title") or e["name"],
+        "author": e.get("author") or e["repo"].split("/")[0],
+        "description": e.get("description") or (f"Switch 2 port: {e['section']}" if e.get("section") else "Switch 2 port"),
+        "version": release.get("tag_name", ""),
+        "updated": datetime.strptime(published, "%Y-%m-%d").strftime("%d/%m/%Y") if published else "",
+        "url": e.get("url") or f"https://github.com/{e['repo']}",
+        "category": e.get("category") if e.get("category") in CATEGORIES else CATEGORY,
+        "asset": best["name"],
+        "target": f"sdmc:/switch/{e['name']}",
+        "sha256": best["digest"][len("sha256:"):],
+        "size": best.get("size", 0),
+        "download_url": best["browser_download_url"],
+    }
 
 
 # ---- HTTP -------------------------------------------------------------------------
@@ -435,8 +493,12 @@ def latest_release(repo):
 
 
 def store_asset_names(repo):
-    rel = api_get(f"/repos/{repo}/releases/tags/{STORE_TAG}", allow404=True)
-    return {a["name"] for a in rel.get("assets", [])} if rel else set()
+    """{zip name: tag of the store release that holds it}"""
+    out = {}
+    for tag in reversed(STORE_TAGS):
+        rel = api_get(f"/repos/{repo}/releases/tags/{tag}", allow404=True)
+        out.update({a["name"]: tag for a in rel.get("assets", [])} if rel else {})
+    return out
 
 
 # ---- files and upload -------------------------------------------------------------
@@ -453,24 +515,24 @@ def _gh(args):
     return subprocess.run(["gh", *args], capture_output=True, text=True, encoding="utf-8", errors="replace")
 
 
-def ensure_store_release(repo):
-    if _gh(["release", "view", STORE_TAG, "--repo", repo]).returncode == 0:
+def ensure_store_release(repo, tag=STORE_TAG):
+    if _gh(["release", "view", tag, "--repo", repo]).returncode == 0:
         return
-    r = _gh(["release", "create", STORE_TAG, "--repo", repo, "--title", STORE_TITLE,
+    r = _gh(["release", "create", tag, "--repo", repo, "--title", STORE_TITLE,
              "--notes", STORE_NOTES, "--latest=false"])
     if r.returncode:
-        raise RuntimeError(f"cannot create release {STORE_TAG}: {r.stderr.strip()}")
+        raise RuntimeError(f"cannot create release {tag}: {r.stderr.strip()}")
 
 
-def upload(repo, paths):
-    """Upload zips to release 'store'. Returns the set of package names that failed."""
+def upload(repo, paths, tag=STORE_TAG):
+    """Upload zips to a store release. Returns the set of package names that failed."""
     failed = set()
     for i in range(0, len(paths), UPLOAD_BATCH):
         batch = paths[i:i + UPLOAD_BATCH]
-        if _gh(["release", "upload", STORE_TAG, *batch, "--clobber", "--repo", repo]).returncode == 0:
+        if _gh(["release", "upload", tag, *batch, "--clobber", "--repo", repo]).returncode == 0:
             continue
         for p in batch:  # one bad file must not fail the batch
-            r = _gh(["release", "upload", STORE_TAG, p, "--clobber", "--repo", repo])
+            r = _gh(["release", "upload", tag, p, "--clobber", "--repo", repo])
             if r.returncode:
                 failed.add(os.path.splitext(os.path.basename(p))[0])
                 print(f"  upload failed: {os.path.basename(p)}: {r.stderr.strip()}", file=sys.stderr)
@@ -524,18 +586,25 @@ def ensure_icon(out_dir, old):
 
 # ---- run --------------------------------------------------------------------------
 
-def process_entry(e, old, store_repo, zips_dir, store_assets):
+def process_entry(e, old, store_repo, zips_dir, store_assets, switch2=None):
     """Return (entry, built). built is False when the previous entry is still good.
 
-    store_assets is the set of asset names on release 'store', or None when not uploading.
+    store_assets maps the zips on the store releases to their tag, or is None when not uploading.
+    switch2 (a dict) receives the entry's Switch 2 build, if the release has one.
     """
     rel = latest_release(e["repo"])
+    if switch2 is not None:
+        switch2.pop(e["name"], None)
+        s2 = switch2_entry(e, rel) if rel else None
+        if s2:
+            switch2[e["name"]] = s2
     if rel is None:
         raise Skip("no published release")
     tag = rel.get("tag_name") or ""
     zip_path = os.path.join(zips_dir, f"{e['name']}.zip")
     have_zip = (f"{e['name']}.zip" in store_assets) if store_assets is not None else os.path.exists(zip_path)
-    if old and old.get("version") == tag and old.get("download") and have_zip and old.get("files") == manual_files(e):
+    if old and old.get("version") == tag and old.get("download") and have_zip and old.get("files") == manual_files(e) \
+            and not is_switch2(old.get("binary", "")):   # an older run took the Switch 2 build: build again
         ensure_icon(os.path.dirname(zips_dir), old)
         if old.get("description", "").startswith("Switch port"):
             old = dict(old)
@@ -566,7 +635,7 @@ def process_entry(e, old, store_repo, zips_dir, store_assets):
         f.write(zip_bytes)
     md5 = hashlib.md5(zip_bytes).hexdigest()
     entry = repo_entry(e, rel, len(zip_bytes), len(nro_bytes), md5, "/" + path,
-                       download_url(store_repo, e["name"]))
+                       download_url(store_repo, e["name"], store_tag_for(e["name"], store_assets)))
     if manual_files(e):
         entry["files"] = manual_files(e)
     apply_description(entry, e)
@@ -584,6 +653,9 @@ def run(args):
     previous = load_previous(os.path.join(out, "repo.json"))
     store_assets = None if args.no_upload else store_asset_names(args.repo)
 
+    # A repo that cannot be checked in this run keeps its Switch 2 entry; a repo that left the catalog loses it.
+    in_catalog = {e["name"] for e in entries}
+    switch2 = {n: p for n, p in load_previous(os.path.join(out, "switch2.json")).items() if n in in_catalog}
     result, new_names, skipped = {}, set(), []
     rate_stop = None
     total = len(entries)
@@ -597,7 +669,7 @@ def run(args):
             continue
         print(f"[{i}/{total}] {name} ({e['repo']})")
         try:
-            entry, built = process_entry(e, old, args.repo, zips_dir, store_assets)
+            entry, built = process_entry(e, old, args.repo, zips_dir, store_assets, switch2)
             result[name] = entry
             if built:
                 new_names.add(name)
@@ -620,9 +692,12 @@ def run(args):
             skipped.append({"name": name, "repo": e["repo"], "reason": reason})
 
     if not args.no_upload and new_names:
-        ensure_store_release(args.repo)
-        paths = [os.path.join(zips_dir, f"{n}.zip") for n in sorted(new_names)]
-        for n in sorted(upload(args.repo, paths)):
+        failed = set()
+        for tag in sorted({store_assets[f"{n}.zip"] for n in new_names}):
+            ensure_store_release(args.repo, tag)
+            failed |= upload(args.repo, [os.path.join(zips_dir, f"{n}.zip") for n in sorted(new_names)
+                                         if store_assets[f"{n}.zip"] == tag], tag)
+        for n in sorted(failed):
             new_names.discard(n)
             old = previous.get(n)
             if old:
@@ -637,11 +712,24 @@ def run(args):
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "repo.json"), "w", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps({"packages": packages}, ensure_ascii=False, indent=1) + "\n")
+    with open(os.path.join(out, "switch2.json"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps({"packages": switch2_list(switch2)}, ensure_ascii=False, indent=1) + "\n")
     with open(os.path.join(out, "skipped.json"), "w", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(skipped, ensure_ascii=False, indent=1) + "\n")
 
     report(packages, skipped, new_names, zips_dir, out)
     return 0
+
+
+def switch2_list(entries):
+    """Sorted by name. Kefir Hub on Switch 2 lists one app per title, so a second port of a game gets its author's name."""
+    seen, out = set(), []
+    for e in (entries[n] for n in sorted(entries)):
+        if e["title"].lower() in seen:
+            e = {**e, "title": f"{e['title']} ({e['author']})"}
+        seen.add(e["title"].lower())
+        out.append(e)
+    return out
 
 
 def report(packages, skipped, built_names, zips_dir, out):
@@ -660,6 +748,7 @@ def report(packages, skipped, built_names, zips_dir, out):
     print(f"zips total: {total / 1024 / 1024:.1f} MiB in {zips_dir}")
     for size, name in sorted(sizes, reverse=True)[:5]:
         print(f"  {size / 1024 / 1024:8.2f} MiB  {name}")
+    print(f"Switch 2 builds: {len(load_previous(os.path.join(out, 'switch2.json')))}")
     print(f"written: {os.path.join(out, 'repo.json')}, {os.path.join(out, 'skipped.json')}")
 
 

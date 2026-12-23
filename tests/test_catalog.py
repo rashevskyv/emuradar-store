@@ -172,6 +172,45 @@ class Manual(unittest.TestCase):
         self.assertEqual(got["x/mine"]["section"], "Manual")
         self.assertEqual(got["o/thing"]["name"], "thing")  # the listed package keeps its name
 
+    def test_spd_takes_every_repo_of_playable_cards(self):
+        page = ('<article class="card x" data-status="released" data-repo="a/one" data-repos="a/one:5|b/two:1">'
+                '<h3>Tom &amp; Jerry <span class="sub">(Mobile)</span></h3><dt>Original</dt><dd>PS2, 2001</dd></article>'
+                '<article class="card" data-status="wip" data-repos="c/wip:1"><h3>W</h3></article>'
+                '<article class="mod-card" data-status="released" data-repos="d/mod:1"><h3>M</h3></article>')
+        rows = catalog.spd_rows(page)
+        self.assertEqual([(r["repo"], r["title"], r["section"]) for r in rows],
+                         [("a/one", "Tom & Jerry", "PS2"), ("b/two", "Tom & Jerry", "PS2")])
+
+    def test_hails_takes_only_ports_with_a_switch_build(self):
+        def port(repo, files, **kw):
+            return {"repo": repo, "runs_on": ["Switch"], "from": ["Xbox"], "stars": 5, "kind": "port", "games": [],
+                    "release": {"files": files}, **kw}
+        rows = catalog.hails_rows({"ports": [
+            port("o/a", ["a.nro"]), port("o/b", ["b-windows.zip"]), port("o/c", ["c-switch.zip"]),
+            port("o/d-nx", ["d.7z"], kind="emulator"), port("o/e", ["e.nro"], rom=True), port("o/f", ["f.nro"], gone="2026"),
+            port("o/g", ["g.nro"], stars=0), port("o/h", ["h.nro"], runs_on=[]), port("o/i", None, release=None)]})
+        self.assertEqual([r["repo"] for r in rows], ["o/a", "o/c", "o/d-nx", "o/h"])
+        self.assertEqual((rows[2]["category"], rows[2]["section"]), ("emu", "Emulators"))
+
+    def test_side_lists_never_rename_a_package(self):
+        extra = [{"title": "", "repo": "a/thing", "section": "", "version_hint": "", "list": "spd"},   # slug of o/thing
+                 {"title": "", "repo": "a/new", "section": "", "version_hint": "", "list": "hails"},   # slug of z/new
+                 {"title": "", "repo": "z/new", "section": "", "version_hint": "", "list": "hails"}]
+        cat = catalog.build_catalog(self.text, [], extra, previous=[{"repo": "z/new", "name": "new", "list": "hails"}])
+        names = {e["repo"]: e["name"] for e in cat["entries"]}
+        self.assertEqual(names, {"o/thing": "thing", "a/thing": "a-thing", "z/new": "new"})
+
+    def test_new_side_list_repo_does_not_take_an_hbstore_name(self):
+        extra = [{"title": "", "repo": "a/mgba", "section": "", "version_hint": "", "list": "hails"},
+                 {"title": "", "repo": "b/old", "section": "", "version_hint": "", "list": "hails"}]
+        cat = catalog.build_catalog("# SwitchPorts\n", [], extra, [{"repo": "b/old", "name": "old", "list": "hails"}], {"mgba", "old"})
+        self.assertEqual([e["name"] for e in cat["entries"]], ["old"])
+
+    def test_side_list_entries_stay_until_the_repo_is_gone(self):
+        previous = [{"repo": "a/x", "name": "x", "list": "hails"}, {"repo": "a/y", "name": "y", "list": "spd"},
+                    {"repo": "o/z", "name": "z"}]
+        self.assertEqual(catalog.kept_rows(previous, {"a/x"}), [{"repo": "a/y", "list": "spd"}])
+
 
 if __name__ == "__main__":
     unittest.main()

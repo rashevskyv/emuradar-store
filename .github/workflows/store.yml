@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 
-# This workflow is the only writer of catalog.json, repo.json and skipped.json.
+# This workflow is the only writer of catalog.json, repo.json, switch2.json and skipped.json.
 concurrency:
   group: store
   cancel-in-progress: false
@@ -27,7 +27,7 @@ jobs:
       - name: Install Pillow (icons) and py7zr (.7z archives)
         run: pip install pillow py7zr
 
-      - name: Build catalog.json from the SwitchPorts README
+      - name: Build catalog.json from SwitchPorts and the side lists
         run: python catalog.py
 
       - name: Build packages and upload them to release "store"
@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json repo.json skipped.json packages
+          git add catalog.json repo.json switch2.json skipped.json packages
           if git diff --cached --quiet; then
             echo "no changes"
           else

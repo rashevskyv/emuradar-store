@@ -10,11 +10,12 @@ The store ships only the `.nro` file of each port. Game files, ROMs and assets s
 
 | File | Written by | Purpose |
 |---|---|---|
-| `catalog.py` | script | Reads the SwitchPorts README and writes `catalog.json`. |
+| `catalog.py` | script | Reads the SwitchPorts README and the side lists (RecompNX, Switch Ports Daily, Port Tracker) and writes `catalog.json`. |
 | `build_store.py` | script | Reads `catalog.json`, finds the Switch build of each entry, writes `repo.json` and `skipped.json`. |
 | `manual.json` | you | Optional. Adds entries or overrides fields of parsed entries. |
 | `catalog.json` | workflow | One entry per port repo. Read by the digest bot and the radar. |
-| `repo.json` | workflow | The store. Kefir Hub reads this file. |
+| `repo.json` | workflow | The store. Kefir Hub on Switch 1 reads this file. |
+| `switch2.json` | workflow | Switch 2 builds. Kefir Hub on Switch 2 reads this file. |
 | `skipped.json` | workflow | Entries with no usable Switch `.nro`, with the reason. |
 | `.github/workflows/store.yml` | you | Runs both scripts daily and commits the three JSON files. |
 | `tests/` | you | Offline unit tests. `tests/fixtures/switchports_readme.md` is a saved copy of the README. |
@@ -127,9 +128,28 @@ changes `section` or `title` of a repo that SwitchPorts already lists.
 
 Entries are sorted by `name`. The file has no timestamp, so a diff shows only real changes.
 
+## Side lists
+
+A side list only adds repos that the SwitchPorts README does not have. It never renames a package.
+
+| List | What is taken |
+|------|---------------|
+| [RecompNX](https://github.com/CodyG0228/RecompNX) | Every repo. |
+| [Switch Ports Daily](https://starkillervv.github.io/switch-ports-daily/catalogue.html) | Every repo of a game card with a released or early build. Mods and tools are left out. |
+| [Port Tracker](https://vi.hails.app/catalog/) | Repos with 2 stars or more and a Switch build in the latest release. No ROM repos, no archived repos. |
+
+A repo from a side list stays in the catalog until GitHub no longer has it. To remove one, add it to
+`manual.json` with `"disabled": true`.
+
+## Switch 2
+
+A file with `nx2`, `ns2`, `switch2` or `ounce` in its name is a Switch 2 build. `repo.json` never gets it.
+`switch2.json` lists such `.nro` files in the brewstore catalog format, with a direct link to the port's own
+release and its SHA-256. A Switch 2 build inside an archive is not listed.
+
 ## Single writer
 
-The workflow `store.yml` is the only writer of `catalog.json`, `repo.json` and `skipped.json`.
+The workflow `store.yml` is the only writer of `catalog.json`, `repo.json`, `switch2.json` and `skipped.json`.
 Other tools (the rutracker bot, Emu Radar) only read these files. Do not edit them by hand.
 Changes to the scripts or `manual.json` go through a commit. The next run then updates the files.
 
