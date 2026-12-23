@@ -316,8 +316,11 @@ def test_switch2_entry_is_a_checked_direct_download():
     assert bs.switch2_entry({**e, "repo": "o/game-nx2"}, rel("game.nro"))["asset"] == "game.nro"
 
 
-def test_switch2_titles_are_unique():
-    got = bs.switch2_list({n: {"name": n, "title": "Blur", "author": n.upper()} for n in ("b", "a")})
+def test_switch2_titles_are_unique(tmp_path):
+    (tmp_path / "packages" / "a").mkdir(parents=True)
+    (tmp_path / "packages" / "a" / "icon.png").write_bytes(b"x")
+    got = bs.switch2_list({n: {"name": n, "title": "Blur", "author": n.upper()} for n in ("b", "a")}, str(tmp_path), "o/s")
+    assert got[0]["icon"].endswith("/o/s/main/packages/a/icon.png") and "icon" not in got[1]
     assert [e["title"] for e in got] == ["Blur", "Blur (B)"]
 
 

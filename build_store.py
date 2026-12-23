@@ -713,7 +713,7 @@ def run(args):
     with open(os.path.join(out, "repo.json"), "w", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps({"packages": packages}, ensure_ascii=False, indent=1) + "\n")
     with open(os.path.join(out, "switch2.json"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(json.dumps({"packages": switch2_list(switch2)}, ensure_ascii=False, indent=1) + "\n")
+        f.write(json.dumps({"packages": switch2_list(switch2, out, args.repo)}, ensure_ascii=False, indent=1) + "\n")
     with open(os.path.join(out, "skipped.json"), "w", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(skipped, ensure_ascii=False, indent=1) + "\n")
 
@@ -721,13 +721,16 @@ def run(args):
     return 0
 
 
-def switch2_list(entries):
-    """Sorted by name. Kefir Hub on Switch 2 lists one app per title, so a second port of a game gets its author's name."""
+def switch2_list(entries, out_dir, store_repo):
+    """Sorted by name. Kefir Hub on Switch 2 lists one app per title, so a second port of a game gets its author's name.
+    The icon is the one of the Switch 1 package, when there is one."""
     seen, out = set(), []
     for e in (entries[n] for n in sorted(entries)):
         if e["title"].lower() in seen:
             e = {**e, "title": f"{e['title']} ({e['author']})"}
         seen.add(e["title"].lower())
+        if os.path.exists(os.path.join(out_dir, "packages", e["name"], "icon.png")):
+            e = {**e, "icon": f"https://raw.githubusercontent.com/{store_repo}/main/packages/{e['name']}/icon.png"}
         out.append(e)
     return out
 
