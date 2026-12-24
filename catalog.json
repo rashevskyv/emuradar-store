@@ -1953,6 +1953,14 @@
       "list": "recompnx"
     },
     {
+      "name": "devilutionx-nx2",
+      "title": "DevilutionX NX2",
+      "repo": "cyberpunkych/DevilutionX-NX2",
+      "section": "",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "dhewm3",
       "title": "Doom 3",
       "repo": "fgsfdsfgs/dhewm3",
@@ -2466,7 +2474,7 @@
       "section": "PC",
       "version_hint": "",
       "description": "Port of the YU-RIS engine the visual novel runs on. Boot is confirmed on Switch hardware. Needs your own Japanese copy. The 1.1.0 Beta prerelease carries no assets; the card stays WIP.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "evil_within-nx",
@@ -2861,6 +2869,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "freekstyle-nx",
+      "title": "Freekstyle",
+      "repo": "AlexMonroy69/Freekstyle-NX",
+      "section": "PlayStation 2",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "freespace2_nx",
@@ -3759,6 +3775,14 @@
       "category": "port",
       "description": "Static recompilation (nfs-recompiled) of the PC original, part of the HotPursuitNX project. Needs your own PC copy of the game. Submitted by a catalogue reader (issue #6).",
       "list": "spd"
+    },
+    {
+      "name": "hp1-nx2",
+      "title": "hp1 nx2",
+      "repo": "cyberpunkych/hp1-nx2",
+      "section": "PC",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "hp2_switch",
@@ -5365,6 +5389,14 @@
       "version_hint": "",
       "category": "port",
       "description": "Switch loader for the minimalist word and number puzzle game MUL.MASH.TAB.BA.GAL.GAL. Own copy of the Android game required.",
+      "list": "spd"
+    },
+    {
+      "name": "mvlo-nx",
+      "title": "Mario vs. Luigi Online",
+      "repo": "Jonathan8520/mvlo-nx",
+      "section": "PC fan game",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -7591,6 +7623,14 @@
       "category": "port"
     },
     {
+      "name": "reww-switch",
+      "title": "Prince of Persia: Warrior Within",
+      "repo": "barelyagamer/reWW-Switch",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "rhythm-hero-nx",
       "title": "Rhythm Hero NX",
       "repo": "Alexandre-Ale/Rhythm-Hero-NX",
@@ -9280,11 +9320,27 @@
       "version_hint": "1.0.0"
     },
     {
+      "name": "switch-2048",
+      "title": "2048",
+      "repo": "TooTallNate/switch-2048",
+      "section": "Web",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "switch-artemis-launcher",
       "title": "switch artemis launcher",
       "repo": "alula/switch-artemis-launcher",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "switch-decomp-studio",
+      "title": "Switch Decomp Studio",
+      "repo": "RAZIELGOD777/Switch-Decomp-Studio",
+      "section": "",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "switch-discord-activity",
@@ -10206,6 +10262,14 @@
       "list": "spd"
     },
     {
+      "name": "transformers3dotm-nx",
+      "title": "Transformers",
+      "repo": "mzy1996/Transformers3DOTM-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "triaevum-switch",
       "title": "The Legend of Zelda: Ocarina of Time 3D",
       "repo": "JohnUzoka/TriAevum-Switch",
@@ -10221,6 +10285,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "true-crime-nyc-nx",
+      "title": "True Crime: New York City",
+      "repo": "VadimVF2312/true-crime-nyc-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "ts2-xbox-nx",
@@ -10975,10 +11047,11 @@
     },
     {
       "name": "zg-switch",
-      "title": "zg switch",
+      "title": "Sonic Riders: Zero Gravity",
       "repo": "MegaTail/zg-switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Wii",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "zombieinfection_nx",

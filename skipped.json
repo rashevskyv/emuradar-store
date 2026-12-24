@@ -225,6 +225,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "devilutionx-nx2",
+  "repo": "cyberpunkych/DevilutionX-NX2",
+  "reason": "only a Switch 2 build"
+ },
+ {
   "name": "djangohee",
   "repo": "orikami-dev/DjangoHee",
   "reason": "no .nro or .zip asset"
@@ -335,6 +340,11 @@
   "reason": "no published release"
  },
  {
+  "name": "freekstyle-nx",
+  "repo": "AlexMonroy69/Freekstyle-NX",
+  "reason": "no published release"
+ },
+ {
   "name": "fusecheck",
   "repo": "sthetix/FuseCheck",
   "reason": "no .nro inside the archive assets"
@@ -435,11 +445,6 @@
   "reason": "no published release"
  },
  {
-  "name": "hctp-nx",
-  "repo": "youlaX/hctp-nx",
-  "reason": "no published release"
- },
- {
   "name": "hekate-pro",
   "repo": "NaGaa95/hekate-pro",
   "reason": "only .rar/.zst archives: not supported"
@@ -458,6 +463,11 @@
   "name": "hotel-luigi",
   "repo": "Zexyen/Hotel-Luigi",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "hp1-nx2",
+  "repo": "cyberpunkych/hp1-nx2",
+  "reason": "only a Switch 2 build"
  },
  {
   "name": "ipswitch-megamix-patches",
@@ -1020,6 +1030,11 @@
   "reason": "no published release"
  },
  {
+  "name": "reww-switch",
+  "repo": "barelyagamer/reWW-Switch",
+  "reason": "no published release"
+ },
+ {
   "name": "ristretto",
   "repo": "PalindromicBreadLoaf/ristretto",
   "reason": "no published release"
@@ -1027,11 +1042,6 @@
  {
   "name": "road-rash-nx",
   "repo": "DevCrashDay/road-rash-nx",
-  "reason": "no published release"
- },
- {
-  "name": "rogueleadernx",
-  "repo": "digdat0/RogueLeaderNX",
   "reason": "no published release"
  },
  {
@@ -1302,6 +1312,11 @@
  {
   "name": "switch-artemis-launcher",
   "repo": "alula/switch-artemis-launcher",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "switch-decomp-studio",
+  "repo": "RAZIELGOD777/Switch-Decomp-Studio",
   "reason": "no .nro inside the archive assets"
  },
  {
