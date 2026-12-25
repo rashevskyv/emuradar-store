@@ -606,6 +606,14 @@
       "list": "spd"
     },
     {
+      "name": "bao-nx",
+      "title": "Batman: Arkham Origins",
+      "repo": "FurryLilManChild/BAO-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "barnyard-nx",
       "title": "Barnyard",
       "repo": "JohnJames29/Barnyard-NX",
@@ -736,6 +744,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "bh2002-nx",
+      "title": "Beach Head 2002",
+      "repo": "Bonanno1234/BH2002-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "bia2_nx",
@@ -1362,7 +1378,7 @@
       "section": "PC",
       "version_hint": "",
       "description": "OpenClaw / ClawSwitch Released (PC, 1997). beta4, 12 Oct 2021",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "clayjamclassic_nx",
@@ -1686,6 +1702,14 @@
       "list": "spd"
     },
     {
+      "name": "cv64-nx",
+      "title": "Castlevania 64",
+      "repo": "FurryLilManChild/cv64-nx",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "cvhd-recomp",
       "title": "cvhd-recomp",
       "repo": "rashevskyv/cvhd-recomp",
@@ -1894,6 +1918,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "demons-souls-nx",
+      "title": "Demon's Souls",
+      "repo": "liartes/demons-souls-nx",
+      "section": "PS3",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "derildx-silent-hill-decomp-nx",
@@ -2124,6 +2156,14 @@
       "list": "spd"
     },
     {
+      "name": "doomiirpg-re-nslite",
+      "title": "Doom II RPG",
+      "repo": "efimandreev0/DoomIIRPG-RE-NSLite",
+      "section": "Mobile",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "downhill-revived",
       "title": "Downhill Domination",
       "repo": "marmota94/downhill-revived",
@@ -2348,6 +2388,14 @@
       "category": "tool"
     },
     {
+      "name": "dynomite-nx",
+      "title": "Dynomite! Deluxe",
+      "repo": "Bonanno1234/Dynomite-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "earntodie2_nx",
       "title": "Earn to Die 2",
       "repo": "xflipperkast/earntodie2_nx",
@@ -2436,6 +2484,14 @@
       "list": "recompnx"
     },
     {
+      "name": "eon-nx",
+      "title": "James Bond 007: Everything or Nothing",
+      "repo": "thcolin/eon-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "eos-pro",
       "title": "EOS-Pro",
       "repo": "NaGaa95/EOS-Pro",
@@ -2500,6 +2556,22 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Static recompilation (ReXGlue, deko3d renderer). Screenshots captured on a real Switch. Needs your own Xbox 360 disc + title update. GitHub scrub find.",
+      "list": "spd"
+    },
+    {
+      "name": "f-cry4-nx",
+      "title": "Far Cry 4",
+      "repo": "plv890/F-Cry4-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "f-crybd-nx",
+      "title": "Far Cry 3: Blood Dragon",
+      "repo": "plv890/F-CryBD-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -2586,6 +2658,14 @@
       "list": "spd"
     },
     {
+      "name": "fbk-nx",
+      "title": "Yu-Gi-Oh! The Falsebound Kingdom",
+      "repo": "bgabrielescobar/fbk-nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "fc3-nx",
       "title": "Far Cry 3",
       "repo": "barbaruiva25/fc3-nx",
@@ -2643,6 +2723,14 @@
       "version_hint": "",
       "description": "Listed among the many XBLA/puzzle recomp titles.",
       "list": "recompnx"
+    },
+    {
+      "name": "fepor-nx",
+      "title": "Fire Emblem: Path of Radiance",
+      "repo": "seaman-271/fepor-nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "ff3_3d_nx",
@@ -2710,7 +2798,15 @@
       "repo": "KazekiKitten/fh1-nx",
       "section": "Xbox 360",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
+    },
+    {
+      "name": "fh1-switch",
+      "title": "Forza Horizon",
+      "repo": "ArakiW/fh1-switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "fheroes2",
@@ -2894,6 +2990,14 @@
       "category": "port",
       "description": "Listed among the other major Android loaders.",
       "list": "recompnx"
+    },
+    {
+      "name": "frwl-nx",
+      "title": "James Bond 007: From Russia with Love",
+      "repo": "thcolin/frwl-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "fulldex",
@@ -3735,6 +3839,13 @@
       "version_hint": ""
     },
     {
+      "name": "hopeops3",
+      "title": "hopeops3",
+      "repo": "hopegoblin-cr/hopeops3",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "horizon-nx",
       "title": "PC, Minecraft: Java Edition 26.3 (Horizon NX)",
       "repo": "JohnUzoka/horizon-nx",
@@ -4274,6 +4385,14 @@
       "list": "hails"
     },
     {
+      "name": "kisakcod-nx",
+      "title": "Call of Duty 4: Modern Warfare",
+      "repo": "falk/KisakCOD-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "kof2002um-nx",
       "title": "The King of Fighters 2002 Unlimited Match",
       "repo": "tbittech/kof2002um-nx",
@@ -4505,6 +4624,14 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Early/experimental, about 30 FPS, with most of the game still unchecked. Needs your own Xbox 360 game files.",
+      "list": "spd"
+    },
+    {
+      "name": "legomovie-nx",
+      "title": "The LEGO Movie Videogame",
+      "repo": "16bryxn/legomovie-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -4746,6 +4873,14 @@
       "list": "recompnx"
     },
     {
+      "name": "magi-nation-nx",
+      "title": "Magi Nation",
+      "repo": "BelmontSlayer/Magi-Nation-NX",
+      "section": "Game Boy Color",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "magicalquesttrilogy-nx",
       "title": "SNES, Disney's Magical Quest Trilogy",
       "repo": "simplePsyduck/MagicalQuestTrilogy-NX",
@@ -4830,6 +4965,14 @@
       "name": "maxpayne2_nx",
       "title": "Max Payne",
       "repo": "AshrafHanyy/maxpayne2_nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "mbaa-native-port",
+      "title": "MELTY BLOOD Actress Again Current Code",
+      "repo": "Bread1Bekon/MBAA-native-port",
       "section": "PC",
       "version_hint": "",
       "list": "spd"
@@ -5159,6 +5302,13 @@
       "list": "spd"
     },
     {
+      "name": "mk8dx-8p",
+      "title": "mk8dx 8p",
+      "repo": "TomasUribe/mk8dx-8p",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "mk9-nx",
       "title": "mk9-nx",
       "repo": "Thorhax/mk9-nx",
@@ -5191,6 +5341,14 @@
       "title": "Mortal Kombat: Deception",
       "repo": "youlaX/mkdeception-nx",
       "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "mkds-nx",
+      "title": "Mario Kart DS",
+      "repo": "sylvyrbullyt/mkds-nx",
+      "section": "Nintendo DS",
       "version_hint": "",
       "list": "spd"
     },
@@ -5537,6 +5695,14 @@
       "list": "spd"
     },
     {
+      "name": "ncaa14-nx",
+      "title": "NCAA Football 14",
+      "repo": "16bryxn/ncaa14-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "nearchuckle_nx",
       "title": "Far Cry (NearChuckle NX)",
       "repo": "artslay/NearChuckle_nx",
@@ -5586,6 +5752,14 @@
       "version_hint": "",
       "description": "Classic-era port Released (PC). ",
       "list": "recompnx"
+    },
+    {
+      "name": "new-pokepinball",
+      "title": "Pokémon Pinball: Ruby & Sapphire",
+      "repo": "ZallaxDev/new-pokepinball",
+      "section": "3DS",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "nextbeans",
@@ -5714,6 +5888,23 @@
       "list": "spd"
     },
     {
+      "name": "ngb-switch",
+      "title": "Black",
+      "repo": "JairBarco/ngb-switch",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "ngpcraft_emulator",
+      "title": "Ngpcraft emulator",
+      "repo": "Tixul/Ngpcraft_emulator",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
+    },
+    {
       "name": "nicholemattera-chocolate-doom-nx",
       "title": "Doom",
       "repo": "nicholemattera/Chocolate-Doom-NX",
@@ -5744,6 +5935,14 @@
       "section": "PS2",
       "version_hint": "",
       "description": "Early. GitHub scrub find.",
+      "list": "spd"
+    },
+    {
+      "name": "nightfire-nx",
+      "title": "James Bond 007: Nightfire",
+      "repo": "thcolin/nightfire-nx",
+      "section": "Xbox",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -7291,6 +7490,14 @@
       "list": "recompnx"
     },
     {
+      "name": "quake3-switch",
+      "title": "quake3 switch",
+      "repo": "SixSilica/quake3-switch",
+      "section": "Wii",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "quakespasmnx",
       "title": "Quake",
       "repo": "fgsfdsfgs/QuakespasmNX",
@@ -7314,6 +7521,14 @@
       "section": "PC",
       "version_hint": "",
       "description": "Engine port. Needs your own PC game files.",
+      "list": "spd"
+    },
+    {
+      "name": "ra3-nx",
+      "title": "Command & Conquer: Red Alert 3",
+      "repo": "Fishnoop/ra3-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -7478,6 +7693,14 @@
       "title": "Mario Strikers Charged",
       "repo": "markaurel13/recharged_nx",
       "section": "Wii",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "reclaw-engine",
+      "title": "Captain Claw",
+      "repo": "eHerbaciarz/reclaw-engine",
+      "section": "PC",
       "version_hint": "",
       "list": "spd"
     },
@@ -7656,6 +7879,14 @@
       "list": "spd"
     },
     {
+      "name": "rise-of-the-tomb-raider-switch",
+      "title": "Rise of the Tomb Raider",
+      "repo": "zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "ristar_nx",
       "title": "Ristar",
       "repo": "simplePsyduck/Ristar_nx",
@@ -7705,6 +7936,14 @@
       "section": "GameCube",
       "version_hint": "",
       "description": "Static recompilation (“Red Two”). Playable on retail Switch hardware in handheld at 720p, menus and lighter missions run near 60 FPS; heavy battles are still being optimised. Needs your own GSWE64 ISO/RVZ. The source ...",
+      "list": "spd"
+    },
+    {
+      "name": "roguesquadronnx",
+      "title": "Star Wars: Rogue Squadron",
+      "repo": "hardran3/roguesquadronNX",
+      "section": "N64",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -8466,6 +8705,14 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android loader · 32-bit Early (Android). v0.1.3, 20 Oct 2026",
+      "list": "spd"
+    },
+    {
+      "name": "smk-nx",
+      "title": "Super Mario Kart",
+      "repo": "sylvyrbullyt/smk-nx",
+      "section": "SNES",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -9260,6 +9507,14 @@
       "list": "recompnx"
     },
     {
+      "name": "supertux-milestone-2-multi-console",
+      "title": "SuperTux",
+      "repo": "theheroGAC/SuperTux-Milestone-2-Multi-Console",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "supertux-switch",
       "title": "SuperTux",
       "repo": "headshot2017/supertux-switch",
@@ -9517,6 +9772,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "switchfish",
+      "title": "Insaniquarium",
+      "repo": "AsmGecko/switchfish",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "switchfishing-webfishing-demo",
@@ -9826,6 +10089,14 @@
       "section": "PC",
       "version_hint": "",
       "description": "Native port. No game files included.",
+      "list": "spd"
+    },
+    {
+      "name": "the-amazing-spider-man-native-port-for-nintendo-switch",
+      "title": "The Amazing Spider-Man",
+      "repo": "kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -10175,6 +10446,14 @@
       "list": "recompnx"
     },
     {
+      "name": "tom-clancy-s-splinter-cell-gamecube-statically-recompiled-to-nintendo-switch",
+      "title": "Tom Clancy's Splinter Cell",
+      "repo": "VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "tombi-decomp",
       "title": "Tombi Decomp",
       "repo": "afsenovilla/Tombi-Decomp",
@@ -10263,11 +10542,11 @@
     },
     {
       "name": "transformers3dotm-nx",
-      "title": "Transformers",
+      "title": "Transformers: Dark of the Moon",
       "repo": "mzy1996/Transformers3DOTM-NX",
       "section": "Xbox 360",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "triaevum-switch",
@@ -10285,6 +10564,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "true-crime-nyc-gc-nx",
+      "title": "True Crime: New York City",
+      "repo": "VadimVF2312/true-crime-nyc-gc-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "true-crime-nyc-nx",
@@ -10574,6 +10861,14 @@
       "list": "spd"
     },
     {
+      "name": "vf1-recomp-nx",
+      "title": "Virtua Fighter",
+      "repo": "toniisound/vf1-recomp-nx",
+      "section": "Arcade",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "vf2-nx-modern",
       "title": "Virtua Fighter 2",
       "repo": "Thorhax/VF2-NX-Modern",
@@ -10761,6 +11056,14 @@
       "list": "recompnx"
     },
     {
+      "name": "wide-snes-nx",
+      "title": "Super Mario World",
+      "repo": "Wiredlainn-afk/wide-snes-NX",
+      "section": "SNES",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "wiicompiled-switch2",
       "title": "WiiCompiled Switch2",
       "repo": "6rimson/WiiCompiled-Switch2",
@@ -10813,6 +11116,14 @@
       "version_hint": "",
       "description": "Wolf4SDL-Switch Released (PC, 1992). 1.0-beta, 19 Aug 2018",
       "list": "recompnx"
+    },
+    {
+      "name": "wolfensteinrpg-re-nslite",
+      "title": "Wolfenstein RPG",
+      "repo": "efimandreev0/WolfensteinRPG-RE-NSLite",
+      "section": "Mobile",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "wolfensteinx360-port-switch",

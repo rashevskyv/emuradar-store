@@ -35,6 +35,11 @@
   "reason": "no published release"
  },
  {
+  "name": "bao-nx",
+  "repo": "FurryLilManChild/BAO-NX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "barnyard-nx",
   "repo": "JohnJames29/Barnyard-NX",
   "reason": "no .nro or .zip asset"
@@ -285,6 +290,11 @@
   "reason": "no published release"
  },
  {
+  "name": "eon-nx",
+  "repo": "thcolin/eon-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "eos-pro",
   "repo": "NaGaa95/EOS-Pro",
   "reason": "no published release"
@@ -305,6 +315,11 @@
   "reason": "only a Switch 2 build"
  },
  {
+  "name": "fbk-nx",
+  "repo": "bgabrielescobar/fbk-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "fc3-nx",
   "repo": "barbaruiva25/fc3-nx",
   "reason": "no published release"
@@ -312,12 +327,27 @@
  {
   "name": "fc4-nx",
   "repo": "Steammaker212/FC4-NX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "fear2-recomp",
+  "repo": "Hostility554/FEAR2-Recomp",
   "reason": "no published release"
+ },
+ {
+  "name": "fepor-nx",
+  "repo": "seaman-271/fepor-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "ffxiii-2-nx",
   "repo": "BlackDes1/FFXIII-2-NX",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "fh1-switch",
+  "repo": "ArakiW/fh1-switch",
+  "reason": "no published release"
  },
  {
   "name": "fightingnx",
@@ -342,6 +372,11 @@
  {
   "name": "freekstyle-nx",
   "repo": "AlexMonroy69/Freekstyle-NX",
+  "reason": "no published release"
+ },
+ {
+  "name": "frwl-nx",
+  "repo": "thcolin/frwl-nx",
   "reason": "no published release"
  },
  {
@@ -460,6 +495,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "hopeops3",
+  "repo": "hopegoblin-cr/hopeops3",
+  "reason": "only a Switch 2 build"
+ },
+ {
   "name": "hotel-luigi",
   "repo": "Zexyen/Hotel-Luigi",
   "reason": "no .nro inside the archive assets"
@@ -543,6 +583,11 @@
   "name": "kirby-forgotten-land-recompiled",
   "repo": "scarxity/kirby-forgotten-land-recompiled",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "kisakcod-nx",
+  "repo": "falk/KisakCOD-nx",
+  "reason": "no published release"
  },
  {
   "name": "kyujo2",
@@ -663,6 +708,11 @@
   "name": "mass-attack-nx",
   "repo": "xflipperkast/mass-attack-nx",
   "reason": "no published release"
+ },
+ {
+  "name": "mbaa-native-port",
+  "repo": "Bread1Bekon/MBAA-native-port",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "mc22nx",
@@ -790,6 +840,11 @@
   "reason": "no published release"
  },
  {
+  "name": "ngb-switch",
+  "repo": "JairBarco/ngb-switch",
+  "reason": "no published release"
+ },
+ {
   "name": "nier-recomp",
   "repo": "IamWilmar/nier-recomp",
   "reason": "no .nro or .zip asset"
@@ -798,6 +853,11 @@
   "name": "night100",
   "repo": "matthewperiut/night100",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "nightfire-nx",
+  "repo": "thcolin/nightfire-nx",
+  "reason": "no published release"
  },
  {
   "name": "nojme",
@@ -1023,6 +1083,11 @@
   "name": "raymanoriginsrecomp-switch",
   "repo": "Hihoffff/RaymanOriginsRecomp-Switch",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "reclaw-engine",
+  "repo": "eHerbaciarz/reclaw-engine",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "renut_nx_ultimate_base",
@@ -1450,8 +1515,18 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "tom-clancy-s-splinter-cell-gamecube-statically-recompiled-to-nintendo-switch",
+  "repo": "VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "transformers-war-for-cybertron-nx",
   "repo": "Aspirata/transformers-war-for-cybertron-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "true-crime-nyc-gc-nx",
+  "repo": "VadimVF2312/true-crime-nyc-gc-nx",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -1513,6 +1588,11 @@
   "name": "vestavia-hills-classic-switch",
   "repo": "MD-Wade/Vestavia-Hills-Classic-Switch",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "vf1-recomp-nx",
+  "repo": "toniisound/vf1-recomp-nx",
+  "reason": "no published release"
  },
  {
   "name": "vf4-nx",
