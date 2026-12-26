@@ -2582,5 +2582,8 @@
     "title": "Fire Emblem: Path of Radiance",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "daitama/re_tasm2-nx"
   }
 ]
