@@ -115,6 +115,11 @@
   "reason": "no published release"
  },
  {
+  "name": "call-of-cthulhu-dcote-nx",
+  "repo": "VadimVF2312/call-of-cthulhu-dcote-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "carafe",
   "repo": "carafe-nx/carafe",
   "reason": "no .nro or .zip asset"
@@ -175,6 +180,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "clos2-nx",
+  "repo": "jetstrike94/clos2-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "colony-nx",
   "repo": "Lazzarov/Colony-NX",
   "reason": "no .nro inside the archive assets"
@@ -193,11 +203,6 @@
   "name": "crimson-skies-hrr-nx",
   "repo": "falk/crimson-skies-hrr-nx",
   "reason": "no published release"
- },
- {
-  "name": "crosscraft",
-  "repo": "CrossCraft/CrossCraft",
-  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "cruisn-blast-recomp",
@@ -223,6 +228,11 @@
   "name": "ddlc-love",
   "repo": "LukeZGD/DDLC-LOVE",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "demonsoulsnx",
+  "repo": "hazevauks/DemonSoulsNX",
+  "reason": "no published release"
  },
  {
   "name": "devilmc-nx",
@@ -330,11 +340,6 @@
   "reason": "no .nro or .zip asset"
  },
  {
-  "name": "fear2-recomp",
-  "repo": "Hostility554/FEAR2-Recomp",
-  "reason": "no published release"
- },
- {
   "name": "fepor-nx",
   "repo": "seaman-271/fepor-nx",
   "reason": "no .nro or .zip asset"
@@ -407,6 +412,11 @@
  {
   "name": "genshinimpact_nx",
   "repo": "NaGaa95/genshinimpact_nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "getaway-black-monday-nx",
+  "repo": "VadimVF2312/getaway-black-monday-nx",
   "reason": "no published release"
  },
  {
@@ -497,7 +507,7 @@
  {
   "name": "hopeops3",
   "repo": "hopegoblin-cr/hopeops3",
-  "reason": "only a Switch 2 build"
+  "reason": "no published release"
  },
  {
   "name": "hotel-luigi",
@@ -902,7 +912,7 @@
  {
   "name": "nsmbw-switch-port",
   "repo": "leleletus/nsmbw-switch-port",
-  "reason": "no published release"
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "nsp-auto-installer-maker",
@@ -970,6 +980,11 @@
   "reason": "no published release"
  },
  {
+  "name": "ocarina-retuned",
+  "repo": "OTPR26/Ocarina-ReTuned",
+  "reason": "Ocarina-ReTuned-1.0.0-Linux-x86_64.tar.gz: archive over 300 MB; Ocarina-ReTuned-Linux-Toolchain-Sources.tar: archive over 300 MB"
+ },
+ {
   "name": "offline-wan-emulator",
   "repo": "TheNxtBigThing8/Offline-WAN-Emulator",
   "reason": "no .nro or .zip asset"
@@ -997,6 +1012,11 @@
  {
   "name": "p5r-android",
   "repo": "Brandon04Gonzalez/p5r-android",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "pathofradiance-nx",
+  "repo": "seaman-271/PathofRadiance-NX",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -1073,6 +1093,11 @@
   "name": "psychosw",
   "repo": "i3sey/PsychoSW",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "ra3-nx",
+  "repo": "Fishnoop/ra3-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "raging-blast-2-switch",
@@ -1262,6 +1287,11 @@
  {
   "name": "sms-switch",
   "repo": "chasem-dev/sms-switch",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "smwos-nx",
+  "repo": "Zumoly/smwos-nx",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -1478,6 +1508,11 @@
   "name": "textreaderoverlay-nx-revived",
   "repo": "chiya695/TextReaderOverlay-NX-Revived",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "the-getaway-nx",
+  "repo": "VadimVF2312/the-getaway-nx",
+  "reason": "no published release"
  },
  {
   "name": "theft4-nx",

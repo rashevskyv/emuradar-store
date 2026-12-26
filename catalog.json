@@ -245,6 +245,14 @@
       "list": "spd"
     },
     {
+      "name": "adventure-run-nx",
+      "title": "Beetle Adventure Racing",
+      "repo": "solidTensionExperiment/Adventure-Run-NX",
+      "section": "N64",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "afro-nx",
       "title": "Afro Samurai",
       "repo": "BWDB07/afro-nx",
@@ -621,6 +629,14 @@
       "version_hint": "",
       "description": "Native port based on OpenBarnyard. Tested on a Switch OLED at stock clocks: 30 FPS, 720p handheld / 1080p docked, and saves work. Needs your own PC game files. The v0.92.0 release, 12 Dec 2026, carries no assets on th...",
       "list": "spd"
+    },
+    {
+      "name": "basara-3-nx",
+      "title": "basara 3 nx",
+      "repo": "aryajf/basara-3-nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "battd_nx",
@@ -1092,6 +1108,14 @@
       "category": "port"
     },
     {
+      "name": "call-of-cthulhu-dcote-nx",
+      "title": "Call of Cthulhu: Dark Corners of the Earth",
+      "repo": "VadimVF2312/call-of-cthulhu-dcote-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "cannonball",
       "title": "OutRun (Cannonball engine)",
       "repo": "rsn8887/cannonball",
@@ -1130,6 +1154,14 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android wrapper on the 32-bit android32 runtime. Needs your own Android game files.",
+      "list": "spd"
+    },
+    {
+      "name": "cars-fast-nx",
+      "title": "Cars: Fast as Lightning",
+      "repo": "muhilhammau/Cars-Fast-nx",
+      "section": "Android",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -1386,6 +1418,14 @@
       "repo": "ChanseyIsTheBest/clayjamclassic_nx",
       "section": "Android",
       "version_hint": "1.0.0"
+    },
+    {
+      "name": "clos2-nx",
+      "title": "Castlevania: Lords of Shadow 2",
+      "repo": "jetstrike94/clos2-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "cloverpit_nx",
@@ -1921,11 +1961,19 @@
     },
     {
       "name": "demons-souls-nx",
-      "title": "Demon's Souls",
+      "title": "Demon’s Souls",
       "repo": "liartes/demons-souls-nx",
       "section": "PS3",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
+    },
+    {
+      "name": "demonsoulsnx",
+      "title": "Demon’s Souls",
+      "repo": "hazevauks/DemonSoulsNX",
+      "section": "PS3",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "derildx-silent-hill-decomp-nx",
@@ -2683,6 +2731,15 @@
       "list": "spd"
     },
     {
+      "name": "fceugx",
+      "title": "fceugx",
+      "repo": "dborth/fceugx",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
+    },
+    {
       "name": "fear-nx",
       "title": "F.E.A.R.",
       "repo": "infriker/fear-nx",
@@ -3086,7 +3143,7 @@
       "section": "Xbox",
       "version_hint": "",
       "description": "Static recompilation of the Xbox party game (x86 to C++, deko3d renderer), built on the fuzionfrenzy-recomp work. The author tested it on a real Switch (handheld): intro, menus and character select work and game-picke...",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "fzerogx-nx",
@@ -3206,6 +3263,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "getaway-black-monday-nx",
+      "title": "The Getaway: Black Monday",
+      "repo": "VadimVF2312/getaway-black-monday-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "ghostship",
@@ -3885,6 +3950,14 @@
       "version_hint": "",
       "category": "port",
       "description": "Static recompilation (nfs-recompiled) of the PC original, part of the HotPursuitNX project. Needs your own PC copy of the game. Submitted by a catalogue reader (issue #6).",
+      "list": "spd"
+    },
+    {
+      "name": "hp1-nx",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "repo": "cyberpunkych/hp1-nx",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -6326,6 +6399,14 @@
       "version_hint": "2.0.0"
     },
     {
+      "name": "ocarina-retuned",
+      "title": "The Legend of Zelda: Ocarina of Time 3D",
+      "repo": "OTPR26/Ocarina-ReTuned",
+      "section": "3DS",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "offline-wan-emulator",
       "title": "Offline WAN Emulator",
       "repo": "TheNxtBigThing8/Offline-WAN-Emulator",
@@ -6836,6 +6917,14 @@
       "repo": "TheRomeoAlfa/patchwork-nx",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "pathofradiance-nx",
+      "title": "Fire Emblem: Path of Radiance",
+      "repo": "seaman-271/PathofRadiance-NX",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
     },
     {
       "name": "pba-switch-port",
@@ -8740,11 +8829,28 @@
       "version_hint": ""
     },
     {
+      "name": "smwos-nx",
+      "title": "Spider-Man: Web of Shadows",
+      "repo": "Zumoly/smwos-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "snapback",
       "title": "snapback",
       "repo": "saulotmalo/snapback",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "snes9xgx",
+      "title": "snes9xgx",
+      "repo": "dborth/snes9xgx",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
     },
     {
       "name": "snowboardkids2-recomp-switch",
@@ -9966,6 +10072,14 @@
       "list": "spd"
     },
     {
+      "name": "tdu2-nx",
+      "title": "Test Drive Unlimited 2",
+      "repo": "YottaImoto/TDU2-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "teenyfigure_nx",
       "title": "Teen Titans GO Figure!",
       "repo": "iqbalriz/teenyfigure_nx",
@@ -10074,6 +10188,13 @@
       "version_hint": ""
     },
     {
+      "name": "th16-switch",
+      "title": "th16 switch",
+      "repo": "saekaze/th16-switch",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "th17-switch",
       "title": "Touhou 17: Wily Beast and Weakest Creature",
       "repo": "saekaze/th17-switch",
@@ -10096,6 +10217,14 @@
       "title": "The Amazing Spider-Man",
       "repo": "kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch",
       "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "the-getaway-nx",
+      "title": "The Getaway",
+      "repo": "VadimVF2312/the-getaway-nx",
+      "section": "PS2",
       "version_hint": "",
       "list": "spd"
     },
@@ -10817,6 +10946,15 @@
       "version_hint": "",
       "description": "Switch player port for Virtual Boy Wario Land. Own copy of the Virtual Boy game required.",
       "list": "spd"
+    },
+    {
+      "name": "vbagx",
+      "title": "vbagx",
+      "repo": "dborth/vbagx",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
     },
     {
       "name": "vcmi_nx",

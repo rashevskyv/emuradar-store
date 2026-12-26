@@ -241,6 +241,23 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/dolphin-nx/icon.png"
   },
   {
+   "name": "fear2-recomp",
+   "title": "FEAR2 Recomp",
+   "author": "Hostility554",
+   "description": "Switch 2 port",
+   "version": "v0.2.0",
+   "updated": "24/12/2026",
+   "url": "https://github.com/Hostility554/FEAR2-Recomp",
+   "category": "port",
+   "asset": "FEAR2-switch2-v0.2.0.zip",
+   "target": "sdmc:/switch/fear2",
+   "stripPrefix": "switch/fear2/",
+   "sha256": "b3b8226343c6a2e3222fb1909fe48ae7ebee5d10cd695e28fc6554fafed7e8a7",
+   "size": 28614738,
+   "download_url": "https://github.com/Hostility554/FEAR2-Recomp/releases/download/v0.2.0/FEAR2-switch2-v0.2.0.zip",
+   "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/fear2-recomp/icon.png"
+  },
+  {
    "name": "ff3_3d_nx",
    "title": "Final Fantasy III 3D Remake",
    "author": "NaGaa95",
@@ -449,21 +466,6 @@
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/hl2_nx/icon.png"
   },
   {
-   "name": "hopeops3",
-   "title": "hopeops3",
-   "author": "hopegoblin-cr",
-   "description": "Switch 2 port",
-   "version": "v0.5.1",
-   "updated": "24/12/2026",
-   "url": "https://github.com/hopegoblin-cr/hopeops3",
-   "category": "port",
-   "asset": "bo3-nx2.nro",
-   "target": "sdmc:/switch/hopeops3",
-   "sha256": "4d9c814a5637b68cde1a78d7d570f141a41c28bf34420dff1eebf1ef5d1b897e",
-   "size": 1326124,
-   "download_url": "https://github.com/hopegoblin-cr/hopeops3/releases/download/v0.5.1/bo3-nx2.nro"
-  },
-  {
    "name": "hp1-nx2",
    "title": "hp1 nx2",
    "author": "cyberpunkych",
@@ -597,15 +599,15 @@
    "title": "melonDS NX2",
    "author": "Clutch0011",
    "description": "Switch 2 port: DS",
-   "version": "v3.0",
-   "updated": "13/12/2026",
+   "version": "v4.0",
+   "updated": "25/12/2026",
    "url": "https://github.com/Clutch0011/melonDS-NX2",
    "category": "port",
    "asset": "melonDS-NX2.nro",
    "target": "sdmc:/switch/melonds-nx2",
-   "sha256": "7aa04f5fcd3e47bf7ed9c4091f3ed27fe46402b8ba42104cdc51b1ad94330d62",
-   "size": 21530150,
-   "download_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v3.0/melonDS-NX2.nro"
+   "sha256": "8c30236bebc2c4c6b06a18bc8941ddd13c2b90f20c3013f63c2d82ec569fd592",
+   "size": 21603878,
+   "download_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.0/melonDS-NX2.nro"
   },
   {
    "name": "nfshp2_switch_port",
