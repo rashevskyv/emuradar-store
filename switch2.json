@@ -599,15 +599,15 @@
    "title": "melonDS NX2",
    "author": "Clutch0011",
    "description": "Switch 2 port: DS",
-   "version": "v4.0",
-   "updated": "25/12/2026",
+   "version": "v4.1",
+   "updated": "26/12/2026",
    "url": "https://github.com/Clutch0011/melonDS-NX2",
    "category": "port",
    "asset": "melonDS-NX2.nro",
    "target": "sdmc:/switch/melonds-nx2",
-   "sha256": "8c30236bebc2c4c6b06a18bc8941ddd13c2b90f20c3013f63c2d82ec569fd592",
-   "size": 21603878,
-   "download_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.0/melonDS-NX2.nro"
+   "sha256": "2c249ccc6748cdfddd607560521454e52b6d655d536dffc3f353e2ee019ad6ca",
+   "size": 21616166,
+   "download_url": "https://github.com/Clutch0011/melonDS-NX2/releases/download/v4.1/melonDS-NX2.nro"
   },
   {
    "name": "nfshp2_switch_port",

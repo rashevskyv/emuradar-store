@@ -585,6 +585,14 @@
       "list": "hails"
     },
     {
+      "name": "bakugandotc-nx",
+      "title": "Bakugan: Defenders of the Core",
+      "repo": "notrealryan/bakugandotc-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "baldi_nx",
       "title": "baldi",
       "repo": "ChanseyIsTheBest/baldi_nx",
@@ -760,6 +768,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "bh2000-nx",
+      "title": "Beach Head 2000",
+      "repo": "GreenieSparkles/BH2000-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "bh2002-nx",
@@ -1128,6 +1144,14 @@
       "name": "cannonball-nx",
       "title": "OutRun (Cannonball engine)",
       "repo": "lantus/cannonball-nx",
+      "section": "Arcade",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "cannonball-nx-modern",
+      "title": "OutRun (Cannonball engine)",
+      "repo": "Thorhax/Cannonball-NX-Modern",
       "section": "Arcade",
       "version_hint": "",
       "list": "spd"
@@ -2494,7 +2518,7 @@
       "section": "NDS",
       "version_hint": "",
       "description": "Unverified: native decompilation port. The releases ship a Switch build, but the project itself says that build is tested in emulators only, hardware verification is still pending. Needs your own ROM.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "eldritch",
@@ -2530,6 +2554,14 @@
       "version_hint": "",
       "description": "Classic-era port Released (PC). ",
       "list": "recompnx"
+    },
+    {
+      "name": "enslaved-nx",
+      "title": "Enslaved: Odyssey to the West",
+      "repo": "BlackDes1/Enslaved-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "eon-nx",
@@ -2659,6 +2691,14 @@
       "list": "spd"
     },
     {
+      "name": "fable-nx",
+      "title": "Fable: The Lost Chapters",
+      "repo": "ip-xc/fable-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "fallout-ce-switch",
       "title": "Fallout CE",
       "repo": "ryandeering/fallout-ce-switch",
@@ -2671,6 +2711,14 @@
       "repo": "ryandeering/fallout2-ce-switch",
       "section": "PC",
       "version_hint": "1.1.1"
+    },
+    {
+      "name": "familyguy-nx",
+      "title": "Family Guy: Back to the Multiverse",
+      "repo": "16bryxn/familyguy-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "farcry3-nx",
@@ -2816,6 +2864,14 @@
       "repo": "NaGaa95/ff4tay_nx",
       "section": "Android",
       "version_hint": "1.0.1"
+    },
+    {
+      "name": "ff7-recomp-nx",
+      "title": "Final Fantasy VII",
+      "repo": "zakthompson/ff7-recomp-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "ffd2_nx",
@@ -4013,6 +4069,14 @@
       "list": "spd"
     },
     {
+      "name": "ico-nx",
+      "title": "Ico",
+      "repo": "thcolin/ico-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "ilomilo-nx",
       "title": "ilomilo",
       "repo": "ChanseyIsTheBest/ilomilo-nx",
@@ -4481,6 +4545,14 @@
       "section": "PC",
       "version_hint": "",
       "description": "engine reimplementation in Rust (Horizon, by the Horizon Team) · latest build: KoHaku743 fork, v2.2.2, 26 Nov 2026, the release ships horizon.nro · fork of JohnUzoka's original Switch port · 60 FPS since v1.2.0 via th...",
+      "list": "spd"
+    },
+    {
+      "name": "konoko-nx",
+      "title": "Oni",
+      "repo": "DaemonArchangel/Konoko-NX",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -5252,6 +5324,14 @@
       "list": "spd"
     },
     {
+      "name": "mf2_nx",
+      "title": "Mafia II",
+      "repo": "recomp-nx/mf2_nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "mgr-nx-deko",
       "title": "mgr-nx-deko",
       "repo": "tuancapoo/mgr-nx-deko",
@@ -5264,6 +5344,14 @@
       "name": "mgrr-nx",
       "title": "Metal Gear Rising: Revengeance",
       "repo": "malinkin-s/mgrr-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "mgsgz-recomp",
+      "title": "Metal Gear Solid V: Ground Zeroes",
+      "repo": "davidwstt/mgsgz-recomp",
       "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
@@ -6085,7 +6173,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Source-only port with no releases. So far it has been tested in an emulator only, never on hardware.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "ns2jb-modloader",
@@ -6101,6 +6189,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "nsmbds-nx",
+      "title": "New Super Mario Bros. DS",
+      "repo": "xflipperkast/nsmbds-nx",
+      "section": "Nintendo DS",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "nsmbud-recomp",
@@ -6815,7 +6911,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Listed among the many XBLA/puzzle recomp titles.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "palindromicbreadloaf-armsx2-nx",
@@ -6891,9 +6987,9 @@
       "name": "paperboat-switch-port",
       "title": "Paper Mario",
       "repo": "Angle-Brackets/PaperBoat-Switch-Port",
-      "section": "Nintendo 64",
+      "section": "N64",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "papersplease_nx",
@@ -6924,7 +7020,8 @@
       "repo": "seaman-271/PathofRadiance-NX",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "list": "spd"
     },
     {
       "name": "pba-switch-port",
@@ -7032,6 +7129,14 @@
       "list": "spd"
     },
     {
+      "name": "pes18-nx",
+      "title": "Pro Evolution Soccer 2018",
+      "repo": "JohnJames29/PES18-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "pes21_nx",
       "title": "PES 2021 (eFootball PES 2021 Mobile)",
       "repo": "Ibnuard/pes21_nx",
@@ -7081,7 +7186,7 @@
       "section": "NDS",
       "version_hint": "",
       "description": "Per its README it boots and plays on real hardware with a software renderer at stock clocks, using your own clean USA DS dump.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "pharaoh_cleopatra-nx",
@@ -7287,6 +7392,14 @@
       "list": "spd"
     },
     {
+      "name": "pop-ww-nx",
+      "title": "Prince of Persia: Warrior Within",
+      "repo": "themperr0r/pop-ww-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "porpoise",
       "title": "porpoise",
       "repo": "PalindromicBreadLoaf/porpoise",
@@ -7319,7 +7432,7 @@
       "section": "PC",
       "version_hint": "",
       "description": "Postal Switch Released (PC, 1997). v1.0, 25 May 2018",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "pou_nx",
@@ -7360,6 +7473,14 @@
       "repo": "NextendoNetwork/Prelude-Nextendo",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "preynx",
+      "title": "Prey",
+      "repo": "hazevauks/PreyNX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "project-dam-nx-old",
@@ -7722,6 +7843,14 @@
       "title": "The Amazing Spider-Man",
       "repo": "daitama/re_tasm-nx",
       "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "re_tasm2-nx",
+      "title": "The Amazing Spider-Man 2",
+      "repo": "daitama/re_tasm2-nx",
+      "section": "Android",
       "version_hint": "",
       "list": "spd"
     },
@@ -8529,6 +8658,14 @@
       "category": "port"
     },
     {
+      "name": "shinobi-switch",
+      "title": "Shinobi",
+      "repo": "dimadibil1337-a11y/Shinobi-Switch",
+      "section": "PS2",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "shipwright",
       "title": "Zelda: Ocarina of Time, Ship of Harkinian",
       "repo": "HarbourMasters/Shipwright",
@@ -9167,6 +9304,14 @@
       "list": "spd"
     },
     {
+      "name": "soulsacrificedelta-switch",
+      "title": "Soul Sacrifice Delta",
+      "repo": "Solari0225/SoulSacrificeDelta-Switch",
+      "section": "PS Vita",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "spacecadetpinball-nx",
       "title": "Space Cadet",
       "repo": "averne/SpaceCadetPinball-NX",
@@ -9269,6 +9414,14 @@
       "list": "spd"
     },
     {
+      "name": "spoileralert-nx",
+      "title": "Spoiler Alert",
+      "repo": "Bonanno1234/SpoilerAlert-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "spongebob-nx",
       "title": "SpongeBob SquarePants: Plankton's Robotic Revenge",
       "repo": "iqbalriz/spongebob-nx",
@@ -9284,6 +9437,14 @@
       "version_hint": "",
       "description": "csskillbad/Spongebob_movie-switch, SwitchPorts now lists it as v1.0.0 (merged 2026-11-16), but its repo still has no GitHub release or tags (rechecked 16 Nov 2026), so it stays unverified. Not counted as a released port.",
       "list": "spd"
+    },
+    {
+      "name": "sports-collection-nx",
+      "title": "Wii Sports",
+      "repo": "youlaX/sports-collection-nx",
+      "section": "Wii",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "srb2-switch",
@@ -9414,6 +9575,15 @@
       "version_hint": "",
       "description": "Switch port of the ASCII art auto RPG Stone Story RPG. Own copy of the Android game required.",
       "list": "spd"
+    },
+    {
+      "name": "storm_switch",
+      "title": "STORM SWITCH",
+      "repo": "ReiKatari/STORM_SWITCH",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
     },
     {
       "name": "street-nx",
@@ -10532,6 +10702,14 @@
       "list": "spd"
     },
     {
+      "name": "tlou-nx",
+      "title": "The Last of Us Remastered",
+      "repo": "LoLrD/tlou-nx",
+      "section": "PS4",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "tmc",
       "title": "The Legend of Zelda: The Minish Cap",
       "repo": "HayatoG/tmc",
@@ -11510,6 +11688,14 @@
       "version_hint": "",
       "description": "The repo docs record a real-hardware boot, the runtime starts and the guest entry point is reached, with decoder bugs fixed afterwards; gameplay is not proven yet.",
       "list": "recompnx"
+    },
+    {
+      "name": "zombieshooter-nx",
+      "title": "Zombie Shooter",
+      "repo": "bonanno1234/zombieshooter-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "zombievilleusa2_nx",

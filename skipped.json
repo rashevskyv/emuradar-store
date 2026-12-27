@@ -55,6 +55,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "bh2000-nx",
+  "repo": "GreenieSparkles/BH2000-NX",
+  "reason": "no published release"
+ },
+ {
   "name": "bigtheftnx-4",
   "repo": "TheGabr0-AI/BigTheftNX-4",
   "reason": "no published release"
@@ -300,6 +305,11 @@
   "reason": "no published release"
  },
  {
+  "name": "enslaved-nx",
+  "repo": "BlackDes1/Enslaved-NX",
+  "reason": "no published release"
+ },
+ {
   "name": "eon-nx",
   "repo": "thcolin/eon-nx",
   "reason": "no published release"
@@ -313,6 +323,11 @@
   "name": "euphoria-switch",
   "repo": "syhily/euphoria-switch",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "fable-nx",
+  "repo": "ip-xc/fable-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "farcry3-nx",
@@ -343,6 +358,11 @@
   "name": "fepor-nx",
   "repo": "seaman-271/fepor-nx",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "ff7-recomp-nx",
+  "repo": "zakthompson/ff7-recomp-nx",
+  "reason": "error: OSError: Truncated File Read"
  },
  {
   "name": "ffxiii-2-nx",
@@ -492,7 +512,7 @@
  {
   "name": "hekate-pro",
   "repo": "NaGaa95/hekate-pro",
-  "reason": "only .rar/.zst archives: not supported"
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "helltaker-switch",
@@ -518,6 +538,11 @@
   "name": "hp1-nx2",
   "repo": "cyberpunkych/hp1-nx2",
   "reason": "only a Switch 2 build"
+ },
+ {
+  "name": "ico-nx",
+  "repo": "thcolin/ico-nx",
+  "reason": "no published release"
  },
  {
   "name": "ipswitch-megamix-patches",
@@ -597,6 +622,11 @@
  {
   "name": "kisakcod-nx",
   "repo": "falk/KisakCOD-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "konoko-nx",
+  "repo": "DaemonArchangel/Konoko-NX",
   "reason": "no published release"
  },
  {
@@ -742,6 +772,11 @@
  {
   "name": "mgrr-nx",
   "repo": "malinkin-s/mgrr-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "mgsgz-recomp",
+  "repo": "davidwstt/mgsgz-recomp",
   "reason": "no published release"
  },
  {
@@ -895,6 +930,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "nsmbds-nx",
+  "repo": "xflipperkast/nsmbds-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "nsmbud-recomp",
   "repo": "morthbeb9786/NSMBUD-Recomp",
   "reason": "no .nro inside the archive assets"
@@ -1045,6 +1085,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "pes18-nx",
+  "repo": "JohnJames29/PES18-NX",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "pharaoh_cleopatra-nx",
   "repo": "lsyymmilo/Pharaoh_Cleopatra-NX",
   "reason": "no published release"
@@ -1070,6 +1115,11 @@
   "reason": "no published release"
  },
  {
+  "name": "pop-ww-nx",
+  "repo": "themperr0r/pop-ww-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "port0r",
   "repo": "jacquesdupontd/port0r",
   "reason": "no .nro or .zip asset"
@@ -1077,6 +1127,11 @@
  {
   "name": "prelude-nextendo",
   "repo": "NextendoNetwork/Prelude-Nextendo",
+  "reason": "no published release"
+ },
+ {
+  "name": "preynx",
+  "repo": "hazevauks/PreyNX",
   "reason": "no published release"
  },
  {
@@ -1117,11 +1172,6 @@
  {
   "name": "renut_nx_ultimate_base",
   "repo": "ChanseyIsTheBest/renut_nx_ultimate_base",
-  "reason": "no published release"
- },
- {
-  "name": "reww-switch",
-  "repo": "barelyagamer/reWW-Switch",
   "reason": "no published release"
  },
  {
@@ -1380,6 +1430,11 @@
   "reason": "no published release"
  },
  {
+  "name": "storm_switch",
+  "repo": "ReiKatari/STORM_SWITCH",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "street12-nx",
   "repo": "JohnJames29/Street12-NX",
   "reason": "no .nro inside the archive assets"
@@ -1527,7 +1582,7 @@
  {
   "name": "thug2-nx",
   "repo": "ip-xc/thug2-nx",
-  "reason": "no published release"
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "tico-melonds",
@@ -1542,6 +1597,11 @@
  {
   "name": "tkdr-nx",
   "repo": "Erikssen04/tkdr-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "tlou-nx",
+  "repo": "LoLrD/tlou-nx",
   "reason": "no .nro or .zip asset"
  },
  {
