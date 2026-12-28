@@ -131,6 +131,14 @@
       "list": "spd"
     },
     {
+      "name": "abgonx",
+      "title": "Angry Birds Go!",
+      "repo": "WarriorCrystal/ABGoNX",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "abreloaded_nx",
       "title": "Angry Birds Reloaded",
       "repo": "aks796/abreloaded_nx",
@@ -324,6 +332,14 @@
       "title": "Alien Shooter",
       "repo": "Bonanno1234/AlienShooter-NX",
       "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "alteredbeast-nx",
+      "title": "Altered Beast",
+      "repo": "youlaX/alteredbeast-nx",
+      "section": "PS2",
       "version_hint": "",
       "list": "spd"
     },
@@ -692,6 +708,14 @@
       "list": "spd"
     },
     {
+      "name": "bdd3-nx",
+      "title": "Brazilian Drug Dealer 3",
+      "repo": "Bizzerowasnotavailable/bdd3-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "beat-banger-switch",
       "title": "Beat Banger",
       "repo": "Emil283498/beat-banger-switch",
@@ -986,6 +1010,14 @@
       "list": "spd"
     },
     {
+      "name": "brazuca-nx",
+      "title": "2014 FIFA World Cup Brazil",
+      "repo": "xsaja/brazuca-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "brendongl-blur-nx",
       "title": "Blur",
       "repo": "brendongl/blur-nx",
@@ -1178,6 +1210,14 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android wrapper on the 32-bit android32 runtime. Needs your own Android game files.",
+      "list": "spd"
+    },
+    {
+      "name": "carlnx",
+      "title": "Grand Theft Auto: San Andreas",
+      "repo": "Holymagi/CarlNX",
+      "section": "PS2",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -1966,7 +2006,15 @@
       "version_hint": "",
       "category": "port",
       "description": "Static recompilation Released · early (Xbox). v1.0.0",
-      "list": "recompnx"
+      "list": "spd"
+    },
+    {
+      "name": "defjamhd_nx",
+      "title": "Def Jam: Fight for NY",
+      "repo": "markaurel13/defjamHD_nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "dekopon",
@@ -2384,6 +2432,14 @@
       "list": "spd"
     },
     {
+      "name": "dungeon-defenders-recomp",
+      "title": "Dungeon Defenders",
+      "repo": "bgabrielescobar/dungeon-defenders-recomp",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "dungeonhunter2_nx",
       "title": "Dungeon Hunter 2",
       "repo": "iqbalriz/dungeonhunter2_nx",
@@ -2695,6 +2751,14 @@
       "title": "Fable: The Lost Chapters",
       "repo": "ip-xc/fable-nx",
       "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "fallenleaf",
+      "title": "Animal Crossing: New Leaf",
+      "repo": "defaultdotcfg/FallenLeaf",
+      "section": "Nintendo 3DS",
       "version_hint": "",
       "list": "spd"
     },
@@ -4121,12 +4185,28 @@
       "list": "spd"
     },
     {
+      "name": "invizimalstlknx",
+      "title": "Invizimals: The Lost Kingdom",
+      "repo": "WarriorCrystal/InvizimalsTLKNX",
+      "section": "PS3",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "ioq3",
       "title": "Quake III Arena",
       "repo": "fgsfdsfgs/ioq3",
       "section": "PC",
       "version_hint": "",
       "description": "Ioquake3-nx Early (PC, 1999). v0.3.0-nx, 18 Sep 2019",
+      "list": "spd"
+    },
+    {
+      "name": "iortcw",
+      "title": "Return to Castle Wolfenstein",
+      "repo": "capsterx-switch/iortcw",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -4234,7 +4314,7 @@
       "version_hint": "",
       "category": "port",
       "description": "Note on the fildicio releases: the v.1.1.4-Beta-deko3D release carries extractor archives only; the NROs were last included in v.1.1.3 and v.1.1.2. All three games bootable, native .nro, 540p/720p internal; beta NROs ...",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "jak-project-switch",
@@ -4243,6 +4323,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "jak-switch-port",
+      "title": "Jak and Daxter: The Precursor Legacy",
+      "repo": "Ahmadsouri/jak-switch-port",
+      "section": "PS2",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "jazz2",
@@ -4348,6 +4436,14 @@
       "list": "spd"
     },
     {
+      "name": "juiced2-nx",
+      "title": "Juiced 2: Hot Import Nights",
+      "repo": "EN07Z/juiced2-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "julius",
       "title": "Caesar III",
       "repo": "rsn8887/julius",
@@ -4355,6 +4451,14 @@
       "version_hint": "",
       "description": "Julius reimplementation + Augustus mod Released (PC, 1998). 2023–2025",
       "list": "recompnx"
+    },
+    {
+      "name": "k-race-2001-remastered",
+      "title": "K-Race 2001",
+      "repo": "Bonanno1234/K-Race-2001-Remastered",
+      "section": "Arcade",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "kaidrop",
@@ -4512,6 +4616,14 @@
       "repo": "scarxity/kirby-forgotten-land-recompiled",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "kirbyairride-nx",
+      "title": "Kirby Air Ride",
+      "repo": "dimadibil1337-a11y/KirbyAirRide-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "kirikiroid2-nx",
@@ -4789,6 +4901,14 @@
       "list": "spd"
     },
     {
+      "name": "liberty-auto-4-deko3d",
+      "title": "GTA IV",
+      "repo": "WINDY-WINDWARD/liberty-auto-4-deko3d",
+      "section": "PS3/Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "libultraship-switch",
       "title": "libultraship",
       "repo": "PalindromicBreadLoaf/libultraship-switch",
@@ -5032,6 +5152,14 @@
       "section": "SNES",
       "version_hint": "",
       "description": "GitHub scrub find, in none of the master catalogues",
+      "list": "spd"
+    },
+    {
+      "name": "magicjourneyremake-pc-switch-android-ios",
+      "title": "Magic Journey",
+      "repo": "Bonanno1234/MagicJourneyRemake-PC-Switch-Android-IOS",
+      "section": "Arcade",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -6518,6 +6646,14 @@
       "list": "spd"
     },
     {
+      "name": "onimusha3-nx",
+      "title": "Onimusha 3: Demon Siege",
+      "repo": "youlaX/onimusha3-nx",
+      "section": "PS2",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "onscripter-nx",
       "title": "ONScripter NX",
       "repo": "clamintus/ONScripter-NX",
@@ -6761,7 +6897,15 @@
       "section": "PC",
       "version_hint": "",
       "description": "OpenRCT2 Released (PC, 2002). v1.06, 24 Apr 2021; new build Wander-Eule Sep 2026",
-      "list": "recompnx"
+      "list": "spd"
+    },
+    {
+      "name": "openrct2-switch",
+      "title": "RollerCoaster Tycoon 2",
+      "repo": "Wander-Eule/OpenRCT2-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "openshiina",
@@ -7483,6 +7627,14 @@
       "list": "spd"
     },
     {
+      "name": "primetrilogynx",
+      "title": "Metroid Prime: Trilogy",
+      "repo": "jrigdon1/PrimeTrilogyNX",
+      "section": "Wii",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "project-dam-nx-old",
       "title": "N64, GoldenEye 007",
       "repo": "christphe/project-dam-nx-old",
@@ -7529,6 +7681,14 @@
       "title": "Thunder Force V",
       "repo": "DanimanX/ProjectGauntlet",
       "section": "Saturn",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
+      "name": "projecttenshin",
+      "title": "ProjectTenshin",
+      "repo": "DanimanX/ProjectTenshin",
+      "section": "Xbox",
       "version_hint": "",
       "list": "hails"
     },
@@ -7708,13 +7868,21 @@
       "list": "hails"
     },
     {
+      "name": "quakespasm-nx-modern",
+      "title": "Quake",
+      "repo": "Thorhax/Quakespasm-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "quakespasmnx",
       "title": "Quake",
       "repo": "fgsfdsfgs/QuakespasmNX",
       "section": "PC",
       "version_hint": "",
       "description": "NXQuake (TyrQuake); QuakespasmNX; Thorhax Modern Released (PC, 1996). 2018–2026",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "r-drg-switch-hero",
@@ -7839,6 +8007,22 @@
       "category": "port"
     },
     {
+      "name": "rct1-sw",
+      "title": "RollerCoaster Tycoon",
+      "repo": "victorgrodriguesm7/rct1-sw",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "re-dozer",
+      "title": "Drill Dozer",
+      "repo": "lemasterxar5/re-dozer",
+      "section": "Game Boy Advance",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "re_tasm-nx",
       "title": "The Amazing Spider-Man",
       "repo": "daitama/re_tasm-nx",
@@ -7955,6 +8139,14 @@
       "version_hint": "0.1.0"
     },
     {
+      "name": "redriver2nx",
+      "title": "Driver 2",
+      "repo": "Dex793/REDriver2NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "reflex909-2ship2harkinian-switch",
       "title": "2ship2harkinian Switch",
       "repo": "reflex909/2ship2harkinian-Switch",
@@ -8061,7 +8253,8 @@
       "repo": "ChanseyIsTheBest/revolt_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "list": "spd"
     },
     {
       "name": "reww-switch",
@@ -8246,7 +8439,7 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android loader · 64-bit Released (Android). 64-bit Android wave",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "rvgl_nx",
@@ -8314,7 +8507,7 @@
       "section": "PS2",
       "version_hint": "",
       "description": "The Switch port began as NaGaa95's ProjectCane (v0.5.0); that repo is gone and the project has moved into SafeHouse.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "saintsrow-nx",
@@ -8771,6 +8964,14 @@
       "list": "spd"
     },
     {
+      "name": "skate-3-rust-engine-nx",
+      "title": "Skate 3",
+      "repo": "JohnUzoka/skate-3-rust-engine-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "skate3-nx2",
       "title": "Skate 3",
       "repo": "irolup/skate3-nx2",
@@ -8785,7 +8986,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Rust engine.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "skate3recomp_nx",
@@ -8793,7 +8994,7 @@
       "repo": "SubterraneanHomesickAyan/skate3recomp_nx",
       "section": "Xbox 360",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "slay-the-spire-2",
@@ -8934,6 +9135,14 @@
       "list": "spd"
     },
     {
+      "name": "smbr-nx",
+      "title": "Super Mario Bros. Remastered",
+      "repo": "toniisound/smbr-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "smk-nx",
       "title": "Super Mario Kart",
       "repo": "sylvyrbullyt/smk-nx",
@@ -8999,6 +9208,14 @@
       "list": "spd"
     },
     {
+      "name": "softpal-rs",
+      "title": "softpal rs",
+      "repo": "xmoezzz/softpal-rs",
+      "section": "",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "solarus",
       "title": "Zelda fangames via Solarus",
       "repo": "capsterx/solarus",
@@ -9058,6 +9275,22 @@
       "version_hint": "1.3.0"
     },
     {
+      "name": "sonic-cd-2011-switchedition",
+      "title": "Sonic CD (2011)",
+      "repo": "LittlePlanetCD/Sonic-CD-2011-SwitchEdition",
+      "section": "Mobile/RSDK",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "sonic-heroes-recomp",
+      "title": "Sonic Heroes",
+      "repo": "teclilla18/sonic-heroes-recomp",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "sonic-mania-decompilation",
       "title": "Sonic Mania (decomp)",
       "repo": "RSDKModding/Sonic-Mania-Decompilation",
@@ -9098,6 +9331,14 @@
       "section": "GameCube",
       "version_hint": "",
       "description": "Recompilation Early (GameCube). RidersRebuilt v0.14.4, 12 Dec 2026, release ships SonicRiders-Switch-Setup-v0.14.4.zip",
+      "list": "spd"
+    },
+    {
+      "name": "sonic-time-twisted-for-switch",
+      "title": "Sonic Time Twisted",
+      "repo": "ninjaclub2/sonic-time-twisted-for-switch",
+      "section": "PC fangame",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -9142,7 +9383,8 @@
       "repo": "aks796/sonic_allstars_nx",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "list": "spd"
     },
     {
       "name": "sonic_r_nx",
@@ -9388,12 +9630,28 @@
       "list": "spd"
     },
     {
+      "name": "spidermandc-nx",
+      "title": "Spider-Man",
+      "repo": "FurryLilManChild/SpidermanDC-NX",
+      "section": "Dreamcast",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "spidermonkey-nx",
       "title": "Spidermonkey NX",
       "repo": "souldbminerr/spidermonkey-NX",
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "splatterhouse-nx",
+      "title": "Splatterhouse",
+      "repo": "youlaX/splatterhouse-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "splintercellconviction_nx",
@@ -9444,7 +9702,7 @@
       "repo": "youlaX/sports-collection-nx",
       "section": "Wii",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "srb2-switch",
@@ -9622,6 +9880,13 @@
       "list": "spd"
     },
     {
+      "name": "stremibrew",
+      "title": "StremiBrew",
+      "repo": "xsaja/StremiBrew",
+      "section": "",
+      "version_hint": ""
+    },
+    {
       "name": "strikers",
       "title": "Super Mario Strikers",
       "repo": "new-coke/strikers",
@@ -9696,6 +9961,14 @@
       "repo": "delsonazevedo/Super-Mario-World-Remastered-Plus-Switch",
       "section": "Android",
       "version_hint": "*released*"
+    },
+    {
+      "name": "super-methane-brothers",
+      "title": "Super Methane Brothers",
+      "repo": "carstene1ns/super-methane-brothers",
+      "section": "Amiga",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "super-odyssey-pc-recomp",
@@ -9804,6 +10077,14 @@
       "title": "Stardew Valley",
       "repo": "zxkzxx/SVPC-NX",
       "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "svr2007-nx",
+      "title": "WWE SmackDown vs. Raw 2007",
+      "repo": "seaman-271/SvR2007-NX",
+      "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
     },
@@ -10112,6 +10393,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "switchquake",
+      "title": "Quake",
+      "repo": "Rinnegatamante/SwitchQuake",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "switchromm",
@@ -10710,6 +10999,14 @@
       "list": "spd"
     },
     {
+      "name": "tlou-recomp",
+      "title": "The Last of Us Remastered",
+      "repo": "davidwstt/tlou-recomp",
+      "section": "PS4",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "tmc",
       "title": "The Legend of Zelda: The Minish Cap",
       "repo": "HayatoG/tmc",
@@ -10848,6 +11145,14 @@
       "list": "spd"
     },
     {
+      "name": "transformers2rotf-nx",
+      "title": "Transformers: Revenge of the Fallen",
+      "repo": "mzy1996/Transformers2ROTF-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "transformers3dotm-nx",
       "title": "Transformers: Dark of the Moon",
       "repo": "mzy1996/Transformers3DOTM-NX",
@@ -10862,6 +11167,14 @@
       "section": "3DS",
       "version_hint": "",
       "description": "Recompilation Early (3DS). TriAevum-Switch v0.3.4, 11 Dec 2026",
+      "list": "spd"
+    },
+    {
+      "name": "triplane-turmoil",
+      "title": "Triplane Turmoil",
+      "repo": "sergiou87/triplane-turmoil",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -11448,6 +11761,14 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Static recompilation of the Xbox 360 version of Raven’s 2009 Wolfenstein, a different game from Wolfenstein 3D, which has its own entry in §04. Needs your own copy of the game; no game files are included.",
+      "list": "spd"
+    },
+    {
+      "name": "wonders-beyond-switch",
+      "title": "PokéPark 2: Wonders Beyond",
+      "repo": "InoriAizawa/Wonders-Beyond-Switch",
+      "section": "Wii",
+      "version_hint": "",
       "list": "spd"
     },
     {
