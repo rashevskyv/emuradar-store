@@ -646,15 +646,15 @@
    "title": "nx2 brerun",
    "author": "byizmysh",
    "description": "Switch 2 port",
-   "version": "v1.2",
-   "updated": "20/12/2026",
+   "version": "v1.3",
+   "updated": "28/12/2026",
    "url": "https://github.com/byizmysh/nx2-brerun",
    "category": "port",
-   "asset": "nx2-brerun-v1.2.nro",
+   "asset": "nx2-brerun-v1.3.nro",
    "target": "sdmc:/switch/nx2-brerun",
-   "sha256": "82e6fa676515c6c83ea8d934745431b6ab4c2adf75d97859fb26e4140edd74da",
-   "size": 41525164,
-   "download_url": "https://github.com/byizmysh/nx2-brerun/releases/download/v1.2/nx2-brerun-v1.2.nro",
+   "sha256": "674404e41a9d0a0956811d5a8c181803848c3c5962b1ce50bf041b95cae1946c",
+   "size": 37801900,
+   "download_url": "https://github.com/byizmysh/nx2-brerun/releases/download/v1.3/nx2-brerun-v1.3.nro",
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/nx2-brerun/icon.png"
   },
   {
@@ -833,6 +833,21 @@
    "size": 20528591,
    "download_url": "https://github.com/NaGaa95/swordigo_nx/releases/download/1.0.3/swordigo_nx2.nro",
    "icon": "https://raw.githubusercontent.com/rashevskyv/emuradar-store/main/packages/swordigo_nx/icon.png"
+  },
+  {
+   "name": "tdu2-nx2",
+   "title": "TDU2 NX2",
+   "author": "vFxMz",
+   "description": "Switch 2 port: Xbox 360",
+   "version": "0.3.5",
+   "updated": "27/12/2026",
+   "url": "https://github.com/vFxMz/TDU2-NX2",
+   "category": "port",
+   "asset": "TDU2-NX2.nro",
+   "target": "sdmc:/switch/tdu2-nx2",
+   "sha256": "ec9111092c53c211b799f24794d771bfbc6f6d7b8f521d0f654c747464b9c968",
+   "size": 117047508,
+   "download_url": "https://github.com/vFxMz/TDU2-NX2/releases/download/0.3.5/TDU2-NX2.nro"
   },
   {
    "name": "tf2_nx",

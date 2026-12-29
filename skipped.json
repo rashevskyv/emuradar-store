@@ -390,6 +390,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "flappy-bird-nintendo-switch-port",
+  "repo": "Sarkilex/Flappy-Bird-Nintendo-Switch-port",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "fnia-nx",
   "repo": "Bizzerowasnotavailable/fnia-nx",
   "reason": "no published release"
@@ -465,9 +470,19 @@
   "reason": "no published release"
  },
  {
+  "name": "god-of-war-ii-native-port",
+  "repo": "Waffle565/God-Of-War-II-Native-Port",
+  "reason": "no published release"
+ },
+ {
   "name": "gracemeria-nx",
   "repo": "Wivi2013/gracemeria-nx",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "gt4-switch-native-port-micleachristian",
+  "repo": "radicalten/gt4-switch-native-port-MicleaChristian",
+  "reason": "no published release"
  },
  {
   "name": "gtav-nx",
@@ -620,6 +635,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "kartpadnx",
+  "repo": "KawaiiBunga/KartPadNX",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "keyx",
   "repo": "TOM-BadEN/KeyX",
   "reason": "no .nro inside the archive assets"
@@ -700,6 +720,11 @@
   "reason": "no published release"
  },
  {
+  "name": "lego-movie-nx",
+  "repo": "makaka393/lego-movie-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "lego-pirates-nx",
   "repo": "derzhivkurse/lego-pirates-nx",
   "reason": "no published release"
@@ -732,6 +757,11 @@
  {
   "name": "lsfg-nx",
   "repo": "PalindromicBreadLoaf/lsfg-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "lvns3-decomp",
+  "repo": "760194962/lvns3-decomp",
   "reason": "no published release"
  },
  {
@@ -795,6 +825,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "melee-nx-netplay",
+  "repo": "rkoh46/Melee-NX-NetPlay",
+  "reason": "only .rar/.zst archives: not supported"
+ },
+ {
   "name": "melonds-nx2",
   "repo": "Clutch0011/melonDS-NX2",
   "reason": "only a Switch 2 build"
@@ -807,6 +842,11 @@
  {
   "name": "mgsgz-recomp",
   "repo": "davidwstt/mgsgz-recomp",
+  "reason": "no published release"
+ },
+ {
+  "name": "mgsv-gz-switch-research",
+  "repo": "MYusufY/mgsv-gz-switch-research",
   "reason": "no published release"
  },
  {
@@ -828,6 +868,11 @@
   "name": "minercraft-switch1",
   "repo": "cagatay179/minercraft-switch1",
   "reason": "no published release"
+ },
+ {
+  "name": "mkda-gc-switch",
+  "repo": "IamEric06/mkda-gc-switch",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "mkdeception-nx",
@@ -962,7 +1007,7 @@
  {
   "name": "nsmbds-nx",
   "repo": "xflipperkast/nsmbds-nx",
-  "reason": "no published release"
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "nsmbud-recomp",
@@ -1072,6 +1117,16 @@
  {
   "name": "openbonk-nx",
   "repo": "falk/openbonk-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "opennow-switch",
+  "repo": "OpenCloudGaming/OpenNOW-Switch",
+  "reason": "no published release"
+ },
+ {
+  "name": "opentestdriveunlimited-switch",
+  "repo": "BulatReznik/OpenTestDriveUnlimited-Switch",
   "reason": "no published release"
  },
  {
@@ -1298,6 +1353,11 @@
   "name": "seedsow-fs-kaihen",
   "repo": "Malev0/seedsow-fs-kaihen",
   "reason": "no published release"
+ },
+ {
+  "name": "segasonic-port",
+  "repo": "cheviman/segasonic-port",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "serious-engine",
@@ -1625,9 +1685,14 @@
   "reason": "no published release"
  },
  {
+  "name": "tdu2-nx2",
+  "repo": "vFxMz/TDU2-NX2",
+  "reason": "only a Switch 2 build"
+ },
+ {
   "name": "terrabuilder-nx",
   "repo": "JohnUzoka/terrabuilder-nx",
-  "reason": "no .nro or .zip asset"
+  "reason": "only .rar/.zst archives: not supported"
  },
  {
   "name": "textreaderoverlay-nx-revived",
@@ -1703,6 +1768,11 @@
   "name": "ts2-xbox-nx",
   "repo": "Zumoly/ts2-xbox-nx",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "ts3nx",
+  "repo": "barbaruiva25/TS3NX",
+  "reason": "no published release"
  },
  {
   "name": "tsfp-xbox-nx",

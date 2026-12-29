@@ -696,7 +696,8 @@
       "repo": "delsonazevedo/BattleShip-Switch",
       "section": "Manual",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "list": "spd"
     },
     {
       "name": "battleshipnx",
@@ -1433,6 +1434,14 @@
       "list": "spd"
     },
     {
+      "name": "circleshoot-nx",
+      "title": "Zuma",
+      "repo": "SebastianArevalo94/CircleShoot-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "clanbomber2-nintendo-switch-port",
       "title": "ClanBomber 2",
       "repo": "Mayo0x0/Clanbomber2-Nintendo-Switch-Port",
@@ -1625,6 +1634,14 @@
       "section": "Wii",
       "version_hint": "",
       "description": "Static recompilation to a native Switch .nro. Needs your own US WiiWare WAD.",
+      "list": "spd"
+    },
+    {
+      "name": "coolpool-nx",
+      "title": "3D Ultra Cool Pool",
+      "repo": "Bonanno1234/CoolPool-NX",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -2986,6 +3003,14 @@
       "list": "spd"
     },
     {
+      "name": "fh2-recompiled-nx",
+      "title": "Forza Horizon 2",
+      "repo": "santiagax99/fh2-recompiled-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "fheroes2",
       "title": "Heroes of Might & Magic II",
       "repo": "ihhub/fheroes2",
@@ -3015,6 +3040,14 @@
       "title": "FirefoNX",
       "repo": "Nathantendo/FirefoNX",
       "section": "PC",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
+      "name": "flappy-bird-nintendo-switch-port",
+      "title": "Flappy Bird Nintendo Switch port",
+      "repo": "Sarkilex/Flappy-Bird-Nintendo-Switch-port",
+      "section": "",
       "version_hint": "",
       "list": "hails"
     },
@@ -3434,13 +3467,21 @@
       "list": "hails"
     },
     {
+      "name": "god-of-war-ii-native-port",
+      "title": "God of War II",
+      "repo": "Waffle565/God-Of-War-II-Native-Port",
+      "section": "PS Vita",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "godfather-nx",
       "title": "The Godfather",
       "repo": "CYBERPUNK20/godfather-nx",
       "section": "Xbox",
       "version_hint": "",
       "description": "Static recompilation Released · early (Xbox). v1.0.2, 13 Nov 2026",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "goemon64recomp-nx",
@@ -3573,6 +3614,22 @@
       "section": "PS2",
       "version_hint": "",
       "description": "Static recompilation (GT4Recomp fork, deko3d renderer in progress). The current main port is GT4-revisited: switch-v1.1 (11 Dec 2026) ships gt4r-switch-1.1.zip and gt4r.nro, and the Spec II build updated to switch-spe...",
+      "list": "spd"
+    },
+    {
+      "name": "gt4-revisited-switch",
+      "title": "Gran Turismo 4",
+      "repo": "ArakiW/GT4-revisited-Switch",
+      "section": "PS2",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "gt4-switch-native-port-micleachristian",
+      "title": "Gran Turismo 4",
+      "repo": "radicalten/gt4-switch-native-port-MicleaChristian",
+      "section": "PS2",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -4517,6 +4574,14 @@
       "version_hint": ""
     },
     {
+      "name": "kartpadnx",
+      "title": "Wii, Mario Kart Wii",
+      "repo": "KawaiiBunga/KartPadNX",
+      "section": "Wii",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "katamari-nx",
       "title": "Beautiful Katamari",
       "repo": "ChanseyIsTheBest/katamari-nx",
@@ -4622,6 +4687,14 @@
       "title": "Kirby Air Ride",
       "repo": "dimadibil1337-a11y/KirbyAirRide-NX",
       "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "kirigiriso-sw",
+      "title": "Kirigiri Sou",
+      "repo": "Vencedo666/kirigiriso-sw",
+      "section": "PC",
       "version_hint": "",
       "list": "spd"
     },
@@ -4858,6 +4931,14 @@
       "list": "spd"
     },
     {
+      "name": "lego-movie-nx",
+      "title": "The LEGO Movie Videogame",
+      "repo": "makaka393/lego-movie-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "lego-pirates-nx",
       "title": "LEGO Pirates of the Caribbean",
       "repo": "derzhivkurse/lego-pirates-nx",
@@ -5065,6 +5146,14 @@
       "version_hint": "",
       "category": "port",
       "description": "Switch loader for the fan made Mario minigame collection Level UP: Mario's Minigames Mayhem. Own copy of the Android fan game required.",
+      "list": "spd"
+    },
+    {
+      "name": "lvns3-decomp",
+      "title": "To Heart",
+      "repo": "760194962/lvns3-decomp",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -5375,6 +5464,14 @@
       "list": "spd"
     },
     {
+      "name": "megabonk-port",
+      "title": "Megabonk",
+      "repo": "megakip/megabonk-port",
+      "section": "PC / Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "megaman64recomp-nx",
       "title": "Mega Man 64",
       "repo": "adumah/MegaMan64Recomp-NX",
@@ -5423,6 +5520,14 @@
       "section": "GameCube",
       "version_hint": "",
       "description": "Recompilation Early (GameCube). Melee-NX 0.2.5-beta, 7 Oct 2026, pre-release, ships melee-nx.nro",
+      "list": "spd"
+    },
+    {
+      "name": "melee-nx-netplay",
+      "title": "Super Smash Bros. Melee",
+      "repo": "rkoh46/Melee-NX-NetPlay",
+      "section": "GameCube",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -5480,6 +5585,14 @@
       "name": "mgsgz-recomp",
       "title": "Metal Gear Solid V: Ground Zeroes",
       "repo": "davidwstt/mgsgz-recomp",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "mgsv-gz-switch-research",
+      "title": "Metal Gear Solid V: Ground Zeroes",
+      "repo": "MYusufY/mgsv-gz-switch-research",
       "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
@@ -5606,6 +5719,13 @@
       "category": "port",
       "description": "Mortal Kombat Komplete Edition (MK9).",
       "list": "spd"
+    },
+    {
+      "name": "mkda-gc-switch",
+      "title": "mkda gc switch",
+      "repo": "IamEric06/mkda-gc-switch",
+      "section": "",
+      "version_hint": ""
     },
     {
       "name": "mkda-nx",
@@ -6044,11 +6164,11 @@
     },
     {
       "name": "new-pokepinball",
-      "title": "Pokémon Pinball: Ruby & Sapphire",
+      "title": "Pokémon Pinball: Ruby and Sapphire",
       "repo": "ZallaxDev/new-pokepinball",
-      "section": "3DS",
+      "section": "GBA",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "nextbeans",
@@ -6931,6 +7051,14 @@
       "section": "PC",
       "version_hint": "",
       "description": "Switch port of the freeware troll platformer also known as Cat Mario.",
+      "list": "spd"
+    },
+    {
+      "name": "opentestdriveunlimited-switch",
+      "title": "Test Drive Unlimited",
+      "repo": "BulatReznik/OpenTestDriveUnlimited-Switch",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -7969,7 +8097,7 @@
       "version_hint": "",
       "category": "port",
       "description": "The Wind Waker (GameCube) port, our fork: file mods, Ukrainian translation support, analog camera. Bring your own game files.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "rawgl",
@@ -8129,7 +8257,7 @@
       "section": "GameCube",
       "version_hint": "",
       "description": "Work in progress. Per its docs the Switch build is proven in an emulator; real-hardware play is not yet stated. Needs your own GameCube disc image.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "redriver2-switch",
@@ -8217,6 +8345,13 @@
       "name": "renut_nx_ultimate_base",
       "title": "renut nx ultimate base",
       "repo": "ChanseyIsTheBest/renut_nx_ultimate_base",
+      "section": "",
+      "version_hint": ""
+    },
+    {
+      "name": "replicantdragoon",
+      "title": "ReplicantDragoon",
+      "repo": "DanimanX/ReplicantDragoon",
       "section": "",
       "version_hint": ""
     },
@@ -8407,6 +8542,14 @@
       "section": "Nintendo 64",
       "version_hint": "",
       "description": "Recompilation Released · playable (N64). v1.0.1, 19 Nov 2026",
+      "list": "spd"
+    },
+    {
+      "name": "rsdkv2-decompilation-switch",
+      "title": "Sonic Nexus",
+      "repo": "LittlePlanetCD/RSDKv2-Decompilation-Switch",
+      "section": "PC fangame",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -8704,6 +8847,22 @@
       "section": "Arcade",
       "version_hint": "",
       "description": "Standalone port Released (Arcade, 1993). v1.0.0, 11 Oct 2026",
+      "list": "spd"
+    },
+    {
+      "name": "segasonic-port",
+      "title": "SegaSonic the Hedgehog",
+      "repo": "cheviman/segasonic-port",
+      "section": "Arcade",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "segasonic-recompiled",
+      "title": "SegaSonic the Hedgehog",
+      "repo": "UnseenSonic/segasonic-recompiled",
+      "section": "Arcade",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -9268,6 +9427,14 @@
       "list": "spd"
     },
     {
+      "name": "sonic-4-episode-1-definitive-edition-recompiled",
+      "title": "sonic 4 episode 1 definitive edition recompiled",
+      "repo": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "section": "PS3",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "sonic-cd-11-decompilation",
       "title": "Sonic CD",
       "repo": "heyjoeway/Sonic-CD-11-Decompilation",
@@ -9775,6 +9942,14 @@
       "list": "spd"
     },
     {
+      "name": "starroll-nx",
+      "title": "Mario Party",
+      "repo": "Yirr777/StarRoll-NX",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "status-monitor-overlay",
       "title": "Status-Monitor-Overlay",
       "repo": "ppkantorski/Status-Monitor-Overlay",
@@ -9868,7 +10043,7 @@
       "section": "Xbox",
       "version_hint": "",
       "description": "Static recompilation Released · early (Xbox). ",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "streetv2-nx",
@@ -10520,7 +10695,7 @@
       "version_hint": "",
       "category": "port",
       "description": "Android loader · 32-bit Released (Android). 32-bit Android wave, Sep–Oct 2026",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "tdu-nx",
@@ -10537,6 +10712,14 @@
       "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
+    },
+    {
+      "name": "tdu2-nx2",
+      "title": "TDU2 NX2",
+      "repo": "vFxMz/TDU2-NX2",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "teenyfigure_nx",
@@ -10584,6 +10767,14 @@
       "list": "spd"
     },
     {
+      "name": "tenchuxx360-port-switch",
+      "title": "Tenchu Z",
+      "repo": "ipungsx/tenchuXx360-Port-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "tenchuzx360-port-switch",
       "title": "Tenchu Z",
       "repo": "ipungsx/tenchuZx360-Port-Switch",
@@ -10598,7 +10789,7 @@
       "section": "PC",
       "version_hint": "",
       "description": "Includes a mod loader (terrabuilder-nx).",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "terrordrome-switch",
@@ -11047,7 +11238,7 @@
       "section": "PC",
       "version_hint": "",
       "description": "From-scratch SDL2 reimplementation of Leaf's LVNS3 engine. The scenario already plays, backgrounds, event CGs, sprites, the script interpreter, choices and CD music/SFX, but save/load, the title screen and the album a...",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "tom-clancy-s-splinter-cell-gamecube-statically-recompiled-to-nintendo-switch",
@@ -11209,6 +11400,14 @@
       "version_hint": "",
       "description": "Static recompilation tested on a real Switch in handheld mode: boot, intro, menus, profiles and saves work, Arcade and Story modes play, and gyro aim works. A build-13 prerelease followed on 13 Dec 2026 with no assets...",
       "list": "recompnx"
+    },
+    {
+      "name": "ts3nx",
+      "title": "The Sims 3",
+      "repo": "barbaruiva25/TS3NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "tsfp-xbox-nx",
@@ -11706,7 +11905,7 @@
       "section": "PS1",
       "version_hint": "",
       "description": "Static recompilation Released (PS1). wipeout-rewrite, Jul 2026",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "wireguard-nx",
@@ -11738,13 +11937,21 @@
       "list": "spd"
     },
     {
+      "name": "wolf4sdl-nx-modern",
+      "title": "Wolfenstein 3D",
+      "repo": "Thorhax/Wolf4SDL-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "wolf4sdl-switch",
       "title": "Wolfenstein 3D",
       "repo": "keeganatorr/Wolf4SDL-Switch",
       "section": "PC",
       "version_hint": "",
       "description": "Wolf4SDL-Switch Released (PC, 1992). 1.0-beta, 19 Aug 2018",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "wolfensteinrpg-re-nslite",
@@ -12069,7 +12276,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Listed among the many XBLA/puzzle recomp titles.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "zumasrevenge-nx",
