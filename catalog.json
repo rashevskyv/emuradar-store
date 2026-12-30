@@ -309,7 +309,8 @@
       "repo": "adumah/alice-nx",
       "section": "Digest",
       "version_hint": "",
-      "category": "port"
+      "category": "port",
+      "list": "spd"
     },
     {
       "name": "alien-shooter-nx",
@@ -331,6 +332,14 @@
       "name": "alienshooter-nx",
       "title": "Alien Shooter",
       "repo": "Bonanno1234/AlienShooter-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "alienshooter2-nx",
+      "title": "Alien Shooter 2: Reloaded",
+      "repo": "Bonanno1234/AlienShooter2-NX",
       "section": "PC",
       "version_hint": "",
       "list": "spd"
@@ -1061,6 +1070,14 @@
       "category": "port"
     },
     {
+      "name": "bse_rebombed_nx",
+      "title": "BombSquad",
+      "repo": "aks796/bse_rebombed_nx",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "btd5_nx",
       "title": "Bloons TD 5 Mobile",
       "repo": "ChanseyIsTheBest/btd5_nx",
@@ -1157,10 +1174,26 @@
       "category": "port"
     },
     {
+      "name": "cachalote",
+      "title": "cachalote",
+      "repo": "Olmectron/cachalote",
+      "section": "3DS",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "call-of-cthulhu-dcote-nx",
       "title": "Call of Cthulhu: Dark Corners of the Earth",
       "repo": "VadimVF2312/call-of-cthulhu-dcote-nx",
       "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "call-of-duty-zombies-switch",
+      "title": "Call of Duty: Black Ops Zombies",
+      "repo": "zqzhuhai-commits/Call-of-Duty-Zombies-Switch",
+      "section": "Android",
       "version_hint": "",
       "list": "spd"
     },
@@ -1237,6 +1270,14 @@
       "version_hint": "",
       "description": "Earlier builds boot on a physical Switch to the title screen, load an offline world and render the full first-person scene with working movement, camera, pause menu and controller input; frame rate on hardware is stil...",
       "list": "recompnx"
+    },
+    {
+      "name": "castlevania-nx",
+      "title": "Castlevania: Symphony of the Night",
+      "repo": "Surmavanick/castlevania-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "castlevania-rebirth-recomp-switch",
@@ -1349,7 +1390,7 @@
       "version_hint": "",
       "category": "port",
       "description": "Listed in the 2026 Sega recomps.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "chaostheory-nx",
@@ -1516,6 +1557,14 @@
       "list": "hails"
     },
     {
+      "name": "cod-boz-arm64-nx",
+      "title": "Call of Duty: Black Ops Zombies",
+      "repo": "seamusduncmcgrath/cod-boz-arm64-nx",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "cod-nx",
       "title": "Call of Duty (2003) + United Offensive (czn999)",
       "repo": "cznn999/cod-nx",
@@ -1584,6 +1633,14 @@
       "list": "spd"
     },
     {
+      "name": "color-splash-nx",
+      "title": "Paper Mario: Color Splash",
+      "repo": "BlackDes1/Color-Splash-NX",
+      "section": "Wii U",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "colorsheep_nx",
       "title": "Color Sheep",
       "repo": "ChanseyIsTheBest/colorsheep_nx",
@@ -1606,7 +1663,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Static recompilation · ReXGlue Released · early (Xbox 360). ",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "condemned2bsx360-port-switch",
@@ -1618,6 +1675,14 @@
       "list": "recompnx"
     },
     {
+      "name": "condemnedcox360-port-switch",
+      "title": "Condemned: Criminal Origins",
+      "repo": "ipungsx/condemnedCOx360-Port-Switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "conker-lr-recomp",
       "title": "Conker: Live & Reloaded",
       "repo": "rashevskyv/conker-lr-recomp",
@@ -1625,7 +1690,23 @@
       "version_hint": "",
       "category": "port",
       "details": "Conker: Live & Reloaded (Xbox), statically recompiled. You need your own unpacked retail NTSC (North America) disc in sdmc:/switch/clx/game/ (default.xbe inside). Start with title takeover: hold R while you open a game, then pick this app in hbmenu. The first start compiles shaders and can stutter; let it finish.",
-      "list": "hails"
+      "list": "spd"
+    },
+    {
+      "name": "conker-nx",
+      "title": "Conker: Live & Reloaded",
+      "repo": "bluecyborg-dev/conker-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "conkerlr-nx",
+      "title": "Conker: Live & Reloaded",
+      "repo": "ip-xc/conkerlr-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "contra-rebirth-recomp-switch",
@@ -2075,6 +2156,22 @@
       "list": "spd"
     },
     {
+      "name": "descent1-nx-modern",
+      "title": "Descent",
+      "repo": "Thorhax/Descent1-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "descent2-nx-modern",
+      "title": "Descent II",
+      "repo": "Thorhax/Descent2-NX-Modern",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "destinia-nx",
       "title": "Destinia",
       "repo": "malinkin-s/destinia-nx",
@@ -2089,6 +2186,14 @@
       "repo": "alexart878/dethrace-switch",
       "section": "PC",
       "version_hint": "1.1"
+    },
+    {
+      "name": "dethrace-switch-fw21",
+      "title": "Carmageddon",
+      "repo": "jackazz86/dethrace-switch-fw21",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "deusexgo_nx",
@@ -2145,6 +2250,14 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Xbox 360 static recompilation, in alpha. It reaches single-player gameplay on Switch but is not yet stable. Your own Xbox 360 copy is required.",
+      "list": "spd"
+    },
+    {
+      "name": "dink-smallwood-switch",
+      "title": "Dink Smallwood",
+      "repo": "type0labs-dev/dink-smallwood-switch",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -2335,6 +2448,14 @@
       "version_hint": "1.0.6"
     },
     {
+      "name": "driftdroid",
+      "title": "Mario Kart Wii",
+      "repo": "dorPXP/driftdroid",
+      "section": "Wii",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "drmariomania_nx",
       "title": "Dr. Mario Mania",
       "repo": "delsonazevedo/drmariomania_nx",
@@ -2367,7 +2488,7 @@
       "version_hint": "",
       "category": "emu",
       "description": "Same author as the Dead Space port above.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "ds2_switch",
@@ -2522,7 +2643,15 @@
       "section": "PC",
       "version_hint": "",
       "description": "DXX Switch / DXX-Rebirth; Thorhax Modern builds.",
-      "list": "recompnx"
+      "list": "spd"
+    },
+    {
+      "name": "dxx-rebirth-switch",
+      "title": "Descent",
+      "repo": "ClusterM/dxx-rebirth-switch",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "dynarmic-nx",
@@ -2912,9 +3041,9 @@
     },
     {
       "name": "fepor-nx",
-      "title": "Fire Emblem: Path of Radiance",
+      "title": "fepor nx",
       "repo": "seaman-271/fepor-nx",
-      "section": "GameCube",
+      "section": "",
       "version_hint": "",
       "list": "spd"
     },
@@ -2945,6 +3074,14 @@
       "repo": "NaGaa95/ff4tay_nx",
       "section": "Android",
       "version_hint": "1.0.1"
+    },
+    {
+      "name": "ff6advance-nx",
+      "title": "ff6advance nx",
+      "repo": "douugr/ff6advance-nx",
+      "section": "Game Boy Advance",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "ff7-recomp-nx",
@@ -3117,6 +3254,14 @@
       "list": "recompnx"
     },
     {
+      "name": "fnr3-nx",
+      "title": "Fight Night Round 3",
+      "repo": "xsaja/fnr3-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "fnv-nx",
       "title": "Fallout: New Vegas",
       "repo": "CypherNoodle/FNV-NX",
@@ -3175,6 +3320,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "fr3-switch",
+      "title": "Ford Racing 3",
+      "repo": "ArakiW/FR3-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "freekstyle-nx",
@@ -3348,6 +3501,14 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android wrapper for the 32-bit Android build.",
+      "list": "spd"
+    },
+    {
+      "name": "gangstarrio_nx",
+      "title": "Gangstar Rio: City of Saints",
+      "repo": "Hellmic33/gangstarrio_nx",
+      "section": "Android",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -4144,6 +4305,14 @@
       "section": "PC",
       "version_hint": "",
       "list": "hails"
+    },
+    {
+      "name": "hp2-nx",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "repo": "cyberpunkych/hp2-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "hp2_switch",
@@ -5289,6 +5458,14 @@
       "list": "spd"
     },
     {
+      "name": "mario-teaches-typing-nx",
+      "title": "Mario Teaches Typing",
+      "repo": "Bonanno1234/Mario-Teaches-Typing-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "mariob0y-gta3-nx",
       "title": "Grand Theft Auto III",
       "repo": "mariob0y/gta3-nx",
@@ -5386,6 +5563,14 @@
       "list": "spd"
     },
     {
+      "name": "mc3remix-nx",
+      "title": "Midnight Club 3: DUB Edition / Remix",
+      "repo": "EN07Z/mc3remix-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "mc4_nx",
       "title": "Modern Combat 4: Zero Hour",
       "repo": "Kaays/mc4_nx",
@@ -5446,6 +5631,14 @@
       "version_hint": "",
       "description": "dual edition, both versions in one NRO · release ships medabots_nx.nro · 60 FPS per its README · own Rokusho / Metabee ROMs + GBA BIOS required",
       "list": "spd"
+    },
+    {
+      "name": "mega-man-battle-network-cyberworld-endless",
+      "title": "Mega Man Battle Network 6",
+      "repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+      "section": "Game Boy Advance",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "mega-man-w-switch-homebrew",
@@ -5545,6 +5738,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port",
+      "list": "spd"
+    },
+    {
+      "name": "meritous-switch",
+      "title": "meritous",
+      "repo": "Nop90-Switch/Meritous-Switch",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -6537,6 +6738,15 @@
       "list": "spd"
     },
     {
+      "name": "nx-gage",
+      "title": "NX Gage",
+      "repo": "dimadibil1337-a11y/NX-Gage",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
+    },
+    {
       "name": "nx-gravityrush",
       "title": "Gravity Rush",
       "repo": "Electr0Whale/nx-gravityrush",
@@ -6839,7 +7049,7 @@
       "version_hint": "",
       "category": "port",
       "description": "Recomp / source port Early (PC). openaok v0.7.1 prerelease, 5 Dec 2026",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "openarenanx",
@@ -7170,6 +7380,14 @@
       "list": "spd"
     },
     {
+      "name": "p3r",
+      "title": "Persona 3 Reload",
+      "repo": "kirukayu/p3r",
+      "section": "Switch 2",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "p5r-android",
       "title": "p5r android",
       "repo": "Brandon04Gonzalez/p5r-android",
@@ -7191,6 +7409,14 @@
       "repo": "PalindromicBreadLoaf/ARMSX2-NX",
       "section": "Emulators",
       "version_hint": "2.0.0"
+    },
+    {
+      "name": "panalexeu-deadpool-nx",
+      "title": "Deadpool",
+      "repo": "panalexeu/deadpool-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "papapear_nx",
@@ -7989,11 +8215,11 @@
     },
     {
       "name": "quake3-switch",
-      "title": "quake3 switch",
+      "title": "Quake III Arena",
       "repo": "SixSilica/quake3-switch",
-      "section": "Wii",
+      "section": "PC",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "quakespasm-nx-modern",
@@ -8352,8 +8578,9 @@
       "name": "replicantdragoon",
       "title": "ReplicantDragoon",
       "repo": "DanimanX/ReplicantDragoon",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "repop-switch",
@@ -8371,6 +8598,14 @@
       "section": "PS2",
       "version_hint": "",
       "description": "Native decompilation port. OpenGL 3.3, gyro aiming. Needs your own PS2 NTSC-U ISO (SLUS-20184). Found by the 15 Nov 2026 GitHub scrub, in none of SwitchPorts, GameBrew or AllRecomps.",
+      "list": "spd"
+    },
+    {
+      "name": "ret2t-switch",
+      "title": "Prince of Persia: The Two Thrones",
+      "repo": "barelyagamer/reT2T-Switch",
+      "section": "Xbox",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -8519,11 +8754,11 @@
     },
     {
       "name": "rr3-switch",
-      "title": "rr3 switch",
+      "title": "Real Racing 3",
       "repo": "ArakiW/rr3-switch",
-      "section": "PlayStation",
+      "section": "Android",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "rr6-nx",
@@ -9191,7 +9426,7 @@
     },
     {
       "name": "slingshot-animals-recomp",
-      "title": "Angry Birds Space",
+      "title": "Angry Birds Classic",
       "repo": "Berny23/slingshot-animals-recomp",
       "section": "Android",
       "version_hint": "",
@@ -9273,6 +9508,14 @@
       "version_hint": "",
       "category": "port",
       "description": "Switch port of Super Mario 63 Redux, the remake of the classic Mario fan game Super Mario 63. Free fan game.",
+      "list": "spd"
+    },
+    {
+      "name": "sm64ds_nx",
+      "title": "Super Mario 64 DS",
+      "repo": "xflipperkast/sm64ds_NX",
+      "section": "Nintendo DS",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -9947,7 +10190,15 @@
       "repo": "Yirr777/StarRoll-NX",
       "section": "Nintendo 64",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
+    },
+    {
+      "name": "starrolltrilogy-nx",
+      "title": "Mario Party",
+      "repo": "Yirr777/StarRollTrilogy-NX",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "status-monitor-overlay",
@@ -11005,6 +11256,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "thug-nx",
+      "title": "Tony Hawk's Underground",
+      "repo": "seaman-271/THUG-NX",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "thug2-nx",

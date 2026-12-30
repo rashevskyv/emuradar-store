@@ -200,6 +200,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "color-splash-nx",
+  "repo": "BlackDes1/Color-Splash-NX",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "commander-genius",
   "repo": "EliasOenal/Commander-Genius",
   "reason": "no published release"
@@ -208,6 +213,16 @@
   "name": "condemned-winenx",
   "repo": "fungalspores/condemned-winenx",
   "reason": "no published release"
+ },
+ {
+  "name": "conker-nx",
+  "repo": "bluecyborg-dev/conker-nx",
+  "reason": "no published release"
+ },
+ {
+  "name": "conkerlr-nx",
+  "repo": "ip-xc/conkerlr-nx",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "crimson-skies-hrr-nx",
@@ -365,11 +380,6 @@
   "reason": "no .nro or .zip asset"
  },
  {
-  "name": "fepor-nx",
-  "repo": "seaman-271/fepor-nx",
-  "reason": "no .nro or .zip asset"
- },
- {
   "name": "ff7-recomp-nx",
   "repo": "zakthompson/ff7-recomp-nx",
   "reason": "error: OSError: Truncated File Read"
@@ -487,7 +497,7 @@
  {
   "name": "gtav-nx",
   "repo": "LoLrD/gtav-nx",
-  "reason": "no .nro or .zip asset"
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "gtavcs_nx",
@@ -592,11 +602,6 @@
  {
   "name": "isaacnx-plus",
   "repo": "NiHuShu/IsaacNX-Plus",
-  "reason": "no published release"
- },
- {
-  "name": "itsv1eds-watchdogs-nx",
-  "repo": "itsv1eds/watchdogs-nx",
   "reason": "no published release"
  },
  {
@@ -820,6 +825,11 @@
   "reason": "no published release"
  },
  {
+  "name": "mc3remix-nx",
+  "repo": "EN07Z/mc3remix-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "megaton",
   "repo": "jose-guilherme93/megaton",
   "reason": "no .nro or .zip asset"
@@ -857,7 +867,7 @@
  {
   "name": "mh4-genesis-switch",
   "repo": "ZeroUnoDLC/MH4-GENESIS-SWITCH",
-  "reason": "no published release"
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "mightymike",
@@ -1005,11 +1015,6 @@
   "reason": "no .nro inside the archive assets"
  },
  {
-  "name": "nsmbds-nx",
-  "repo": "xflipperkast/nsmbds-nx",
-  "reason": "no .nro or .zip asset"
- },
- {
   "name": "nsmbud-recomp",
   "repo": "morthbeb9786/NSMBUD-Recomp",
   "reason": "no .nro inside the archive assets"
@@ -1097,7 +1102,7 @@
  {
   "name": "ocarina-retuned",
   "repo": "OTPR26/Ocarina-ReTuned",
-  "reason": "Ocarina-ReTuned-1.0.0-Linux-x86_64.tar.gz: archive over 300 MB; Ocarina-ReTuned-Linux-Toolchain-Sources.tar: archive over 300 MB"
+  "reason": "Ocarina-ReTuned-1.1.1-Linux-x86_64.tar.gz: archive over 300 MB; Ocarina-ReTuned-Linux-Toolchain-Sources.tar: archive over 300 MB"
  },
  {
   "name": "offline-wan-emulator",
@@ -1120,11 +1125,6 @@
   "reason": "no published release"
  },
  {
-  "name": "opennow-switch",
-  "repo": "OpenCloudGaming/OpenNOW-Switch",
-  "reason": "no published release"
- },
- {
   "name": "opentestdriveunlimited-switch",
   "repo": "BulatReznik/OpenTestDriveUnlimited-Switch",
   "reason": "no published release"
@@ -1140,14 +1140,19 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "p3r",
+  "repo": "kirukayu/p3r",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "p5r-android",
   "repo": "Brandon04Gonzalez/p5r-android",
   "reason": "no .nro or .zip asset"
  },
  {
-  "name": "pathofradiance-nx",
-  "repo": "seaman-271/PathofRadiance-NX",
-  "reason": "no .nro or .zip asset"
+  "name": "panalexeu-deadpool-nx",
+  "repo": "panalexeu/deadpool-nx",
+  "reason": "no published release"
  },
  {
   "name": "pba-switch-port",
@@ -1532,6 +1537,11 @@
  {
   "name": "spongebob_movie-switch",
   "repo": "csskillbad/Spongebob_movie-switch",
+  "reason": "no published release"
+ },
+ {
+  "name": "starrolltrilogy-nx",
+  "repo": "Yirr777/StarRollTrilogy-NX",
   "reason": "no published release"
  },
  {
