@@ -212,6 +212,14 @@
       "list": "spd"
     },
     {
+      "name": "ac1-nx",
+      "title": "Assassin's Creed",
+      "repo": "themperr0r/ac1-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "acgc-switch-port",
       "title": "Animal Crossing gcNX",
       "repo": "digdat0/ACGC-Switch-Port",
@@ -1709,6 +1717,14 @@
       "list": "spd"
     },
     {
+      "name": "conkerrecomp-dream64-ptbr-switch",
+      "title": "Conker's Bad Fur Day PT-BR",
+      "repo": "Cybenetico/ConkerRecomp-Dream64-PTBR-Switch",
+      "section": "N64",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "contra-rebirth-recomp-switch",
       "title": "Contra ReBirth",
       "repo": "sodasoba1/contra-rebirth-recomp-switch",
@@ -1742,6 +1758,14 @@
       "version_hint": "",
       "description": "Android loader · 32-bit Released (Android). 32-bit Android wave, Sep–Oct 2026",
       "list": "recompnx"
+    },
+    {
+      "name": "courage-reborn",
+      "title": "The Legend of Zelda: Twilight Princess",
+      "repo": "Linifadomra/Courage-Reborn",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "cpymo",
@@ -2016,6 +2040,14 @@
       "list": "spd"
     },
     {
+      "name": "dao2-nx",
+      "title": "Dragon Age II",
+      "repo": "Chazq2023/DAO2-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "datadefense_nx",
       "title": "Data Defense",
       "repo": "ChanseyIsTheBest/datadefense_nx",
@@ -2049,6 +2081,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "dbme2007-nx",
+      "title": "Dragon Ball Z M.U.G.E.N Edition 2007",
+      "repo": "Bonanno1234/DBME2007-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "dcr_sea_nx",
@@ -2923,6 +2963,14 @@
       "version_hint": "1.1.1"
     },
     {
+      "name": "fallout3-switch-port",
+      "title": "Fallout 3",
+      "repo": "dzemin52-star/Fallout3-Switch-Port",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "familyguy-nx",
       "title": "Family Guy: Back to the Multiverse",
       "repo": "16bryxn/familyguy-nx",
@@ -3028,7 +3076,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Listed among the many XBLA/puzzle recomp titles.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "feedingfrenzy2-nx",
@@ -3037,7 +3085,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Listed among the many XBLA/puzzle recomp titles.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "fepor-nx",
@@ -3077,11 +3125,11 @@
     },
     {
       "name": "ff6advance-nx",
-      "title": "ff6advance nx",
+      "title": "Final Fantasy VI Advance",
       "repo": "douugr/ff6advance-nx",
-      "section": "Game Boy Advance",
+      "section": "SNES",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "ff7-recomp-nx",
@@ -3161,6 +3209,14 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android loader · 32-bit Early (Android). fiestarun_nx v0.1.0, 7 Oct 2026, ships fiestarun_nx.nro",
+      "list": "spd"
+    },
+    {
+      "name": "fifa-16-nx",
+      "title": "FIFA 16",
+      "repo": "Spawnn-7/FIFA-16-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -3314,6 +3370,14 @@
       "list": "recompnx"
     },
     {
+      "name": "four-swords-adventures-reunited",
+      "title": "The Legend of Zelda: Four Swords Adventures",
+      "repo": "ArnoldDeRuiter/Four-Swords-Adventures-Reunited",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "fpslocker",
       "title": "Fpslocker",
       "repo": "ChanseyIsTheBest/FPSLocker",
@@ -3432,6 +3496,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "futurama-nx",
+      "title": "Futurama",
+      "repo": "dxcool222/Futurama-NX",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "futurama_nx",
@@ -3579,6 +3651,14 @@
       "category": "port"
     },
     {
+      "name": "geow2-switch",
+      "title": "Geometry Wars: Retro Evolved 2",
+      "repo": "Theonesabove/geow2-switch",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "getaway-black-monday-nx",
       "title": "The Getaway: Black Monday",
       "repo": "VadimVF2312/getaway-black-monday-nx",
@@ -3592,6 +3672,14 @@
       "repo": "HarbourMasters/Ghostship",
       "section": "Nintendo 64",
       "version_hint": "2.0.0"
+    },
+    {
+      "name": "ghostship-deko3d",
+      "title": "Super Mario 64 (sm64ex)",
+      "repo": "Parm-1/ghostship-deko3d",
+      "section": "N64",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "gizmoduck-nx-modern",
@@ -3680,6 +3768,14 @@
       "version_hint": "",
       "category": "port",
       "description": "The PS Vita executables statically recompiled via vitaRT, libnx + Vulkan (NVK), with one launcher NRO for both games. 30 FPS at stock CPU clocks measured on real hardware (handheld) per its README. The full NRO set is...",
+      "list": "spd"
+    },
+    {
+      "name": "gow3-nx",
+      "title": "God of War III",
+      "repo": "tbittech/gow3-nx",
+      "section": "PS3",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -3798,6 +3894,22 @@
       "title": "Grand Theft Auto III",
       "repo": "aarvsn/gta3-nx",
       "section": "PS2/PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "gta4-nx",
+      "title": "GTA IV",
+      "repo": "penettrator/gta4-nx",
+      "section": "PS3/Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "gta4nx-switch-perf",
+      "title": "GTA IV",
+      "repo": "lijeuki/gta4nx-switch-perf",
+      "section": "PS3/Xbox 360",
       "version_hint": "",
       "list": "spd"
     },
@@ -4340,6 +4452,14 @@
       "version_hint": "",
       "description": "Classic-era port Released (PC). 2024",
       "list": "recompnx"
+    },
+    {
+      "name": "hyper-front-nx",
+      "title": "Hyper Front",
+      "repo": "BanhMi93P/hyper-front-nx",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "ib3-switch",
@@ -5134,6 +5254,14 @@
       "list": "spd"
     },
     {
+      "name": "legobatman3-nx",
+      "title": "LEGO Batman: Beyond Gotham",
+      "repo": "16bryxn/legobatman3-nx",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "legomovie-nx",
       "title": "The LEGO Movie Videogame",
       "repo": "16bryxn/legomovie-nx",
@@ -5430,6 +5558,14 @@
       "list": "recompnx"
     },
     {
+      "name": "makaka393-watchdogs-nx",
+      "title": "Watch Dogs",
+      "repo": "makaka393/watchdogs-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "manhunt1_nx",
       "title": "manhunt1_nx",
       "repo": "marmota94/manhunt1_nx",
@@ -5482,6 +5618,14 @@
       "version_hint": "",
       "description": "Native Switch static recompilation of the DS game. Bring your own USA ROM. No releases.",
       "list": "recompnx"
+    },
+    {
+      "name": "masseffect-cinnamon",
+      "title": "Mass Effect Cinnamon",
+      "repo": "jvankooo/masseffect-cinnamon",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "masseffect-nx",
@@ -5814,7 +5958,7 @@
       "section": "3DS",
       "version_hint": "",
       "description": "Static recompilation (MH4UltimateDC) with a native Horizon runtime. Per the project README, the native route is tested on a real Switch 1 handheld, it boots and plays village and field with sound and controls, at a me...",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "mickeyanddonaldcollection-nx",
@@ -5826,12 +5970,28 @@
       "list": "spd"
     },
     {
+      "name": "midway-nx",
+      "title": "Battlestations: Midway",
+      "repo": "Wivi2013/midway-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "mightymike",
       "title": "Mighty Mike (Power Pete)",
       "repo": "carstene1ns/MightyMike",
       "section": "PC",
       "version_hint": "",
       "description": "Switch port of Pangea Software's top down run and gun Mighty Mike, originally released in 1995 as Power Pete, based on jorio's modern source port. Documented on GameBrew with a download; the GitHub repo carries no rel...",
+      "list": "spd"
+    },
+    {
+      "name": "millennial-fair",
+      "title": "Chrono Trigger",
+      "repo": "djaysan/millennial-fair",
+      "section": "Android",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -6089,6 +6249,14 @@
       "list": "spd"
     },
     {
+      "name": "mpayne3-nx",
+      "title": "Max Payne 3",
+      "repo": "maafeu/MPayne3-nx",
+      "section": "PS3/Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "mph-nx",
       "title": "DS, Metroid Prime Hunters",
       "repo": "FurryLilManChild/MPH-nx",
@@ -6289,6 +6457,14 @@
       "list": "recompnx"
     },
     {
+      "name": "naughty-bear-nx",
+      "title": "Naughty Bear: Gold Edition",
+      "repo": "HolyJoey/naughty-bear-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "nbajam_nx",
       "title": "NBA Jam",
       "repo": "delsonazevedo/nbajam_nx",
@@ -6434,6 +6610,14 @@
       "version_hint": ""
     },
     {
+      "name": "nfs4-recomp",
+      "title": "Need for Speed: High Stakes",
+      "repo": "NeverStock/nfs4-recomp",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "nfsc-sw",
       "title": "Need for Speed Carbon",
       "repo": "antoxa2584x/nfsc-sw",
@@ -6498,9 +6682,25 @@
       "list": "spd"
     },
     {
+      "name": "ngb-nx",
+      "title": "Ninja Gaiden Black",
+      "repo": "0x424a/ngb-nx",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "ngb-switch",
       "title": "Black",
       "repo": "JairBarco/ngb-switch",
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "ngbrecomp-nx",
+      "title": "Ninja Gaiden Black",
+      "repo": "aniikiki/ngbrecomp-nx",
       "section": "Xbox",
       "version_hint": "",
       "list": "spd"
@@ -6638,6 +6838,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "tool"
+    },
+    {
+      "name": "nsmb2-switch",
+      "title": "New Super Mario Bros. 2",
+      "repo": "starboard-nx/nsmb2-switch",
+      "section": "3DS",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "nsmbds-nx",
@@ -6876,6 +7084,14 @@
       "category": "port"
     },
     {
+      "name": "nxcaa2014",
+      "title": "NCAA Football 14",
+      "repo": "digdat0/nxcaa2014",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "nxcloud",
       "title": "NXCloud",
       "repo": "denpingus/NXCloud",
@@ -6966,6 +7182,14 @@
       "repo": "TheNxtBigThing8/Offline-WAN-Emulator",
       "section": "",
       "version_hint": ""
+    },
+    {
+      "name": "olympusport",
+      "title": "God of War III",
+      "repo": "KaueSantosOFC/OlympusPort",
+      "section": "PS3",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "oni-pc-game-on-nintendo-switch",
@@ -8047,6 +8271,14 @@
       "list": "hails"
     },
     {
+      "name": "projecttm",
+      "title": "GTA IV",
+      "repo": "iy26adchak/ProjectTM",
+      "section": "PS3/Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "prostreet-nx",
       "title": "Need for Speed: Pro Street",
       "repo": "Wivi2013/prostreet-nx",
@@ -8333,6 +8565,14 @@
       "version_hint": "",
       "description": "Engine reimplementation (RAW).",
       "list": "recompnx"
+    },
+    {
+      "name": "rayman3-hd-recompiled",
+      "title": "Rayman 3 HD",
+      "repo": "MysteriousAeon/rayman3-hd-recompiled",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "rayman_nx",
@@ -9693,6 +9933,14 @@
       "list": "spd"
     },
     {
+      "name": "sonic-free-riders-nx",
+      "title": "Sonic Free Riders",
+      "repo": "boraeskicioglu/sonic-free-riders-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "sonic-heroes-recomp",
       "title": "Sonic Heroes",
       "repo": "teclilla18/sonic-heroes-recomp",
@@ -10064,13 +10312,21 @@
       "list": "spd"
     },
     {
+      "name": "splintercell_nx",
+      "title": "Splinter Cell: Conviction",
+      "repo": "iqbalriz/splintercell_nx",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "splintercellconviction_nx",
       "title": "Splinter Cell: Conviction",
       "repo": "mzy1996/SplinterCellConviction_nx",
       "section": "Mobile",
       "version_hint": "",
       "description": "Port of Gameloft’s Android version: the game’s own 32-bit ARM engine (libschp.so) runs as an AArch32 process over libnx32 with Mesa nouveau graphics. Per its README the 32-bit program and 64-bit launcher build and all...",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "spm-nx",
@@ -10191,6 +10447,22 @@
       "section": "Nintendo 64",
       "version_hint": "",
       "list": "spd"
+    },
+    {
+      "name": "starroll2-nx",
+      "title": "Mario Party 2",
+      "repo": "Yirr777/StarRoll2-NX",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "starroll3-nx",
+      "title": "Mario Party 3",
+      "repo": "Yirr777/StarRoll3-NX",
+      "section": "Nintendo 64",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "starrolltrilogy-nx",

@@ -5,6 +5,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "ac1-nx",
+  "repo": "themperr0r/ac1-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "afro-nx",
   "repo": "BWDB07/afro-nx",
   "reason": "no .nro or .zip asset"
@@ -250,6 +255,11 @@
   "reason": "no published release"
  },
  {
+  "name": "dao2-nx",
+  "repo": "Chazq2023/DAO2-NX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "ddlc-love",
   "repo": "LukeZGD/DDLC-LOVE",
   "reason": "no .nro inside the archive assets"
@@ -355,6 +365,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "fallout3-switch-port",
+  "repo": "dzemin52-star/Fallout3-Switch-Port",
+  "reason": "no published release"
+ },
+ {
   "name": "farcry3-nx",
   "repo": "markaurel13/farcry3-nx",
   "reason": "no published release"
@@ -387,7 +402,7 @@
  {
   "name": "ffxiii-2-nx",
   "repo": "BlackDes1/FFXIII-2-NX",
-  "reason": "no .nro inside the archive assets"
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "fh1-switch",
@@ -485,6 +500,11 @@
   "reason": "no published release"
  },
  {
+  "name": "gow3-nx",
+  "repo": "tbittech/gow3-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "gracemeria-nx",
   "repo": "Wivi2013/gracemeria-nx",
   "reason": "no .nro inside the archive assets"
@@ -492,6 +512,11 @@
  {
   "name": "gt4-switch-native-port-micleachristian",
   "repo": "radicalten/gt4-switch-native-port-MicleaChristian",
+  "reason": "no published release"
+ },
+ {
+  "name": "gta4nx-switch-perf",
+  "repo": "lijeuki/gta4nx-switch-perf",
   "reason": "no published release"
  },
  {
@@ -810,6 +835,11 @@
   "reason": "no published release"
  },
  {
+  "name": "makaka393-watchdogs-nx",
+  "repo": "makaka393/watchdogs-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "mass-attack-nx",
   "repo": "xflipperkast/mass-attack-nx",
   "reason": "no published release"
@@ -822,11 +852,6 @@
  {
   "name": "mc22nx",
   "repo": "DevCrashDay/mc22nx",
-  "reason": "no published release"
- },
- {
-  "name": "mc3remix-nx",
-  "repo": "EN07Z/mc3remix-nx",
   "reason": "no published release"
  },
  {
@@ -870,6 +895,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "midway-nx",
+  "repo": "Wivi2013/midway-nx",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
   "name": "mightymike",
   "repo": "carstene1ns/MightyMike",
   "reason": "no published release"
@@ -908,6 +938,11 @@
   "name": "mp3nx",
   "repo": "jrigdon1/MP3nx",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "mpayne3-nx",
+  "repo": "maafeu/MPayne3-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "mpo_nx",
@@ -955,6 +990,11 @@
   "reason": "no published release"
  },
  {
+  "name": "naughty-bear-nx",
+  "repo": "HolyJoey/naughty-bear-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "neighbors-dark-riddle",
   "repo": "DevZer0D4Y/neighbors-dark-riddle",
   "reason": "no published release"
@@ -967,6 +1007,11 @@
  {
   "name": "nextbeans",
   "repo": "PalindromicBreadLoaf/NeXtBeans",
+  "reason": "no published release"
+ },
+ {
+  "name": "ngb-nx",
+  "repo": "0x424a/ngb-nx",
   "reason": "no published release"
  },
  {
@@ -1102,11 +1147,16 @@
  {
   "name": "ocarina-retuned",
   "repo": "OTPR26/Ocarina-ReTuned",
-  "reason": "Ocarina-ReTuned-1.1.1-Linux-x86_64.tar.gz: archive over 300 MB; Ocarina-ReTuned-Linux-Toolchain-Sources.tar: archive over 300 MB"
+  "reason": "Ocarina-ReTuned-1.2.0-Linux-x86_64.tar.gz: archive over 300 MB; Ocarina-ReTuned-Linux-Toolchain-Sources.tar: archive over 300 MB"
  },
  {
   "name": "offline-wan-emulator",
   "repo": "TheNxtBigThing8/Offline-WAN-Emulator",
+  "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "olympusport",
+  "repo": "KaueSantosOFC/OlympusPort",
   "reason": "no .nro or .zip asset"
  },
  {
@@ -1245,6 +1295,11 @@
   "reason": "no published release"
  },
  {
+  "name": "projecttm",
+  "repo": "iy26adchak/ProjectTM",
+  "reason": "no published release"
+ },
+ {
   "name": "psychosw",
   "repo": "i3sey/PsychoSW",
   "reason": "no .nro inside the archive assets"
@@ -1298,6 +1353,11 @@
   "name": "rpcs3nx",
   "repo": "PalindromicBreadLoaf/rpcs3nx",
   "reason": "no published release"
+ },
+ {
+  "name": "rr3-switch",
+  "repo": "ArakiW/rr3-switch",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "rt64",
