@@ -183,8 +183,13 @@ def pick_source(assets, repo, name, open_zip):
     return cands[0]
 
 
+def base_name(path):
+    """The file name of a zip member. Zips made on Windows use '\\' between folders."""
+    return os.path.basename(path.replace("\\", "/"))
+
+
 def _stem(cand):
-    base = os.path.basename(cand[1] or cand[0]["name"])
+    base = base_name(cand[1] or cand[0]["name"])
     return base[:-4] if base.lower().endswith(".nro") else base
 
 
@@ -639,7 +644,8 @@ def process_entry(e, old, store_repo, zips_dir, store_assets, switch2=None):
     zip_path = os.path.join(zips_dir, f"{e['name']}.zip")
     have_zip = (f"{e['name']}.zip" in store_assets) if store_assets is not None else os.path.exists(zip_path)
     if old and old.get("version") == tag and old.get("download") and have_zip and old.get("files") == manual_files(e) \
-            and not is_switch2(old.get("binary", "")):   # an older run took the Switch 2 build: build again
+            and not is_switch2(old.get("binary", "")) \
+            and "\\" not in old.get("binary", ""):   # an older run took the Switch 2 build or kept a Windows path: build again
         ensure_icon(os.path.dirname(zips_dir), old)
         if old.get("description", "").startswith("Switch port"):
             old = dict(old)
@@ -661,7 +667,7 @@ def process_entry(e, old, store_repo, zips_dir, store_assets, switch2=None):
         nro_size = sum(len(b) for _, b in files)
     else:
         asset, member, nro_size = pick_source(rel.get("assets") or [], e["repo"], e["name"], open_remote_zip)
-        nro_name = os.path.basename(member or asset["name"])
+        nro_name = base_name(member or asset["name"])
         nro_bytes = fetch_nro(asset, member, open_remote_zip)
         zip_bytes, path = build_zip(e["name"], e.get("title", ""), tag, nro_name, nro_bytes)
     write_icon(os.path.dirname(zips_dir), e["name"], nro_bytes)

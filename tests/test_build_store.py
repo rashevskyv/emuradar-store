@@ -353,6 +353,17 @@ def test_old_package_with_a_switch2_binary_is_built_again(monkeypatch, tmp_path)
     assert switch2 == {}
 
 
+def test_windows_zip_path_gives_a_plain_binary(monkeypatch, tmp_path):
+    zip_asset = asset("x.zip", 9)
+    monkeypatch.setattr(bs, "latest_release", lambda repo: {"tag_name": "1", "assets": [zip_asset]})
+    monkeypatch.setattr(bs, "pick_source", lambda *a: (zip_asset, "switch\\x\\x.nro", 3))
+    monkeypatch.setattr(bs, "fetch_nro", lambda *a: b"NRO")
+    monkeypatch.setattr(bs, "apply_description", lambda entry, e: None)
+    old = {"name": "x", "version": "1", "download": "http://x/x.zip", "category": "port", "binary": "/switch/x/switch\\x\\x.nro"}
+    entry, built = bs.process_entry({"repo": "o/x", "name": "x"}, old, "o/s", str(tmp_path / "zips"), {"x.zip": "store"})
+    assert built and entry["binary"] == "/switch/x/x.nro"
+
+
 def test_repo_named_for_switch2_leaves_the_switch1_list(monkeypatch, tmp_path):
     monkeypatch.setattr(bs, "latest_release", lambda repo: {"tag_name": "1", "assets": [{**asset("game.nro", 9), "digest": "sha256:ab"}]})
     old = {"name": "x", "version": "1", "download": "http://x/x.zip", "binary": "/switch/x/game.nro"}
