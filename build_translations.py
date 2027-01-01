@@ -313,10 +313,17 @@ def entry(ident, row, game, t, old, swuk, net, release, index_url, notes):
         build = from_folder(row, tid, version, net, release, index_url)
     elif row.get("repo"):
         build = from_release(row, tid, net, notes)
-    f = gameshelf_file(t) if t else None
+    f, passport = gameshelf_file(t) if t else None, {}
+    if f:
+        try:
+            passport = read_passport(net.zip(f["url"]), tid)
+        except Problem as e:   # only a wrong file; a site that does not answer must not change the choice
+            if not build:
+                raise
+            notes.append(f"{ident}: the file on GameShelf cannot be used: {e}")
+            f = None
     if f:
         # the record of a game may say "5" while its file is still the fourth: the file knows better
-        passport = read_passport(net.zip(f["url"]), tid)
         mine = passport.get("version") or t["version"]
         if build and number(mine) < number(build["translation_version"]):
             notes.append(f"{ident}: GameShelf has the file of version {mine}, its record says {t['version']}; "

@@ -102,7 +102,8 @@ class FakeNet:
         return self.oot["files/" + url.split("/files/", 1)[1]]
 
     def zip(self, url):
-        data = {"https://gameshelf.com.ua/download/466/": self.old_totk, "https://gameshelf.com.ua/download/273/": self.ror}
+        data = {"https://gameshelf.com.ua/download/466/": self.old_totk, "https://gameshelf.com.ua/download/273/": self.ror,
+                "https://gameshelf.com.ua/download/600/": getattr(self, "bad", b"")}
         return zipfile.ZipFile(io.BytesIO(data.get(url, self.new_totk)))
 
 
@@ -169,6 +170,13 @@ class Index(unittest.TestCase):
         self.release = again
         self.build()
         self.assertEqual(again.assets, {name: data})
+
+    def test_gameshelf_file_for_a_patcher_does_not_hide_the_repository(self):
+        patcher = make_zip({"Zelda_UA_v4/files/romfs/Mals/EUru.zs": b"old"})
+        self.net.games["switch2", "oot"][1]["files"] = [site_file(600, patcher)]
+        self.net.bad = patcher
+        self.assertEqual(self.one(self.build(), OOT)[1]["translation_version"], "9")
+        self.assertTrue(any("cannot be used" in n for n in self.notes), self.notes)
 
     def test_record_of_the_repository_is_taken_as_it_is(self):
         t, b = self.one(self.build(), BIO)
