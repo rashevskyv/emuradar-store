@@ -1,0 +1,84 @@
+[
+  {
+    "id": "gs_345",
+    "gameshelf": 345,
+    "title_id": "0100F2C0115B6000",
+    "name": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "switch1",
+    "author": "Picoripi",
+    "translation_type": "manual_ai",
+    "status": "wip",
+    "game_language": "ru",
+    "repo": "rashevskyv/ZeldaTotK-Ukrainian-translation",
+    "asset": "_Switch_",
+    "same_as": ["tr_6fc71da8"]
+  },
+  {
+    "id": "gs_346",
+    "gameshelf": 346,
+    "title_id": "0400F2C0115B6001",
+    "name": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
+    "platform": "switch2",
+    "author": "Picoripi",
+    "translation_type": "manual_ai",
+    "status": "wip",
+    "game_language": "ru",
+    "repo": "rashevskyv/ZeldaTotK-Ukrainian-translation",
+    "asset": "_Switch2_"
+  },
+  {
+    "id": "gs_234",
+    "gameshelf": 234,
+    "title_id": "0400486024DEC000",
+    "name": "The Legend of Zelda: Ocarina of Time",
+    "platform": "switch2",
+    "author": "Picoripi",
+    "translation_type": "manual_ai",
+    "status": "wip",
+    "game_language": "ru",
+    "repo": "rashevskyv/ZeldaOoT-Switch2-Ukrainian-translation",
+    "build": {"from": "files", "to": "kaihen/contents/0400486024DEC000"}
+  },
+  {
+    "id": "gs_294",
+    "gameshelf": 294,
+    "title_id": "0400380020056000",
+    "name": "Splatoon Raiders",
+    "platform": "switch2",
+    "author": "Picoripi",
+    "translation_type": "manual_ai",
+    "status": "beta",
+    "game_language": "en-US",
+    "repo": "rashevskyv/SplatoonRaiders-Ukrainian-translation"
+  },
+  {
+    "id": "gs_452",
+    "gameshelf": 452,
+    "title_id": "010012101468C000",
+    "name": "Metroid Prime Remastered",
+    "platform": "switch1",
+    "author": "Picoripi",
+    "translation_type": "manual_ai",
+    "status": "wip",
+    "game_language": "en-US",
+    "repo": "rashevskyv/MetroidPrimeRemastered-Ukrainian-translation"
+  },
+  {
+    "id": "rashevskyv-bioshock-remastered-uk",
+    "title_id": "0100AD10102B2000",
+    "name": "BioShock Remastered",
+    "platform": "switch1",
+    "author": "Екзордіум, InKviZ",
+    "has_voice": true,
+    "status": "wip",
+    "game_language": "en-US",
+    "repo": "rashevskyv/BioShockRemastered-Ukrainian-translation",
+    "index": "index.json"
+  },
+  {
+    "id": "gs_275",
+    "gameshelf": 275,
+    "game_language": "en-US",
+    "same_as": ["tr_80ea1775"]
+  }
+]

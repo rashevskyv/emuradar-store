@@ -1,0 +1,49 @@
+name: translations
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build_translations.py, translations/manual.json, .github/workflows/translations.yml]
+
+permissions:
+  contents: write
+
+# This workflow is the only writer of translations/index.json and of release "translations".
+concurrency:
+  group: translations
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build translations/index.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python build_translations.py --repo "${{ github.repository }}"
+
+      - name: Check it the way Kefir Hub reads it
+        run: python build_translations.py --check translations/index.json
+
+      - name: Commit the index when it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add translations/index.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "translations: update index.json"
+            git pull --rebase origin main
+            git push
+          fi
