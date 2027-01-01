@@ -248,7 +248,7 @@ class Release:
         if name not in self.assets:
             data = make()
             if bs._gh(["release", "view", TAG, "--repo", self.repo]).returncode:
-                self._run("create", TAG, "--repo", self.repo, "--title", "Translations", "--notes", NOTES, "--latest=false")
+                self._run("create", TAG, "--repo", self.repo, "--title", "Translations", "--notes", NOTES, "--prerelease")  # never "Latest"
             with tempfile.TemporaryDirectory() as tmp:
                 path = os.path.join(tmp, name)
                 with open(path, "wb") as f:
