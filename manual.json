@@ -2603,5 +2603,11 @@
   },
   {
     "repo": "DanimanX/ReplicantDragoon"
+  },
+  {
+    "repo": "ppkantorski/ovl-sysmodules",
+    "title": "ovlSysmodule",
+    "section": "Digest",
+    "category": "port"
   }
 ]
