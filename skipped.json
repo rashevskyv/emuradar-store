@@ -200,6 +200,11 @@
   "reason": "no .nro or .zip asset"
  },
  {
+  "name": "clos2-nx",
+  "repo": "jetstrike94/clos2-nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "colony-nx",
   "repo": "Lazzarov/Colony-NX",
   "reason": "no .nro inside the archive assets"
@@ -855,6 +860,11 @@
   "reason": "no published release"
  },
  {
+  "name": "me1-nx",
+  "repo": "Chazq2023/ME1-NX",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "megaton",
   "repo": "jose-guilherme93/megaton",
   "reason": "no .nro or .zip asset"
@@ -1075,11 +1085,6 @@
   "reason": "no .nro inside the archive assets"
  },
  {
-  "name": "nsmbw-switch-port",
-  "repo": "leleletus/nsmbw-switch-port",
-  "reason": "no .nro or .zip asset"
- },
- {
   "name": "nsp-auto-installer-maker",
   "repo": "CNX17/NSP-Auto-Installer-Maker",
   "reason": "no .nro inside the archive assets"
@@ -1188,6 +1193,11 @@
   "name": "outrunners-port",
   "repo": "cheviman/outrunners-port",
   "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "ovl-sysmodules",
+  "repo": "ppkantorski/ovl-sysmodules",
+  "reason": "only a Switch 2 build"
  },
  {
   "name": "p3r",
@@ -1327,6 +1337,11 @@
  {
   "name": "reclaw-engine",
   "repo": "eHerbaciarz/reclaw-engine",
+  "reason": "no .nro inside the archive assets"
+ },
+ {
+  "name": "remasked",
+  "repo": "OTPR26/ReMasked",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -1785,6 +1800,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "thug1nx",
+  "repo": "erpkar2k/thug1nx",
+  "reason": "no .nro or .zip asset"
+ },
+ {
   "name": "thug2-nx",
   "repo": "ip-xc/thug2-nx",
   "reason": "no .nro or .zip asset"
@@ -1912,7 +1932,7 @@
  {
   "name": "warband-nx",
   "repo": "SazukinPavel/warband-nx",
-  "reason": "no published release"
+  "reason": "only .rar/.zst archives: not supported"
  },
  {
   "name": "white-album-1998-decomp",
@@ -1938,6 +1958,11 @@
   "name": "wonders-beyond-switch",
   "repo": "InoriAizawa/Wonders-Beyond-Switch",
   "reason": "no .nro or .zip asset"
+ },
+ {
+  "name": "wotw-nx",
+  "repo": "JohnJames29/WOTW-NX",
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "wowee-switch",

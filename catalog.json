@@ -908,6 +908,14 @@
       "list": "spd"
     },
     {
+      "name": "blue-grubtub",
+      "title": "Star Fox Adventures",
+      "repo": "djaysan/blue-grubtub",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "blume",
       "title": "Watch Dogs",
       "repo": "VibePorter/Blume",
@@ -1283,9 +1291,9 @@
       "name": "castlevania-nx",
       "title": "Castlevania: Symphony of the Night",
       "repo": "Surmavanick/castlevania-nx",
-      "section": "Xbox",
+      "section": "Android",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "castlevania-rebirth-recomp-switch",
@@ -2091,6 +2099,14 @@
       "list": "spd"
     },
     {
+      "name": "dbme2008-nx",
+      "title": "Dragon Ball Z M.U.G.E.N Edition 2008",
+      "repo": "Bonanno1234/DBME2008-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "dcr_sea_nx",
       "title": "Disney Crossy Road",
       "repo": "aks796/dcr_sea_nx",
@@ -2806,6 +2822,14 @@
       "list": "spd"
     },
     {
+      "name": "environmentalstationalpha-nx",
+      "title": "Environmental Station Alpha",
+      "repo": "760194962/EnvironmentalStationAlpha-NX",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "eon-nx",
       "title": "James Bond 007: Everything or Nothing",
       "repo": "thcolin/eon-nx",
@@ -3160,6 +3184,15 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Source-build only.",
+      "list": "spd"
+    },
+    {
+      "name": "fgsfdsfgs-xash3d-fwgs",
+      "title": "Half-Life",
+      "repo": "fgsfdsfgs/xash3d-fwgs",
+      "section": "PC",
+      "version_hint": "",
+      "description": "Xash3D, HL/BS/OpFor libraries merged upstream, automatic builds.",
       "list": "spd"
     },
     {
@@ -3955,6 +3988,14 @@
       "list": "spd"
     },
     {
+      "name": "gunstarsnx",
+      "title": "Gunstar Heroes",
+      "repo": "hardran3/gunstarsNX",
+      "section": "Genesis",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "guwange-nx",
       "title": "Guwange",
       "repo": "ChanseyIsTheBest/guwange-nx",
@@ -4562,6 +4603,14 @@
       "section": "Manual",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "iqbalriz-ac1-nx",
+      "title": "Assassin's Creed",
+      "repo": "iqbalriz/ac1-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "isaac-mod-runtime",
@@ -5287,6 +5336,14 @@
       "list": "spd"
     },
     {
+      "name": "libertynx",
+      "title": "Grand Theft Auto III",
+      "repo": "Holymagi/LibertyNX",
+      "section": "PS2/PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "libultraship-switch",
       "title": "libultraship",
       "repo": "PalindromicBreadLoaf/libultraship-switch",
@@ -5759,6 +5816,14 @@
       "list": "spd"
     },
     {
+      "name": "me1-nx",
+      "title": "Mass Effect",
+      "repo": "Chazq2023/ME1-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "me2a-nx",
       "title": "Madagascar: Escape 2 Africa",
       "repo": "JohnJames29/ME2A-NX",
@@ -5935,6 +6000,14 @@
       "list": "spd"
     },
     {
+      "name": "mgstts-nx",
+      "title": "Metal Gear Solid: The Twin Snakes",
+      "repo": "ramonDias07/MGSTTS-nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "mgsv-gz-switch-research",
       "title": "Metal Gear Solid V: Ground Zeroes",
       "repo": "MYusufY/mgsv-gz-switch-research",
@@ -5967,6 +6040,14 @@
       "section": "Sega",
       "version_hint": "",
       "description": "Native port, one of the three games in simplePsyduck’s Mickey & Donald Collection.",
+      "list": "spd"
+    },
+    {
+      "name": "midge-mallet",
+      "title": "Secret of Mana",
+      "repo": "djaysan/midge-mallet",
+      "section": "SNES",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -6203,6 +6284,14 @@
       "section": "PS2",
       "version_hint": "",
       "list": "hails"
+    },
+    {
+      "name": "motionisland-nx",
+      "title": "Wii Sports",
+      "repo": "ArcaneTech55/MotionIsland-NX",
+      "section": "Wii",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "mp2-nx",
@@ -7604,6 +7693,14 @@
       "list": "spd"
     },
     {
+      "name": "ovl-sysmodules",
+      "title": "ovlSysmodule",
+      "repo": "ppkantorski/ovl-sysmodules",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port"
+    },
+    {
       "name": "p3r",
       "title": "Persona 3 Reload",
       "repo": "kirukayu/p3r",
@@ -8887,6 +8984,14 @@
       "title": "Ridge Racer Slipstream",
       "repo": "iqbalriz/ridgeracer_nx",
       "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "rimworld-nx",
+      "title": "RimWorld",
+      "repo": "etonedemid/rimworld-nx",
+      "section": "PC",
       "version_hint": "",
       "list": "spd"
     },
@@ -10481,6 +10586,14 @@
       "category": "port"
     },
     {
+      "name": "steins-gate-nx",
+      "title": "Steins;Gate",
+      "repo": "dofumo/steins-gate-nx",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "stepmania-nx",
       "title": "StepMania",
       "repo": "retronx-team/stepmania-nx",
@@ -11538,6 +11651,14 @@
       "list": "spd"
     },
     {
+      "name": "thug1nx",
+      "title": "Tony Hawk's Underground",
+      "repo": "erpkar2k/thug1nx",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "thug2-nx",
       "title": "Tony Hawk's Underground 2",
       "repo": "ip-xc/thug2-nx",
@@ -11848,6 +11969,14 @@
       "version_hint": "",
       "description": "Early Switch loader for the medieval city builder Townsmen. Own copy of the Android game required.",
       "list": "spd"
+    },
+    {
+      "name": "trails-in-the-sky-fc-recomp",
+      "title": "trails in the sky fc recomp",
+      "repo": "soyjxck/trails-in-the-sky-fc-recomp",
+      "section": "PC",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "transformers-nx",
@@ -12489,6 +12618,14 @@
       "title": "Wolfenstein RPG",
       "repo": "efimandreev0/WolfensteinRPG-RE-NSLite",
       "section": "Mobile",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "wolfensteintnox360-port-switch",
+      "title": "Wolfenstein: The New Order",
+      "repo": "ipungsx/wolfensteinTNOX360-Port-Switch",
+      "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
     },
