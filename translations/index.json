@@ -1,0 +1,272 @@
+{
+ "schema": 1,
+ "generated_at": 1798807017,
+ "site": "https://github.com/rashevskyv/emuradar-store",
+ "titles": {
+  "010012101468C000": {
+   "name": "Metroid Prime Remastered",
+   "platform": "switch1",
+   "page_url": "https://gameshelf.com.ua/switch/metroid-prime-remastered/",
+   "cover_url": "https://gameshelf.com.ua/media/covers/metroid-prime-remastered-switch-ukrainian-cover-4b2308.png",
+   "updated_at": 1798724635,
+   "translations": [
+    {
+     "translation_id": "gs_452",
+     "author": "Picoripi",
+     "display_name": "Українізація (Picoripi)",
+     "game_language": "en-US",
+     "translation_type": "manual_ai",
+     "has_voice": false,
+     "status": "wip",
+     "source": {
+      "id": "gameshelf",
+      "name": "GameShelf",
+      "url": "https://gameshelf.com.ua/switch/metroid-prime-remastered/"
+     },
+     "same_as": [],
+     "builds": [
+      {
+       "game_version": "1.0.0",
+       "version_label": "1.0.0",
+       "is_primary": true,
+       "translation_version": "1.0",
+       "updated_at": 1798724635,
+       "size": 143429201,
+       "content_sha256": "bfd8b728327abd02cf49d3f297a8e3db04765495903227059d761a3ce8e4fb12",
+       "archive_sha256": "bfd8b728327abd02cf49d3f297a8e3db04765495903227059d761a3ce8e4fb12",
+       "url": "https://github.com/rashevskyv/MetroidPrimeRemastered-Ukrainian-translation/releases/download/v1/MetroidPrimeRemastered_UA_v1.zip"
+      }
+     ]
+    }
+   ]
+  },
+  "0100AD10102B2000": {
+   "name": "BioShock Remastered",
+   "platform": "switch1",
+   "page_url": "https://github.com/rashevskyv/BioShockRemastered-Ukrainian-translation",
+   "cover_url": "",
+   "updated_at": 1798797838,
+   "translations": [
+    {
+     "translation_id": "rashevskyv-bioshock-remastered-uk",
+     "author": "Екзордіум, InKviZ",
+     "display_name": "Українізація (Екзордіум, InKviZ)",
+     "game_language": "en-US",
+     "translation_type": "",
+     "has_voice": true,
+     "status": "wip",
+     "source": {
+      "id": "emuradar",
+      "name": "EmuRadar",
+      "url": "https://github.com/rashevskyv/BioShockRemastered-Ukrainian-translation"
+     },
+     "same_as": [],
+     "builds": [
+      {
+       "game_version": "1.0.2",
+       "version_label": "1.0.2",
+       "is_primary": true,
+       "translation_version": "2",
+       "content_sha256": "99260695166893fef2b312b3f7def36eebf30650fd57e578927c1dd7698db1bd",
+       "archive_sha256": "c7a8deee0b32db0c309d53aa67d806aabbe21a28217d0caa0972505fc38eb03f",
+       "size": 931073722,
+       "updated_at": 1798797838,
+       "url": "https://github.com/rashevskyv/BioShockRemastered-Ukrainian-translation/releases/download/v2/BioShockRemastered_UA_Switch_1.0.2_LayeredFS.zip"
+      }
+     ]
+    }
+   ]
+  },
+  "0100D1801A0F4000": {
+   "name": "Risk of Rain Returns",
+   "platform": "switch1",
+   "page_url": "https://gameshelf.com.ua/switch/risk-of-rain-returns/",
+   "cover_url": "https://gameshelf.com.ua/media/covers/risk-of-rain-returns-switch-ukrainian-cover-5d5479-300.webp",
+   "updated_at": 1795821660,
+   "translations": [
+    {
+     "translation_id": "gs_275",
+     "author": "byBakAI",
+     "display_name": "Українізація (byBakAI)",
+     "game_language": "en-US",
+     "translation_type": "ai",
+     "has_voice": false,
+     "status": "done",
+     "source": {
+      "id": "gameshelf",
+      "name": "GameShelf",
+      "url": "https://gameshelf.com.ua/switch/risk-of-rain-returns/"
+     },
+     "same_as": [
+      "tr_80ea1775"
+     ],
+     "builds": [
+      {
+       "game_version": "1.0.5",
+       "version_label": "1.0.5 (v196608)",
+       "is_primary": true,
+       "translation_version": "1.0",
+       "updated_at": 1795821660,
+       "size": 181171,
+       "content_sha256": "488a09962cf55a379926b6c0a4b36cb15e1950719c229cb2e61999ae5a66890e",
+       "archive_sha256": "488a09962cf55a379926b6c0a4b36cb15e1950719c229cb2e61999ae5a66890e",
+       "url": "https://gameshelf.com.ua/download/273/",
+       "archive_sha1": "35a1e75f6107ef5e49436558aabf3c5f80c975ee"
+      }
+     ]
+    }
+   ]
+  },
+  "0100F2C0115B6000": {
+   "name": "The Legend of Zelda: Tears of the Kingdom",
+   "platform": "switch1",
+   "page_url": "https://gameshelf.com.ua/switch/the-legend-of-zelda-tears-of-the-kingdom/",
+   "cover_url": "https://gameshelf.com.ua/media/covers/the-legend-of-zelda-tears-of-the-kingdom-switch-ukrainian-cover-6f18ab.png",
+   "updated_at": 1798586551,
+   "translations": [
+    {
+     "translation_id": "gs_345",
+     "author": "Picoripi",
+     "display_name": "Українізація (Picoripi)",
+     "game_language": "ru",
+     "translation_type": "manual_ai",
+     "has_voice": false,
+     "status": "wip",
+     "source": {
+      "id": "gameshelf",
+      "name": "GameShelf",
+      "url": "https://gameshelf.com.ua/switch/the-legend-of-zelda-tears-of-the-kingdom/"
+     },
+     "same_as": [
+      "tr_6fc71da8"
+     ],
+     "builds": [
+      {
+       "game_version": "1.5.0",
+       "version_label": "1.5.0",
+       "is_primary": true,
+       "translation_version": "5",
+       "updated_at": 1798586551,
+       "size": 33403979,
+       "content_sha256": "7505af1ab2ccff685426a278419c1daca811bf7129fccf9c9485001fe83bde61",
+       "archive_sha256": "7505af1ab2ccff685426a278419c1daca811bf7129fccf9c9485001fe83bde61",
+       "url": "https://github.com/rashevskyv/ZeldaTotK-Ukrainian-translation/releases/download/v5/ZeldaTotK_UA_Switch_1.5.0_LayeredFS.zip"
+      }
+     ]
+    }
+   ]
+  },
+  "0400380020056000": {
+   "name": "Splatoon Raiders",
+   "platform": "switch2",
+   "page_url": "https://gameshelf.com.ua/switch2/splatoon-raiders/",
+   "cover_url": "https://gameshelf.com.ua/media/covers/splatoon-raiders-switch2-ukrainian-cover-69443e-300.webp",
+   "updated_at": 1798583023,
+   "translations": [
+    {
+     "translation_id": "gs_294",
+     "author": "Picoripi",
+     "display_name": "Українізація (Picoripi)",
+     "game_language": "en-US",
+     "translation_type": "manual_ai",
+     "has_voice": false,
+     "status": "beta",
+     "source": {
+      "id": "gameshelf",
+      "name": "GameShelf",
+      "url": "https://gameshelf.com.ua/switch2/splatoon-raiders/"
+     },
+     "same_as": [],
+     "builds": [
+      {
+       "game_version": "1.1.0",
+       "version_label": "1.1.0",
+       "is_primary": true,
+       "translation_version": "5",
+       "updated_at": 1798583023,
+       "size": 8179394,
+       "content_sha256": "0e99e83da049e58296d2dfdfb941e69b91755e8338ee00b0e04dea8253299579",
+       "archive_sha256": "0e99e83da049e58296d2dfdfb941e69b91755e8338ee00b0e04dea8253299579",
+       "url": "https://gameshelf.com.ua/download/506/",
+       "archive_sha1": "009b8c48c8964d62fa5d711faa61ddfc9a12962e"
+      }
+     ]
+    }
+   ]
+  },
+  "0400486024DEC000": {
+   "name": "The Legend of Zelda: Ocarina of Time",
+   "platform": "switch2",
+   "page_url": "https://gameshelf.com.ua/switch2/the-legend-of-zelda-ocarina-of-time/",
+   "cover_url": "https://gameshelf.com.ua/media/covers/the-legend-of-zelda-ocarina-of-time-switch2-ukrainian-cover-ae3210-300.webp",
+   "updated_at": 1798586583,
+   "translations": [
+    {
+     "translation_id": "gs_234",
+     "author": "Picoripi",
+     "display_name": "Українізація (Picoripi)",
+     "game_language": "ru",
+     "translation_type": "manual_ai",
+     "has_voice": false,
+     "status": "wip",
+     "source": {
+      "id": "gameshelf",
+      "name": "GameShelf",
+      "url": "https://gameshelf.com.ua/switch2/the-legend-of-zelda-ocarina-of-time/"
+     },
+     "same_as": [],
+     "builds": [
+      {
+       "game_version": "",
+       "version_label": "v131072",
+       "is_primary": true,
+       "translation_version": "9",
+       "updated_at": 1798586583,
+       "size": 76493214,
+       "content_sha256": "8a64f6e1c0b4b8e2c93d8cc02fef53c2252020c6a5b04ad4d81d793d8b475587",
+       "archive_sha256": "52d952a930b55d00f557bf8c70543b5b85a32715b7f78005cf8c332665d1b1ba",
+       "url": "https://github.com/rashevskyv/emuradar-store/releases/download/translations/gs_234_9_70f56ec2.zip"
+      }
+     ]
+    }
+   ]
+  },
+  "0400F2C0115B6001": {
+   "name": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
+   "platform": "switch2",
+   "page_url": "https://gameshelf.com.ua/switch2/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition/",
+   "cover_url": "https://gameshelf.com.ua/media/covers/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-switch2-ukrainian-cover-6f18ab.png",
+   "updated_at": 1798586556,
+   "translations": [
+    {
+     "translation_id": "gs_346",
+     "author": "Picoripi",
+     "display_name": "Українізація (Picoripi)",
+     "game_language": "ru",
+     "translation_type": "manual_ai",
+     "has_voice": false,
+     "status": "wip",
+     "source": {
+      "id": "gameshelf",
+      "name": "GameShelf",
+      "url": "https://gameshelf.com.ua/switch2/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition/"
+     },
+     "same_as": [],
+     "builds": [
+      {
+       "game_version": "1.4.3",
+       "version_label": "1.4.3",
+       "is_primary": true,
+       "translation_version": "5",
+       "updated_at": 1798586556,
+       "size": 36234176,
+       "content_sha256": "649ec829da7d9e9ed48922f45018d8464030eeb1d55a9202b9326119267025ef",
+       "archive_sha256": "649ec829da7d9e9ed48922f45018d8464030eeb1d55a9202b9326119267025ef",
+       "url": "https://github.com/rashevskyv/ZeldaTotK-Ukrainian-translation/releases/download/v5/ZeldaTotK_UA_Switch2_1.4.3_LayeredFS.zip"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
