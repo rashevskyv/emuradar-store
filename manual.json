@@ -2609,5 +2609,11 @@
     "title": "ovlSysmodule",
     "section": "Digest",
     "category": "port"
+  },
+  {
+    "repo": "rashevskyv/sotn-reborn",
+    "title": "Castlevania: Symphony of the Night",
+    "section": "Digest",
+    "category": "port"
   }
 ]
