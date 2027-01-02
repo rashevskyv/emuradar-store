@@ -214,7 +214,7 @@
     {
       "name": "ac1-nx",
       "title": "Assassin's Creed",
-      "repo": "themperr0r/ac1-nx",
+      "repo": "iqbalriz/ac1-nx",
       "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
@@ -1494,6 +1494,14 @@
       "name": "circleshoot-nx",
       "title": "Zuma",
       "repo": "SebastianArevalo94/CircleShoot-NX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
+      "name": "circleshootapp",
+      "title": "Zuma",
+      "repo": "1timewire1/CircleShootApp",
       "section": "Xbox 360",
       "version_hint": "",
       "list": "spd"
@@ -4072,6 +4080,14 @@
       "category": "port"
     },
     {
+      "name": "halo3-nx",
+      "title": "Halo 3",
+      "repo": "nx-mod/halo3-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "haloreach-nx",
       "title": "Halo: Reach",
       "repo": "Boss-Shifu/haloreach-nx",
@@ -4388,6 +4404,14 @@
       "category": "emu"
     },
     {
+      "name": "honkai-impact-3rd-nx",
+      "title": "Honkai Impact 3rd",
+      "repo": "BanhMi93P/honkai-impact-3rd-nx",
+      "section": "Android",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "hooklink",
       "title": "HookLink",
       "repo": "dsi-hub/HookLink",
@@ -4605,14 +4629,6 @@
       "category": "port"
     },
     {
-      "name": "iqbalriz-ac1-nx",
-      "title": "Assassin's Creed",
-      "repo": "iqbalriz/ac1-nx",
-      "section": "Xbox 360",
-      "version_hint": "",
-      "list": "spd"
-    },
-    {
       "name": "isaac-mod-runtime",
       "title": "isaac Switch Mod Runtime (kelinls)",
       "repo": "granule256/isaac-mod-runtime",
@@ -4700,6 +4716,14 @@
       "version_hint": "",
       "category": "emu",
       "list": "hails"
+    },
+    {
+      "name": "jabulaninx",
+      "title": "2010 FIFA World Cup South Africa",
+      "repo": "MisterARP/JabulaniNX",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "jak-project-nx",
@@ -5224,6 +5248,14 @@
       "section": "GBC",
       "version_hint": "",
       "list": "spd"
+    },
+    {
+      "name": "legacy-unbound",
+      "title": "Gauntlet Dark Legacy",
+      "repo": "trailerparktycoon/Legacy-Unbound",
+      "section": "GameCube",
+      "version_hint": "",
+      "list": "hails"
     },
     {
       "name": "legacyofdockness",
@@ -6005,7 +6037,7 @@
       "repo": "ramonDias07/MGSTTS-nx",
       "section": "GameCube",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "mgsv-gz-switch-research",
@@ -6076,21 +6108,29 @@
       "list": "spd"
     },
     {
+      "name": "mindustry-switch",
+      "title": "Mindustry",
+      "repo": "AlexanderR34/Mindustry-Switch",
+      "section": "PC",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "mindustry-switchgdx",
       "title": "Mindustry",
       "repo": "SwitchGDX/Mindustry-SwitchGDX",
       "section": "PC",
       "version_hint": "",
       "description": "Classic-era port Released (PC). ",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "minecraft-pe-switch-port",
-      "title": "Minecraft Pe Switch Port",
+      "title": "Minecraft PE (MCPE Alpha 0.6.1)",
       "repo": "SaMeiers/Minecraft-Pe-Switch-Port",
-      "section": "PC",
+      "section": "Android",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "minecraft-switch",
@@ -6164,10 +6204,11 @@
     },
     {
       "name": "mkda-gc-switch",
-      "title": "mkda gc switch",
+      "title": "Mortal Kombat: Deadly Alliance",
       "repo": "IamEric06/mkda-gc-switch",
-      "section": "",
-      "version_hint": ""
+      "section": "Xbox",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "mkda-nx",
@@ -6263,6 +6304,14 @@
       "list": "spd"
     },
     {
+      "name": "mmurecomp",
+      "title": "MMURecomp",
+      "repo": "mysterypaintwo/MMURecomp",
+      "section": "PS4",
+      "version_hint": "",
+      "list": "hails"
+    },
+    {
       "name": "mmxregenesis_nx",
       "title": "Mega Man X Regenesis",
       "repo": "StevensND/mmxregenesis_nx",
@@ -6310,7 +6359,7 @@
       "section": "Xbox 360",
       "version_hint": "",
       "description": "Still in development. There is no public build, mp3-nx has no GitHub releases and no tags, so you build the NRO yourself from your own copy. Per its README the port is playable at 540p with a mild overclock.",
-      "list": "recompnx"
+      "list": "spd"
     },
     {
       "name": "mp3nx",
@@ -6771,6 +6820,14 @@
       "list": "spd"
     },
     {
+      "name": "ng2recomp-nx",
+      "title": "Ninja Gaiden II",
+      "repo": "aniikiki/ng2recomp-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
+    },
+    {
       "name": "ngb-nx",
       "title": "Ninja Gaiden Black",
       "repo": "0x424a/ngb-nx",
@@ -6932,9 +6989,17 @@
       "name": "nsmb2-switch",
       "title": "New Super Mario Bros. 2",
       "repo": "starboard-nx/nsmb2-switch",
-      "section": "3DS",
+      "section": "Nintendo 3DS",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
+    },
+    {
+      "name": "nsmb2_nx",
+      "title": "New Super Mario Bros. 2",
+      "repo": "xflipperkast/nsmb2_nx",
+      "section": "Nintendo 3DS",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "nsmbds-nx",
@@ -7614,7 +7679,7 @@
       "name": "opentyrian2000-engaged",
       "title": "Tyrian 2000",
       "repo": "wlfn1116/OpenTyrian2000-Engaged",
-      "section": "PSP",
+      "section": "PC",
       "version_hint": "",
       "list": "hails"
     },
@@ -8076,6 +8141,14 @@
       "section": "Mobile",
       "version_hint": "",
       "description": "Android wrapper for the 32-bit Unity Android build.",
+      "list": "spd"
+    },
+    {
+      "name": "pixelwheels-switchgdx",
+      "title": "Pixel Wheels",
+      "repo": "SwitchGDX/pixelwheels-switchgdx",
+      "section": "PC",
+      "version_hint": "",
       "list": "spd"
     },
     {
@@ -8944,6 +9017,15 @@
       "section": "Xbox",
       "version_hint": "",
       "list": "spd"
+    },
+    {
+      "name": "retro-online",
+      "title": "Retro Online",
+      "repo": "Badger-projects/Retro-Online",
+      "section": "Emulators",
+      "version_hint": "",
+      "category": "emu",
+      "list": "hails"
     },
     {
       "name": "return-to-castle-nx",
@@ -10283,6 +10365,15 @@
       "list": "spd"
     },
     {
+      "name": "sotn-reborn",
+      "title": "Castlevania: Symphony of the Night",
+      "repo": "rashevskyv/sotn-reborn",
+      "section": "Digest",
+      "version_hint": "",
+      "category": "port",
+      "list": "hails"
+    },
+    {
       "name": "sotn_nx",
       "title": "Castlevania Symphony of the Night",
       "repo": "NaGaa95/sotn_nx",
@@ -10567,7 +10658,7 @@
       "repo": "Yirr777/StarRoll3-NX",
       "section": "Nintendo 64",
       "version_hint": "",
-      "list": "hails"
+      "list": "spd"
     },
     {
       "name": "starrolltrilogy-nx",
@@ -11604,6 +11695,14 @@
       "section": "Digest",
       "version_hint": "",
       "category": "port"
+    },
+    {
+      "name": "themperr0r-ac1-nx",
+      "title": "Assassin's Creed",
+      "repo": "themperr0r/ac1-nx",
+      "section": "Xbox 360",
+      "version_hint": "",
+      "list": "spd"
     },
     {
       "name": "theroom4_nx",

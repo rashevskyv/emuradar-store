@@ -5,11 +5,6 @@
   "reason": "no .nro or .zip asset"
  },
  {
-  "name": "ac1-nx",
-  "repo": "themperr0r/ac1-nx",
-  "reason": "no .nro or .zip asset"
- },
- {
   "name": "afro-nx",
   "repo": "BWDB07/afro-nx",
   "reason": "no .nro or .zip asset"
@@ -185,9 +180,14 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "circleshootapp",
+  "repo": "1timewire1/CircleShootApp",
+  "reason": "no published release"
+ },
+ {
   "name": "clannad-remake-switch",
   "repo": "niceboat0/CLANNAD-remake-Switch",
-  "reason": "no .nro or .zip asset"
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "class-of-09-nsw",
@@ -640,6 +640,11 @@
   "reason": "no published release"
  },
  {
+  "name": "jabulaninx",
+  "repo": "MisterARP/JabulaniNX",
+  "reason": "only .rar/.zst archives: not supported"
+ },
+ {
   "name": "jak-switch-port",
   "repo": "Ahmadsouri/jak-switch-port",
   "reason": "no .nro or .zip asset"
@@ -860,6 +865,11 @@
   "reason": "no published release"
  },
  {
+  "name": "mcla-nx",
+  "repo": "Wivi2013/mcla-nx",
+  "reason": "no published release"
+ },
+ {
   "name": "me1-nx",
   "repo": "Chazq2023/ME1-NX",
   "reason": "no .nro or .zip asset"
@@ -915,6 +925,11 @@
   "reason": "no published release"
  },
  {
+  "name": "mindustry-switch",
+  "repo": "AlexanderR34/Mindustry-Switch",
+  "reason": "no published release"
+ },
+ {
   "name": "minercraft-switch1",
   "repo": "cagatay179/minercraft-switch1",
   "reason": "no published release"
@@ -927,7 +942,7 @@
  {
   "name": "mkdeception-nx",
   "repo": "youlaX/mkdeception-nx",
-  "reason": "no published release"
+  "reason": "no .nro inside the archive assets"
  },
  {
   "name": "mkwii-switch-builder",
@@ -1070,6 +1085,11 @@
   "reason": "no .nro inside the archive assets"
  },
  {
+  "name": "nsmb2_nx",
+  "repo": "xflipperkast/nsmb2_nx",
+  "reason": "no published release"
+ },
+ {
   "name": "nsmbud-recomp",
   "repo": "morthbeb9786/NSMBUD-Recomp",
   "reason": "no .nro inside the archive assets"
@@ -1102,6 +1122,11 @@
  {
   "name": "nx-ips-romfs-compilation",
   "repo": "ChanseyIsTheBest/NX-IPS-romfs-compilation",
+  "reason": "no published release"
+ },
+ {
+  "name": "nx-mod-manager",
+  "repo": "TOM-BadEN/NX-Mod-Manager",
   "reason": "no published release"
  },
  {
@@ -1337,11 +1362,6 @@
  {
   "name": "reclaw-engine",
   "repo": "eHerbaciarz/reclaw-engine",
-  "reason": "no .nro inside the archive assets"
- },
- {
-  "name": "remasked",
-  "repo": "OTPR26/ReMasked",
   "reason": "no .nro inside the archive assets"
  },
  {
@@ -1793,6 +1813,11 @@
   "name": "theft4-nx",
   "repo": "TheGabr0-AI/theft4-nx",
   "reason": "no published release"
+ },
+ {
+  "name": "themperr0r-ac1-nx",
+  "repo": "themperr0r/ac1-nx",
+  "reason": "no .nro or .zip asset"
  },
  {
   "name": "threehouses_touchscreen",
